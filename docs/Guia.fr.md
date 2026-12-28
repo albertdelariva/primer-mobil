@@ -71,7 +71,7 @@ La liste initiale ne donne accès à aucune catégorie réservée aux annexes. S
 #### Supervision et transparence
 
 - [x] Mes parents connaîtront toujours le code du téléphone et auront accès aux comptes autorisés. Je ne changerai ni codes ni récupération sans leur accord. Je ne partagerai jamais mes identifiants avec d'autres personnes.
-- [x] Je sais que mes parents peuvent demander l'accès et examiner toute partie du téléphone pour assurer ma supervision, notamment messages, photos, historique, contacts, comptes et activité des applis. Je faciliterai la vérification sans rien cacher.
+- [x] Je sais que mes parents peuvent demander l'accès et examiner toute partie du téléphone pour assurer ma supervision, notamment messages, photos, historique, contacts, comptes et activité des applis. Je faciliterai la vérification sans rien cacher. Les vérifications seront transparentes, proportionnées et réalisées dans un but de protection.
 - [x] Je ne désactiverai ni ne contournerai les contrôles parentaux, filtres, limites ou réglages de sécurité. Je n'utiliserai pas de comptes secrets, navigation privée, VPN, autres boutiques ou appareils pour contourner les règles.
 - [x] Je n'effacerai ni ne cacherai des messages, historiques ou activités pour empêcher la supervision. Si je reçois une menace, demande de données ou image intime, je ne la transfère pas et j'avertis aussitôt un adulte de confiance.
 

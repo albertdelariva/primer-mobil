@@ -33,7 +33,7 @@ La lista inicial no permite activar categorías reservadas a los anexos. Si una 
 #### Supervisión y transparencia
 
 - [x] Mis padres conocerán en todo momento el código del móvil y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
-- [x] Sé que mis padres pueden pedir acceso y revisar cualquier parte del móvil para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada.
+- [x] Sé que mis padres pueden pedir acceso y revisar cualquier parte del móvil para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
 - [x] No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
 - [x] No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
 

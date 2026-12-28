@@ -33,7 +33,7 @@ Die anfängliche Liste erlaubt keine Kategorien, die den Anhängen vorbehalten s
 #### Aufsicht und Transparenz
 
 - [x] Meine Eltern kennen jederzeit den Handycode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
-- [x] Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen.
+- [x] Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
 - [x] Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
 - [x] Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
 

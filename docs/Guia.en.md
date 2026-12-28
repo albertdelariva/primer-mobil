@@ -71,7 +71,7 @@ The initial list does not unlock any category reserved for an annex. If such a f
 #### Supervision and transparency
 
 - [x] My parents will always know the phone passcode and have access to approved accounts. I will not change codes or recovery mechanisms without their approval. I will never share credentials with others.
-- [x] I know my parents may request access and inspect any part of the phone for supervision, including messages, photos, history, contacts, accounts and app activity. I will facilitate reviews without hiding anything.
+- [x] I know my parents may request access and inspect any part of the phone for supervision, including messages, photos, history, contacts, accounts and app activity. I will facilitate reviews without hiding anything. Checks will be transparent, proportionate and carried out for my protection.
 - [x] I will not disable or try to bypass parental controls, filters, limits or safety settings. I will not use secret accounts, private browsing, VPNs, other stores or other devices to evade the rules.
 - [x] I will not erase or hide messages, history or activity to obstruct supervision. If I receive a threat, a request for personal data or an intimate image, I will not forward it and will immediately tell a trusted adult.
 

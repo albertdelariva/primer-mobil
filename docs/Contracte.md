@@ -28,12 +28,12 @@ La llista inicial no permet activar cap categoria reservada als annexos. Si una 
 - [x] Al principi només puc fer trucades i SMS a contactes aprovats i utilitzar les eines expressament incloses a la llista inicial. Tot el que no hi consta està prohibit.
 - [x] Prohibides les xarxes socials, els perfils, les publicacions i els vídeos curts amb feed, també a través del navegador o d'altres dispositius per esquivar el bloqueig. Només una futura autorització específica dels pares pot obrir aquesta categoria.
 - [x] També comencen prohibits els xats i grups per apps, la navegació web lliure, els jocs, l'entreteniment, les compres i els assistents d'IA. Cada categoria requereix el seu permís específic. També queden desactivades la càmera, la compartició d'imatges i la compartició d'ubicació fins a autorització.
-- [x] No instal·laré, eliminaré, compraré ni activar cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+- [x] No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
 
 #### Supervisió i transparència
 
 - [x] Els pares coneixeran en tot moment el codi del mòbil i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
-- [x] Sé que els pares poden demanar accés al mòbil i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res.
+- [x] Sé que els pares poden demanar accés al mòbil i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
 - [x] No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
 - [x] No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
 
@@ -137,9 +137,9 @@ Data de revisió del permís _______
 Sense cap ús concret escrit, l'annex no concedeix cap permís.
 
 - [x] Només utilitzaré els jocs i serveis d'entreteniment aprovats, en les franges definides pels pares i respectant-ne l'edat recomanada.
-- [x] No activar el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
+- [x] No activaré el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
 - [x] No faré compres de monedes virtuals ni obriré capses de botí de pagament sense permís específic.
-- [x] Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activar reproducció automàtica ni notificacions que els pares no hagin autoritzat.
+- [x] Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activaré la reproducció automàtica ni notificacions que els pares no hagin autoritzat.
 
 Data i signatures _______
 
