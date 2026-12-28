@@ -1,4 +1,4 @@
-# Development plan · Family phones
+# Development plan · First smartphone
 
 1. Define users and needs. Locate Pages, inventory existing pages and isolate the inbox.
 
@@ -14,16 +14,17 @@
 
 [FR](FR.en.md) · [TR](TR.en.md) · [Markdown](Guia.en.md)
 
+
+## How to introduce a first smartphone
+
+Five-part guide with follow-up through age 18. Read and download the strict model without personal data. Optional customisation includes three starting points, categories, free text and printing. All three defaults prohibit social media.
+
+Label the device on every step. Separate new and existing accounts. Link documentation, offer zoomable official examples on request and end with tests and follow-up.
+
 ## QA
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Phone agreement 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
-- Contact 201 · 422 · 429
+- Strict · recommended → More flexible → Relaxed · 20 / 26 / 40
+- PDF · A4 × 2
 - Research · 23
-
-## Chapters for later
-
-Loan agreement with 20 preselected base clauses and 9 optional chapters (36 clauses), off by default. Specific authorisation, scope, review and signatures per annex. Preview and print the whole contract or selected annexes only. Reset restores the base and disables all annexes.
-
-Annex selection, scope and review dates are also volatile. Preview excludes disabled annexes; annex-only print hides the base contract. The editor does not configure actual device permissions.

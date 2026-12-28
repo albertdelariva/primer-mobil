@@ -1,16 +1,16 @@
-# Functional requirements · Family phones
+# Functional requirements · First smartphone
 
-Families considering a first phone or already using one must find an actionable step without signing in.
+We trust our children. How can we help them build healthy smartphone habits, feel part of the group and know when to switch off? Start together and give them more independence as they learn.
 
-1. Start with a family conversation, followed by agreement and controls. Keep age advice and research as reference material. Home links to all resources and the editorial approach. Sections support direct links and browser history.
+1. How to introduce a first smartphone → First smartphone agreement → Parental controls → All set. What happens next?
 
-2. Four bands and two scenarios each. Preserve essential uses for 7–12s who already have a phone.
+2. Further guidance · Already has a smartphone · Age guides · Research · Should I allow this app?
 
 3. Six app checks. Show the first unchecked action, allow reset and avoid clinical scoring.
 
-4. Loan agreement with 20 preselected base clauses and 9 optional chapters (36 clauses), off by default. Specific authorisation, scope, review and signatures per annex. Preview and print the whole contract or selected annexes only. Reset restores the base and disables all annexes.
+4. Five-part guide with follow-up through age 18. Read and download the strict model without personal data. Optional customisation includes three starting points, categories, free text and printing. All three defaults prohibit social media.
 
-5. Persist individual steps with counters and reset. Split new and existing accounts. Link sample screenshots and vendor documents.
+5. Label the device on every step. Separate new and existing accounts. Link documentation, offer zoomable official examples on request and end with tests and follow-up.
 
 6. Separate research, personal views and urgent help. Identify regions, study limits and original links. Publish the corpus in Markdown.
 
@@ -20,12 +20,8 @@ Families considering a first phone or already using one must find an actionable 
 
 [Markdown](Guia.en.md)
 
-## Before you open the box
+## Customise the agreement
 
-First phone → Phone agreement → Parental controls
+Strict · recommended · More flexible · Relaxed
 
-Ownership and authority · Initial permissions · Supervision and transparency · Schedule and responsibility · Violations and removal
-
-Messaging and groups · Web browsing · Camera and image sharing · Games and entertainment · Social media and posting · Purchases and subscriptions · AI and assistants · Location and journeys · More independence
-
-Distinguish AEP guidance from subsequent research. Connect findings, limits and family decisions.
+Ownership and authority · Initial permissions · What can I do with the smartphone? · Social media and posting · Supervision and transparency · Schedule and responsibility · Violations and removal · Messaging and groups · Web browsing · Camera and image sharing · Games and entertainment · Purchases and subscriptions · AI and assistants · Location and journeys · More independence

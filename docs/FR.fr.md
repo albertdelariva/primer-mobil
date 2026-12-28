@@ -1,16 +1,16 @@
-# Exigences fonctionnelles · Écrans en famille
+# Exigences fonctionnelles · Premier smartphone
 
-Les familles avec ou sans premier mobile doivent trouver une action utile sans connexion.
+Nous faisons confiance à nos enfants. Comment les aider à prendre de bonnes habitudes avec leur smartphone, à trouver leur place dans le groupe et à savoir décrocher ? Commençons ensemble et laissons-leur peu à peu plus d’autonomie.
 
-1. Commencer par le dialogue familial puis l’accord et les contrôles. Garder les âges et la recherche en complément. Accueil avec ressources et principes. Liens directs et retour par l’historique pour chaque rubrique.
+1. Comment préparer l’arrivée du premier smartphone → Contrat du premier smartphone → Contrôle parental → Tout est prêt. Et maintenant ?
 
-2. Quatre tranches et deux situations chacune. Préserver les usages essentiels des 7–12 ans déjà équipés.
+2. Pour aller plus loin · Il a déjà un smartphone · Guides par âge · Études · Autoriser cette appli ?
 
 3. Six vérifications par appli. Montrer la première action restante, permettre de recommencer, éviter les scores cliniques.
 
-4. Contrat de prêt avec 20 clauses de base présélectionnées et 9 chapitres facultatifs (36 clauses), désactivés par défaut. Autorisation précise, périmètre, révision et signatures par annexe. Aperçu et impression du contrat complet ou des annexes seules. Réinitialisation du modèle de base et désactivation des annexes.
+4. Guide en cinq parties et suivi jusqu’à 18 ans. Lecture et téléchargement du modèle strict sans données personnelles. Trois modèles personnalisables, catégories, champs libres et impression. Les trois modèles interdisent les réseaux sociaux par défaut.
 
-5. Étapes mémorisées, compteurs et remise à zéro. Distinguer les comptes existants des nouveaux. Lier captures et documents officiels.
+5. Indiquer l’appareil à chaque étape. Séparer comptes nouveaux et existants. Lier la documentation, proposer des exemples officiels agrandissables à la demande et terminer par les tests et le suivi.
 
 6. Distinguer études, avis et urgences. Préciser territoires, limites et sources. Publier en Markdown.
 
@@ -20,12 +20,8 @@ Les familles avec ou sans premier mobile doivent trouver une action utile sans c
 
 [Markdown](Guia.fr.md)
 
-## Avant d’ouvrir la boîte
+## Personnaliser le contrat
 
-Premier mobile → Contrat du téléphone → Contrôle parental
+Strict · recommandé · Plus souple · Très souple
 
-Propriété et autorité · Autorisations initiales · Supervision et transparence · Horaires et responsabilité · Non-respect et retrait
-
-Messagerie et groupes · Navigation web · Appareil photo et partage d’images · Jeux et divertissement · Réseaux sociaux et publications · Achats et abonnements · IA et assistants · Localisation et déplacements · Plus d’autonomie
-
-Distinguer conseils de l’AEP et recherche ultérieure. Relier résultats, limites et décisions familiales.
+Propriété et autorité · Autorisations initiales · Que puis-je faire avec le smartphone ? · Réseaux sociaux et publications · Supervision et transparence · Horaires et responsabilité · Non-respect et retrait · Messagerie et groupes · Navigation web · Appareil photo et partage d’images · Jeux et divertissement · Achats et abonnements · IA et assistants · Localisation et déplacements · Plus d’autonomie

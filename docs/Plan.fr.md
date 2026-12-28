@@ -1,4 +1,4 @@
-# Plan de développement · Écrans en famille
+# Plan de développement · Premier smartphone
 
 1. Définir public et besoins. Repérer Pages, inventorier les pages et isoler la boîte.
 
@@ -14,16 +14,17 @@
 
 [FR](FR.fr.md) · [TR](TR.fr.md) · [Markdown](Guia.fr.md)
 
+
+## Comment préparer l’arrivée du premier smartphone
+
+Guide en cinq parties et suivi jusqu’à 18 ans. Lecture et téléchargement du modèle strict sans données personnelles. Trois modèles personnalisables, catégories, champs libres et impression. Les trois modèles interdisent les réseaux sociaux par défaut.
+
+Indiquer l’appareil à chaque étape. Séparer comptes nouveaux et existants. Lier la documentation, proposer des exemples officiels agrandissables à la demande et terminer par les tests et le suivi.
+
 ## QA
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Contrat du téléphone 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
-- Contact 201 · 422 · 429
+- Strict · recommandé → Plus souple → Très souple · 20 / 26 / 40
+- PDF · A4 × 2
 - Études · 23
-
-## Chapitres pour plus tard
-
-Contrat de prêt avec 20 clauses de base présélectionnées et 9 chapitres facultatifs (36 clauses), désactivés par défaut. Autorisation précise, périmètre, révision et signatures par annexe. Aperçu et impression du contrat complet ou des annexes seules. Réinitialisation du modèle de base et désactivation des annexes.
-
-La sélection, le périmètre et les dates des annexes restent en mémoire volatile. L'aperçu exclut les annexes désactivées et l'impression des annexes masque le contrat de base. L'éditeur ne configure aucun droit réel sur le mobile.

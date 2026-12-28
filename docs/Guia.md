@@ -1,706 +1,877 @@
-# El primer mòbil, pas a pas.
+# El primer smartphone, pas a pas.
 
-Vols que et pugui trucar quan surti sol. També et preocupa què passarà al grup de classe a les onze de la nit. T’ajudo a preparar el primer smartphone, des de la conversa fins a la primera setmana d’ús.
+Confiem en els nostres fills. Com els podem ensenyar a fer servir un smartphone de manera saludable, a sentir-se part del grup i a saber quan desconnectar? Comencem junts i donem-los autonomia a poc a poc.
 
-## Abans d’obrir la capsa
+## Com enfocar el lliurament del primer smartphone
 
-«Soc l’únic de la classe que no en té.» Potser ho has sentit cent vegades. I potser qui té més pressa ets tu, perquè ara torna sol a casa. Les dues preocupacions són legítimes. Comenceu per escoltar-vos, amb el telèfon encara apagat.
+«Em deixareu tenir un smartphone?» Abans de respondre, imagineu el primer vespre a casa. Què podrà fer pel seu compte? Què voldreu practicar junts? I què fareu quan demani una cosa que encara no li voleu deixar fer?
 
-### Què canviarà demà?
+### Per què donar-li un smartphone?
 
-Pregunteu-li què faria el primer dia. «Vull assabentar-me dels plans de dissabte» és molt diferent de «Vull mirar vídeos al bus». Expliqueu també què necessiteu vosaltres. Acabeu la frase «El mòbil ens ajudarà a…» i escriviu-ne dos usos concrets.
+Potser us diu que és l’últim de la classe. Pregunteu-li què es perd. Si dissabte els amics han quedat i ningú l’ha avisat, fa mal. Podeu demanar que algú li confirmi els plans directament sense obrir-li tots els xats. Per trucar, avisar d’un canvi o acordar on trobar-vos ja teniu altres opcions.
 
-### És el moment d’un smartphone?
+Jo em plantejaria fer el pas quan puguem ensenyar-li a gestionar internet, les apps i l’atenció que li demanen. Pot aturar-se quan toca i explicar-vos si alguna cosa l’incomoda? Teniu temps per practicar amb ell? Si encara costa, feu una prova amb el vostre smartphone i poseu data per tornar-ne a parlar.
 
-Si només cal trucar, proveu un telèfon bàsic. Si és pel grup, esbrineu com s’organitzen els plans i si hi ha una alternativa. Si ja necessita el mapa i el bitllet digital, podeu començar només amb aquestes eines. Ajornar-ho és més fàcil si fixeu quan en tornareu a parlar.
+### Confiar-hi i posar límits des del primer dia
 
-### Feu un assaig curt
+Jo li diria «Confiem en tu i t’ensenyarem a fer-lo servir. El smartphone és nostre i te’l deixem. Nosaltres decidim què obrim, quan el guardes i quan el revisem amb tu. Ens pots preguntar per qualsevol app».
 
-Poseu tres situacions sobre la taula. «El bus no arriba i tens un 3 % de bateria.» «Un company et demana una foto que no vols enviar.» «Demà matines i el grup no calla.» Deixeu que us ensenyi què faria. Si es queda en blanc, practiqueu-ho plegats abans de sortir sol.
+Començaria amb tot bloquejat llevat de les funcions imprescindibles i les eines escollides pels pares. Sense xarxes socials, grups, instal·lacions lliures ni navegació oberta. Per exemple, practiqueu com consultar un horari en un web aprovat i tancar-lo en acabar. Si demana un xat, escolteu-lo i decidiu quan ho revisareu. La insistència no canvia la norma.
 
-### El mòbil continua sent dels pares
+### Deixeu les regles per escrit
 
-Expliqueu abans del lliurament que els pares en conservaran la propietat, els codis d'accés i el control dels permisos. Podreu demanar el telèfon i comprovar-ne qualsevol part, inclosos continguts i converses quan la supervisió ho requereixi. El fill ho ha de saber des del primer dia. Feu les revisions de manera transparent i proporcionada.
+Llegiu junts el contracte estricte. Concreteu les eines permeses, l’horari i on es carregarà a la nit. Expliqueu que podeu demanar-li el smartphone desbloquejat, què podeu revisar per protegir-lo i què passarà si incompleix una norma.
 
-### El contracte del primer mòbil
+Demaneu-li que us ho expliqui amb un exemple. «Si demà et conviden a un grup, què faràs?» Ha de saber que pot demanar ajuda sense por i que els pares decideixen si s’obre el grup. Anoteu la primera revisió i signeu quan tothom ho hagi entès.
 
-Comenceu amb el contracte base. Els pares fixen què es permet, els horaris i quan s'ha de tornar el mòbil. Les xarxes socials, els jocs i la navegació lliure comencen prohibits. Si s'incompleix una norma, els pares poden retirar el mòbil o tornar al nivell inicial de permisos, preservant un mitjà segur de contacte. Els capítols addicionals només entren en vigor quan els pares els autoritzen.
+### Passeu del paper a la configuració
 
-### El dia que l’hi doneu
+Amb el contracte a la vista, configureu el compte del fill i protegiu els controls amb una clau d’adult. Repasseu les apps instal·lades, els webs, les compres i el descans. Si una app barreja una eina útil amb un xat que no podeu limitar, deixeu-la fora o feu-la servir junts.
 
-Reserveu una estona sense presses. Creeu el compte del menor, instal·leu només el necessari i configureu els límits davant seu. Abans que marxi, ha de poder trucar a casa, veure com demanar una app i saber què passa quan comença l’horari nocturn. Feu una prova real amb el dispositiu a les seves mans.
+Abans de lliurar-l’hi, demaneu al fill que obri un web autoritzat, provi d’instal·lar una app i us truqui durant el descans. Corregiu qualsevol diferència amb el que heu escrit. Així tots dos sabreu què passa quan apareix una petició de permís.
 
-### La primera setmana
+### Tot preparat. I ara, com seguim?
 
-L’endemà, pregunteu què li ha agradat i què l’ha sorprès. Al cap de set dies, mireu junts què ha interromput els deures, el descans o els àpats. Al cap d’un mes, deixeu que proposi un canvi. Proveu-ne un de sol i acordeu com sabreu si ha funcionat.
+L’endemà, pregunteu-li què ha pogut fer sol i on s’ha encallat. Fixeu deu minuts al cap d’una setmana per mirar com han anat el descans, els deures i la relació amb els amics. Després, reviseu-ho cada mes o quan hi hagi un canvi important.
 
-### Si el mòbil ja és a casa
+### Què preguntem?
 
-«Quan te’l vam donar, no vam parlar de tot. Això també és responsabilitat nostra.» Comenceu per una fricció real. Si són els missatges nocturns, preserveu els contactes importants i proveu de carregar-lo fora de l’habitació durant una setmana. Expliqueu cada canvi abans d’aplicar-lo i reviseu-lo després.
+«Quan t’ha anat bé tenir-lo? Quan t’ha costat guardar-lo? T’has perdut algun pla? Hi ha res que t’hagi fet sentir incòmode?» Escolteu abans d’obrir els informes. Mireu junts un cas concret i decidiu si cal canviar alguna cosa. Una revisió pot acabar amb els mateixos permisos.
 
-## Contracte del mòbil
+### Com proveu un permís nou?
 
-El primer mòbil és una cessió dels pares. Comenceu amb el contracte base, que deixa molt clar qui té el control i què es pot fer des del primer dia. Només quan els pares ho decideixin, afegiu capítols per obrir altres usos. Les dades es queden en aquesta pestanya i s'esborren si la recarregueu.
+Si ja respecta els horaris i sap demanar ajuda, podeu provar durant dues setmanes un únic xat amb un contacte conegut, si l’edat i el servei ho permeten. Practiqueu com silenciar, bloquejar i sortir. Deixeu els grups i les xarxes tancats. Anoteu el canvi al contracte, ajusteu els controls i proveu-los. Al final, decidiu si ho manteniu, ho acoteu o ho retireu.
 
-### Contracte de cessió del meu primer mòbil
+### I si incompleix una norma?
 
-Fill o filla _______
-Pares o tutors _______
-Data de revisió _______
-Apps i eines autoritzades inicialment (llista tancada) _______
-Horaris i lloc de càrrega _______
+Si reinstal·la un joc d’amagat, tanqueu-hi l’accés i esbrineu com hi ha entrat. Els pares decidiu si retireu el smartphone i què caldrà demostrar per recuperar-lo. Concreteu quan en tornareu a parlar. Si us explica una amenaça, protegiu-lo primer. Demanar ajuda ha de ser segur, fins i tot si abans s’ha equivocat.
 
-La llista inicial no permet activar cap categoria reservada als annexos. Si una funció d'aquest tipus és dins d'una app autoritzada, ha de quedar bloquejada fins que els pares l'autoritzin expressament. Les trucades d'emergència han d'estar sempre disponibles.
+### Fins quan l’acompanyem?
 
-### Contracte base · des del primer dia
+Aquesta és la pauta que proposo com a pare. Abans dels 13, si ja en té, mantindria els usos imprescindibles sota supervisió directa. Dels 13 als 15, provaria funcions concretes amb revisions freqüents. Als 16 i 17, si ja sap posar límits i resoldre incidents, li deixaria gestionar horaris i avisos i espaiaria les revisions. Als 18, revisaria amb ell els accessos compartits i tancaria la supervisió parental, deixant només els acords voluntaris entre adults. Cap aniversari obre automàticament una xarxa social.
+
+### Si ja té smartphone, per on comencem?
+
+Feu junts una llista del que utilitza de debò. Separeu allò que necessita per estudiar, moure’s o mantenir el contacte de les funcions que li prenen temps o el fan sentir malament. Pregunteu-li què li sabria més greu perdre. Si hi ha un risc immediat, actueu de seguida.
+
+Proveu de dir-li «Quan te’l vam donar ens van quedar coses per parlar. Diumenge revisarem les apps i a la nit el carregarem a la cuina». Trieu el model de contracte més proper a la situació actual. Marqueu les excepcions que voleu mantenir. A la guia tècnica trieu el compte existent i comproveu els canvis amb ell. Al cap d’una setmana, reviseu com ha anat.
+
+## Contracte del primer smartphone
+
+Recomano començar pel model estricte. Llegiu-lo junts i descarregueu-lo sense omplir res. Si preferiu ajustar-lo, podeu triar un altre punt de partida i canviar cada clàusula.
+
+[Descarrega el contracte estricte en PDF](../pdf/primer-smartphone-ca.pdf)
+
+Estricte · recomanat
+
+### Propietat i autoritat
+
+- Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+- L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+- Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+- Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
+
+### Permisos inicials
+
+- Puc trucar i enviar SMS als contactes aprovats. A part de les emergències, només faré servir les apps i els webs de la llista per als usos que hi consten. Si hi ha dubtes, primer preguntaré.
+- No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+
+### Què puc fer amb el smartphone?
+
+- Començo només amb les eines imprescindibles i els webs concrets aprovats. Queden tancats xats, grups, càmera, jocs, entreteniment, navegació lliure, compres, IA i ubicació compartida.
+
+### Xarxes socials i publicació
+
+- Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+
+### Supervisió i transparència
+
+- Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+- Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+- No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+- No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+
+### Horaris i responsabilitat
+
+- El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+- No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+- Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+- Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
+
+### Incompliments i retirada
+
+- Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+- Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+- Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+- Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+
+Apps, webs i usos autoritzats pels pares __________
+
+Horaris i lloc de càrrega __________
+
+Data de revisió __________
+
+Data i signatures __________
+
+### Personalitza el contracte
+
+Tots els camps són opcionals. El text es queda en aquesta pestanya i es perd en recarregar-la. Podeu deixar-los en blanc i escriure a mà.
+
+Canviar de model substitueix les caselles marcades i conserva el que heu escrit. Marcar normes sobre una activitat no l’autoritza per si sol. Escriviu les excepcions a la llista i configureu-les al dispositiu.
+
+#### Estricte · recomanat
+
+Només eines imprescindibles i webs concrets aprovats. Sense xats, jocs ni xarxes.
+
+C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20
+
+#### Més permissiu
+
+Afegeix missatges individuals a contactes aprovats i càmera per a ús personal. Sense grups.
+
+C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C57, C21, C23, C24, C29, C31, C32
+
+#### Lax
+
+Admet també grups concrets, jocs acordats i més autonomia amb els horaris. Les xarxes continuen tancades.
+
+C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C58, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C53, C54, C55, C56
 
 #### Propietat i autoritat
 
-- [x] El mòbil, la línia i els comptes que els pares gestionen per a mi continuen sota la seva responsabilitat. El dispositiu és propietat dels pares i me'l deixen en préstec.
-- [x] L'ús del mòbil és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
-- [x] Si els pares em demanen el mòbil, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
-- [x] Cap permís nou s'adquireix per edat, per insistència o perquè els amics el tinguin. Només els pares poden aprovar un annex amb els usos concrets i habilitar-los.
+- [ ] C1 · Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+- [ ] C2 · L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+- [ ] C3 · Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+- [ ] C4 · Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
 
 #### Permisos inicials
 
-- [x] Al principi només puc fer trucades i SMS a contactes aprovats i utilitzar les eines expressament incloses a la llista inicial. Tot el que no hi consta està prohibit.
-- [x] Prohibides les xarxes socials, els perfils, les publicacions i els vídeos curts amb feed, també a través del navegador o d'altres dispositius per esquivar el bloqueig. Només una futura autorització específica dels pares pot obrir aquesta categoria.
-- [x] També comencen prohibits els xats i grups per apps, la navegació web lliure, els jocs, l'entreteniment, les compres i els assistents d'IA. Cada categoria requereix el seu permís específic. També queden desactivades la càmera, la compartició d'imatges i la compartició d'ubicació fins a autorització.
-- [x] No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+- [ ] C5 · Puc trucar i enviar SMS als contactes aprovats. A part de les emergències, només faré servir les apps i els webs de la llista per als usos que hi consten. Si hi ha dubtes, primer preguntaré.
+- [ ] C8 · No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
 
-#### Supervisió i transparència
+#### Què puc fer amb el smartphone?
 
-- [x] Els pares coneixeran en tot moment el codi del mòbil i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
-- [x] Sé que els pares poden demanar accés al mòbil i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
-- [x] No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
-- [x] No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+Trieu com a màxim una de les tres opcions d’ús. Per fer un acord a mida, desmarqueu-les totes tres i detalleu els usos permesos a la llista.
 
-#### Horaris i responsabilitat
-
-- [x] El mòbil es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
-- [x] No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
-- [x] Quan surti pel meu compte mantindré el mòbil amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
-- [x] Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el mòbil travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
-
-#### Incompliments i retirada
-
-- [x] Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el mòbil immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
-- [x] Els pares també poden reduir permisos o suspendre l'ús si el mòbil perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
-- [x] Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si sol un motiu de càstig. Si retiren el mòbil, mantindrem un mitjà segur de contacte i d'emergència.
-- [x] Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
-
-Altres acords de casa _______
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
-
-### Capítols per a més endavant
-
-Tots estan desactivats per defecte. Activeu-ne un només quan vulgueu autoritzar aquell ús concret. Indiqueu quines apps o funcions s'autoritzen i la data de revisió. Podeu imprimir només els capítols nous i annexar-los al contracte original. Marcar una casella aquí no canvia els controls del telèfon.
-
-#### Missatgeria i grups
-
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Només faré servir les apps de missatgeria que els pares autoritzin i parlaré amb contactes que hagin aprovat.
-- [x] Els pares han d'autoritzar cada grup. No acceptaré desconeguts ni quedaré amb contactes en línia pel meu compte.
-- [x] No participaré en burles, exclusions, amenaces ni reenviaments de contingut humiliant. Si passa, ho comunicaré als pares.
-- [x] Respectaré l'horari de missatgeria, silenciaré els grups quan toqui i no em sentiré obligat a respondre immediatament.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
-
-#### Navegació web
-
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Només visitaré els llocs web o categories expressament aprovats. Els filtres i el navegador autoritzat es mantenen actius.
-- [x] No introduiré dades personals, contrasenyes, adreces ni dades familiars en webs sense permís.
-- [x] No obriré enllaços sospitosos, fitxers inesperats ni anuncis que em demanin descarregar coses. Consultaré els pares abans de continuar.
-- [x] Si arribo a un contingut sexual, violent o que m'incomoda, el tancaré i ho explicaré als pares. Comprovaré la fiabilitat de la informació abans de compartir-la.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
-
-#### Càmera i compartició d'imatges
-
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Només faré fotos o vídeos de persones amb el seu consentiment. No faré servir la càmera en espais d'intimitat, com lavabos o vestidors.
-- [x] Només enviaré imatges per les vies aprovades i quan les persones que hi apareixen ho hagin permès. Aquest annex no autoritza publicar a xarxes socials.
-- [x] No crearé, demanaré ni reenviaré imatges íntimes. Davant una pressió o amenaça, demanaré ajuda immediatament i no difondré el contingut.
-- [x] No compartiré imatges que revelin el domicili, l'escola, documents, ubicació o altres dades personals sense autorització.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
-
-#### Jocs i entreteniment
-
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Només utilitzaré els jocs i serveis d'entreteniment aprovats, en les franges definides pels pares i respectant-ne l'edat recomanada.
-- [x] No activaré el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
-- [x] No faré compres de monedes virtuals ni obriré capses de botí de pagament sense permís específic.
-- [x] Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activaré la reproducció automàtica ni notificacions que els pares no hagin autoritzat.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
+- [ ] C7 · Començo només amb les eines imprescindibles i els webs concrets aprovats. Queden tancats xats, grups, càmera, jocs, entreteniment, navegació lliure, compres, IA i ubicació compartida.
+- [ ] C57 · Puc utilitzar els xats individuals indicats amb contactes aprovats i la càmera per fer fotos personals. Grups, enviament de fotos, jocs, compres, IA, ubicació compartida i navegació lliure queden tancats.
+- [ ] C58 · Puc gestionar el meu temps dins dels límits acordats, utilitzar la càmera i entrar als xats, grups i jocs que els pares hagin escrit a la llista. Les compres, la IA, la ubicació compartida i la navegació lliure continuen tancades.
 
 #### Xarxes socials i publicació
 
-- [ ] Afegir aquest capítol al contracte
+Autoritzar una xarxa substitueix la prohibició general. Especifiqueu-ne el nom i els usos permesos a la llista.
 
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
+- [ ] C6 · Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+- [ ] C37 · Només podré fer servir la xarxa social identificada pels pares a la llista, si compleixo els requisits d’edat del servei i la normativa aplicable.
+- [ ] C38 · Mantindré el perfil privat, verificaré seguidors i contactes amb els pares i no acceptaré desconeguts. No crearé perfils alternatius ni mentiré sobre la meva edat.
+- [ ] C39 · No publicaré dades personals ni fotos d'altres sense permís. Missatges directes, emissió en directe, comentaris oberts i publicació pública queden bloquejats llevat d'una autorització específica.
+- [ ] C40 · Respectaré el límit específic de la xarxa i explicaré qualsevol assetjament, comparació que em faci sentir malament o contacte inquietant. Els pares podran suspendre-la de seguida.
 
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
+#### Supervisió i transparència
 
-Data de revisió del permís _______
+- [ ] C9 · Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+- [ ] C10 · Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+- [ ] C11 · No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+- [ ] C12 · No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
 
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
+#### Horaris i responsabilitat
 
-- [x] Aquest capítol només es pot obrir quan els pares ho considerin adequat, es compleixin l'edat mínima del servei i la normativa aplicable al país. Només s'autoritza la xarxa escrita aquí.
-- [x] Mantindré el perfil privat, verificaré seguidors i contactes amb els pares i no acceptaré desconeguts. No crearé perfils alternatius ni mentiré sobre la meva edat.
-- [x] No publicaré dades personals ni fotos d'altres sense permís. Missatges directes, emissió en directe, comentaris oberts i publicació pública queden bloquejats llevat d'una autorització específica.
-- [x] Respectaré el límit específic de la xarxa i explicaré qualsevol assetjament, comparació que em faci sentir malament o contacte inquietant. Els pares podran suspendre-la de seguida.
+- [ ] C13 · El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+- [ ] C14 · No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+- [ ] C15 · Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+- [ ] C16 · Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
 
-Data i signatures _______
+#### Incompliments i retirada
 
-Pares o tutors _______   Fill o filla _______
+- [ ] C17 · Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+- [ ] C18 · Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+- [ ] C19 · Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+- [ ] C20 · Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+
+#### Missatgeria i grups
+
+- [ ] C21 · Només faré servir les apps de missatgeria que els pares autoritzin i parlaré amb contactes que hagin aprovat.
+- [ ] C22 · Els pares han d'autoritzar cada grup. No acceptaré desconeguts ni quedaré amb contactes en línia pel meu compte.
+- [ ] C23 · No participaré en burles, exclusions, amenaces ni reenviaments de contingut humiliant. Si passa, ho comunicaré als pares.
+- [ ] C24 · Respectaré l'horari de missatgeria, silenciaré els grups quan toqui i no em sentiré obligat a respondre immediatament.
+
+#### Navegació web
+
+- [ ] C25 · Només visitaré els llocs web o categories expressament aprovats. Els filtres i el navegador autoritzat es mantenen actius.
+- [ ] C26 · No introduiré dades personals, contrasenyes, adreces ni dades familiars en webs sense permís.
+- [ ] C27 · No obriré enllaços sospitosos, fitxers inesperats ni anuncis que em demanin descarregar coses. Consultaré els pares abans de continuar.
+- [ ] C28 · Si arribo a un contingut sexual, violent o que m'incomoda, el tancaré i ho explicaré als pares. Comprovaré la fiabilitat de la informació abans de compartir-la.
+
+#### Càmera i compartició d'imatges
+
+- [ ] C29 · Només faré fotos o vídeos de persones amb el seu consentiment. No faré servir la càmera en espais d'intimitat, com lavabos o vestidors.
+- [ ] C30 · Abans d’enviar una imatge, demanaré permís a qui hi surt i als pares. Només la compartiré pel canal que autoritzin.
+- [ ] C31 · No crearé, demanaré ni reenviaré imatges íntimes. Davant una pressió o amenaça, demanaré ajuda immediatament i no difondré el contingut.
+- [ ] C32 · No compartiré imatges que revelin el domicili, l'escola, documents, ubicació o altres dades personals sense autorització.
+
+#### Jocs i entreteniment
+
+- [ ] C33 · Només utilitzaré els jocs i serveis d'entreteniment aprovats, en les franges definides pels pares i respectant-ne l'edat recomanada.
+- [ ] C34 · No activaré el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
+- [ ] C35 · No faré compres de monedes virtuals ni obriré capses de botí de pagament sense permís específic.
+- [ ] C36 · Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activaré la reproducció automàtica ni notificacions que els pares no hagin autoritzat.
 
 #### Compres i subscripcions
 
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Els pares fixaran què es pot comprar, el pressupost i el mitjà de pagament. Cada transacció requereix la seva aprovació abans de confirmar-la.
-- [x] No guardaré targetes, compartiré codis de pagament ni faré transferències a tercers. Davant una petició de diners, consultaré els pares per una via coneguda.
-- [x] No contractaré proves gratuïtes amb renovació ni subscripcions pel meu compte. Revisarem la data de cancel·lació i els rebuts amb els pares.
-- [x] Avisaré si apareix un càrrec inesperat o una compra que no reconec. Els pares decidiran si es retira aquest permís.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
+- [ ] C41 · Els pares fixaran què es pot comprar, el pressupost i el mitjà de pagament. Cada transacció requereix la seva aprovació abans de confirmar-la.
+- [ ] C42 · No guardaré targetes, compartiré codis de pagament ni faré transferències a tercers. Davant una petició de diners, consultaré els pares per una via coneguda.
+- [ ] C43 · No contractaré proves gratuïtes amb renovació ni subscripcions pel meu compte. Revisarem la data de cancel·lació i els rebuts amb els pares.
+- [ ] C44 · Avisaré si apareix un càrrec inesperat o una compra que no reconec. Els pares decidiran si es retira aquest permís.
 
 #### IA i assistents
 
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Només utilitzaré eines d'IA i funcions autoritzades, amb una finalitat acordada. No utilitzaré bots de companyia o de rol sense un permís específic.
-- [x] No facilitaré a l'IA noms, dades familiars, converses privades, fotos identificables ni documents personals.
-- [x] No entregaré treballs generats per IA com si fossin meus. Verificaré els resultats i respectaré les normes de l'escola.
-- [x] No faré servir la IA per suplantar algú, crear imatges enganyoses o assetjar. Si una resposta em preocupa, la comentaré amb els pares.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
+- [ ] C45 · Només utilitzaré eines d'IA i funcions autoritzades, amb una finalitat acordada. No utilitzaré bots de companyia o de rol sense un permís específic.
+- [ ] C46 · No facilitaré a l'IA noms, dades familiars, converses privades, fotos identificables ni documents personals.
+- [ ] C47 · No entregaré treballs generats per IA com si fossin meus. Verificaré els resultats i respectaré les normes de l'escola.
+- [ ] C48 · No faré servir la IA per suplantar algú, crear imatges enganyoses o assetjar. Si una resposta em preocupa, la comentaré amb els pares.
 
 #### Ubicació i desplaçaments
 
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Els pares decidiran si cal compartir la ubicació, quan i amb quins familiars. No modificaré aquests ajustos sense autorització ni compartiré la ubicació amb altres persones.
-- [x] Avisaré si canvia el trajecte, l'hora o el lloc acordat. Si no puc contactar, seguiré el pla de seguretat pactat.
-- [x] Faré servir els mapes i els bitllets digitals aprovats només quan sigui segur aturar-me i mirar la pantalla.
-- [x] Els pares m'explicaran com i per què consulten la ubicació i en limitaran l'accés a les persones autoritzades; no la publicarem.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
+- [ ] C49 · Els pares decidiran si cal compartir la ubicació, quan i amb quins familiars. No modificaré aquests ajustos sense autorització ni compartiré la ubicació amb altres persones.
+- [ ] C50 · Avisaré si canvia el trajecte, l'hora o el lloc acordat. Si no puc contactar, seguiré el pla de seguretat pactat.
+- [ ] C51 · Faré servir els mapes i els bitllets digitals aprovats només quan sigui segur aturar-me i mirar la pantalla.
+- [ ] C52 · Els pares m'explicaran com i per què consulten la ubicació i en limitaran l'accés a les persones autoritzades; no la publicarem.
 
 #### Més autonomia
 
-- [ ] Afegir aquest capítol al contracte
-
-Aquest annex és una excepció limitada al contracte base. Només entra en vigor quan els pares han identificat expressament els usos autoritzats, han signat l'annex i han configurat els permisos corresponents. La resta de prohibicions i normes continuen vigents. Els pares poden revocar-lo en qualsevol moment.
-
-Apps, funcions o permisos concrets (obligatori per concedir l'excepció) _______
-
-Data de revisió del permís _______
-
-Sense cap ús concret escrit, l'annex no concedeix cap permís.
-
-- [x] Els pares descriuran el canvi concret de límit, horari o supervisió que autoritzen. La resta del control parental segueix actiu.
-- [x] El nou permís es provarà fins a la data de revisió escrita. Els pares decidiran si el mantenen, l'ajusten o el retiren.
-- [x] Explicaré com gestiono els límits i demanaré ajuda si em costa respectar-los. No ampliaré permisos per mi mateix.
-- [x] Els pares podran retornar al nivell anterior de control en cas d'incompliment o risc. Aquest annex no elimina la propietat dels pares ni autoritza altres categories.
-
-Data i signatures _______
-
-Pares o tutors _______   Fill o filla _______
+- [ ] C53 · Els pares descriuran el canvi concret de límit, horari o supervisió que autoritzen. La resta del control parental segueix actiu.
+- [ ] C54 · El nou permís es provarà fins a la data de revisió escrita. Els pares decidiran si el mantenen, l'ajusten o el retiren.
+- [ ] C55 · Explicaré com gestiono els límits i demanaré ajuda si em costa respectar-los. No ampliaré permisos per mi mateix.
+- [ ] C56 · Els pares poden recuperar el nivell de control anterior si hi ha un risc o incompleixo una norma. El smartphone continua sent seu.
 
 ### Límit de la supervisió
 
-El model preveu que els pares puguin accedir al mòbil i revisar-ne totes les parts, amb coneixement del fill. Feu-ho de manera transparent, proporcionada i amb finalitat de protecció, respectant els drets del menor i de terceres persones. La signatura no elimina el dret a la intimitat ni autoritza vigilància indiscriminada. Els controls d'Android i iPhone no permeten veure automàticament tot el contingut de les apps. És un acord educatiu, no una renúncia legal a drets.
+El model preveu que els pares puguin accedir al smartphone i revisar-ne totes les parts, amb coneixement del fill. Feu-ho de manera transparent, proporcionada i amb finalitat de protecció, respectant els drets del menor i de terceres persones. La signatura no elimina el dret a la intimitat ni autoritza vigilància indiscriminada. Els controls d'Android i iPhone no permeten veure automàticament tot el contingut de les apps. És un acord educatiu, no una renúncia legal a drets.
 
 [BOE · LO 1/1996, art. 4 (ES)](https://www.boe.es/buscar/act.php?id=BOE-A-1996-1069#a4) · [UNICEF · Online privacy](https://www.unicef.org/parenting/child-care/online-privacy)
 
 ### Models consultats i adaptats
 
-El model de cessió i supervisió pren idees dels acords d'iMOM, Empowering Parents, INCIBE i d'altres guies sobre el primer mòbil. L'AAP també proposa començar amb pocs usos, contrasenya coneguda pels pares i ampliació gradual. Hem adaptat aquests criteris a un contracte base estricte amb annexos independents.
+He adaptat idees dels models familiars següents. Els tres nivells són una proposta meva. Podeu mantenir el model estricte tant de temps com considereu oportú.
 
 [INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Control parental
 
-Tria el sistema del mòbil del fill. Tingues els dos dispositius actualitzats, connectats i a mà. Les opcions depenen de l’edat, el país i la versió. Marca cada pas quan l’hagis comprovat.
+Trieu el sistema del smartphone del fill i indiqueu si ja té compte personal. Tingueu els dos dispositius actualitzats, amb internet i a mà. Cada pas indica on es fa. Marqueu-lo quan l’hàgiu comprovat.
 
-Cada bloc comença al perfil del fill al teu dispositiu, tret que s’indiqui el contrari. Toca cada opció en ordre. Les captures externes orienten sobre el menú, el valor de l’exemple pot ser diferent. Tria el valor del text.
+Els noms dels menús poden variar amb l’idioma, el país, l’edat i la versió. Les imatges oficials s’obren només si les demaneu. Seguiu els valors del text. Una captura pot mostrar una altra tria.
 
 ## Android · Family Link
 
-### Al teu mòbil
-
-1. Instal·la Google Family Link.
-2. Obre Family Link.
-3. Inicia sessió amb el compte personal de l’adult.
+Family Link funciona al smartphone Android o iPhone de l’adult per gestionar l’Android del fill. El compte escolar no substitueix el personal. Si l’Android és reutilitzat, abans de treure cap compte feu còpia de les dades i consulteu Google. Aquesta guia no demana restablir-lo.
 
 [Google · 7158477](https://support.google.com/families/answer/7158477?hl=es)
 
-### Compte nou · Crea el compte
+### Prepareu Family Link
 
-1. Toca el perfil superior esquerre.
-2. Afegeix un fill. [Veure captura a188](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-1.webp)
-3. Tria crear un compte. [Veure captura a192](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-1-291x300.webp)
-4. Indica el nom.
-5. Posa la data de naixement real.
-6. Tria l’adreça. [Veure captura a193](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-2.1-291x300.webp)
-7. Crea una contrasenya única.
-8. Confirma el consentiment parental.
-9. Al nou Android, inicia sessió amb el compte del fill.
-10. Valida la supervisió quan t’ho demani. [Veure captura a194](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-3-291x300.webp)
+1. **Smartphone de l’adult** · Instal·la Google Family Link.
+2. **Smartphone de l’adult** · Obre Family Link.
+3. **Smartphone de l’adult** · Inicia sessió amb el compte personal de l’adult.
 
 [Google · 7103338](https://support.google.com/families/answer/7103338?hl=es)
 
-### Ja té compte · A l’Android del fill
+### Compte nou · Creeu el compte a l’Android nou
 
-1. Configuració
-2. Google [Veure captura a186](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-setup-1-291x300.webp)
-3. Tots els serveis
-4. Busca Infants i família.
-5. Controls parentals
-6. Comença [Veure captura a187](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-setup-3-291x300.webp)
-7. Tria el seu compte personal. [Veure captura a189](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-2-291x300.webp)
-8. Llegiu junts què es compartirà.
-9. El fill accepta la supervisió.
-10. Identifica’t com a adult quan t’ho demani. [Veure captura a190](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-3-291x300.webp)
+Si el compte ja està supervisat, inicieu-hi sessió a l’Android del fill i passeu a comprovar la vinculació. Si encara no ho està, comenceu amb el compte del fill obert al seu Android. Per a un compte nou en un Android ja configurat, creeu-lo primer a Family Link de l’adult amb Afegeix un fill i seguiu la guia de Google per afegir-lo.
+
+1. **Smartphone del fill** · Engegueu l’Android del fill.
+2. **Smartphone del fill** · Connecteu-lo a la xarxa Wi-Fi.
+3. **Smartphone del fill** · Avanceu fins a l’inici de sessió de Google.
+4. **Smartphone del fill** · Toqueu Crea un compte. Si no surt, obriu Més opcions.
+5. **Smartphone del fill** · Trieu Per al meu fill o filla, si apareix.
+6. **Smartphone del fill** · Introduïu el nom del fill.
+7. **Smartphone del fill** · Indiqueu la data de naixement real.
+8. **Smartphone del fill** · Completeu les dades que us demani Google.
+9. **Smartphone del fill** · Trieu l’adreça del fill.
+10. **Smartphone del fill** · Creeu una contrasenya única.
+11. **Smartphone del fill** · Quan es demani el consentiment, l’adult s’identifica en aquesta mateixa pantalla amb el seu compte.
+12. **Smartphone del fill** · Confirmeu la supervisió parental quan s’ofereixi.
+13. **Smartphone del fill** · Acabeu l’assistent fins que es mostri el compte del fill.
+
+[Google · 7103338](https://support.google.com/families/answer/7103338?hl=es)
+
+### Ja té compte · Activeu la supervisió del compte existent
+
+Si el compte ja està supervisat, inicieu-hi sessió a l’Android del fill i passeu a comprovar la vinculació. Si encara no ho està, comenceu amb el compte del fill obert al seu Android. Per a un compte nou en un Android ja configurat, creeu-lo primer a Family Link de l’adult amb Afegeix un fill i seguiu la guia de Google per afegir-lo.
+
+Si el compte ja està creat però l’Android és nou, inicieu-hi sessió amb el compte del fill durant la configuració. Després seguiu aquesta ruta si falta afegir la supervisió.
+
+1. **Smartphone del fill** · Configuració
+2. **Smartphone del fill** · Google
+3. **Smartphone del fill** · Tots els serveis
+4. **Smartphone del fill** · Busca Infants i família.
+5. **Smartphone del fill** · Controls parentals
+6. **Smartphone del fill** · Comença
+7. **Smartphone del fill** · Tria el seu compte personal.
+8. **Smartphone del fill** · Llegiu junts què es compartirà.
+9. **Smartphone del fill** · Identifica’t com a adult quan t’ho demani.
+10. **Smartphone del fill** · El fill accepta la supervisió.
 
 [Google · 9055704](https://support.google.com/families/answer/9055704?hl=es)
 
-### Torna al teu mòbil
+### Comproveu la vinculació
 
-1. Obre Family Link.
-2. Selecciona el fill.
-3. Comprova que hi apareix el seu Android.
+1. **Smartphone de l’adult** · Obre Family Link.
+2. **Smartphone de l’adult** · Selecciona el fill.
+3. **Smartphone de l’adult** · Comprova que hi apareix el seu Android.
+4. **Smartphone de l’adult** · Si no hi apareix, atureu-vos. Comproveu la connexió i que el compte actiu sigui el del fill abans de continuar.
 
 [Google · 7158477](https://support.google.com/families/answer/7158477?hl=es)
 
 ### Descàrregues de Google Play
 
-1. Controls
-2. Google Play [Veure captura a213](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-1-291x300.webp)
-3. Aprovacions de compres i baixades
-4. Demana aprovació per a
-5. Tot el contingut
-6. Torna a Google Play.
-7. Apps i jocs [Veure captura a215](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-2-291x300.webp)
-8. Tria la classificació adequada. Les apps ja aprovades poden no tornar a preguntar.
+Reviseu també les apps preinstal·lades i les instal·lacions anteriors. L’aprovació de Google Play no cobreix totes les botigues ni altres sistemes de pagament.
+
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Controls
+2. **Smartphone de l’adult** · Google Play
+3. **Smartphone de l’adult** · Aprovacions de compres i baixades
+4. **Smartphone de l’adult** · Demana aprovació per a
+5. **Smartphone de l’adult** · Tot el contingut
+6. **Smartphone de l’adult** · Torna a Google Play.
+7. **Smartphone de l’adult** · Apps i jocs
+8. **Smartphone de l’adult** · Tria la classificació adequada. Les apps ja aprovades poden no tornar a preguntar.
 
 [Google · 7039872](https://support.google.com/families/answer/7039872?hl=es)
 
 ### Apps instal·lades
 
-1. Temps de pantalla
-2. Límits de temps
-3. Límits d’aplicacions [Veure captura a206](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-3-291x300.webp)
-4. Toca una app prescindible.
-5. Desactiva Permesa.
-6. Fet
-7. Repeteix-ho per a altres botigues i navegadors. Algunes apps del sistema no es poden bloquejar.
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Temps de pantalla
+2. **Smartphone de l’adult** · Límits de temps
+3. **Smartphone de l’adult** · Límits d’aplicacions
+4. **Smartphone de l’adult** · Toca una app prescindible.
+5. **Smartphone de l’adult** · Desactiva Permesa.
+6. **Smartphone de l’adult** · Fet
+7. **Smartphone de l’adult** · Repeteix-ho per a altres botigues i navegadors. Algunes apps del sistema no es poden bloquejar.
 
 [Google · 7103028](https://support.google.com/families/answer/7103028?hl=es)
 
 ### Webs permesos a Chrome
 
-1. Controls
-2. Google Chrome i web [Veure captura a216](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-3-291x300.webp)
-3. Permet només els llocs aprovats.
-4. Gestiona els llocs
-5. Llocs aprovats
-6. Afegeix un lloc web. [Veure captura a218](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-5-291x300.webp)
-7. Escriu l’adreça exacta de l’escola.
-8. Confirma-la.
-9. Revisa els dominis que ja hi havia.
+Si heu autoritzat un web, afegiu-lo amb l’adreça exacta. Si no, salteu-vos l’alta i reviseu la llista existent.
+
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Controls
+2. **Smartphone de l’adult** · Google Chrome i web
+3. **Smartphone de l’adult** · Permet només els llocs aprovats.
+4. **Smartphone de l’adult** · Gestiona els llocs
+5. **Smartphone de l’adult** · Llocs aprovats
+6. **Smartphone de l’adult** · Afegeix un lloc web.
+7. **Smartphone de l’adult** · Escriu l’adreça exacta de l’escola.
+8. **Smartphone de l’adult** · Confirma-la.
+9. **Smartphone de l’adult** · Revisa els dominis que ja hi havia.
 
 [Google · 7087030](https://support.google.com/families/answer/7087030?hl=es)
 
 ### Filtre de cerca
 
-1. Controls
-2. Cerca de Google
-3. SafeSearch [Veure captura a219](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-6-291x300.webp)
-4. Filtra. Això només afecta els resultats de Google.
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Controls
+2. **Smartphone de l’adult** · Cerca de Google
+3. **Smartphone de l’adult** · SafeSearch
+4. **Smartphone de l’adult** · Filtra. Això només afecta els resultats de Google.
 
 [Google · 7086922](https://support.google.com/families/answer/7086922?hl=es)
 
 ### Permisos
 
-1. Controls
-2. Dispositius amb la sessió iniciada
-3. Selecciona l’Android.
-4. Permisos d’aplicacions
-5. Càmera
-6. Només els pares
-7. Retira els permisos antics innecessaris a la configuració de cada app al mòbil del fill.
-8. Repeteix el procés amb el micròfon.
-9. Repeteix-lo amb la ubicació.
+Si no podeu limitar una funció, manteniu l’app bloquejada o utilitzeu-la junts. Les restriccions d’un navegador o servei no cobreixen necessàriament els altres.
+
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Controls
+2. **Smartphone de l’adult** · Dispositius amb la sessió iniciada
+3. **Smartphone de l’adult** · Selecciona l’Android.
+4. **Smartphone de l’adult** · Permisos d’aplicacions
+5. **Smartphone de l’adult** · Càmera
+6. **Smartphone de l’adult** · Només els pares
+7. **Smartphone de l’adult** · Repeteix el procés amb el micròfon.
+8. **Smartphone de l’adult** · Repeteix-lo amb la ubicació.
 
 [Google · 10436839](https://support.google.com/families/answer/10436839?hl=es)
 
+### Permisos que ja s’havien concedit
+
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Temps de pantalla
+2. **Smartphone de l’adult** · Límits de temps
+3. **Smartphone de l’adult** · Límits d’aplicacions
+4. **Smartphone de l’adult** · Trieu una app.
+5. **Smartphone de l’adult** · Informació de l’aplicació
+6. **Smartphone de l’adult** · Permisos
+7. **Smartphone de l’adult** · Desactiveu un permís innecessari.
+8. **Smartphone de l’adult** · Repetiu-ho per a les altres apps. «Només els pares» no anul·la permisos antics.
+
+[Google · 10436839](https://support.google.com/families/answer/10436839?hl=es)
+
+### Contactes en Android compatible
+
+Aquesta ruta requereix un Android de l’adult compatible. Pot permetre grups amb un sol contacte aprovat i no controla WhatsApp. Si la funció no hi és, reviseu els contactes amb el fill i manteniu els xats no autoritzats bloquejats.
+
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Controls
+2. **Smartphone de l’adult** · Contactes, trucades i missatges
+3. **Smartphone de l’adult** · Comença o Afegeix contactes
+4. **Smartphone de l’adult** · Escriviu el nom de l’adult.
+5. **Smartphone de l’adult** · Introduïu-ne el número.
+6. **Smartphone de l’adult** · Desa
+7. **Smartphone de l’adult** · Torneu a Contactes, trucades i missatges.
+8. **Smartphone de l’adult** · Trucades i missatges permesos
+9. **Smartphone de l’adult** · Trieu Contactes que afegeixo i grups limitats.
+
+[Google · Family Link](https://support.google.com/families/answer/15843584?hl=es)
+
 ### Límit diari per dispositiu
 
-1. Temps de pantalla [Veure captura a199](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-usage-291x300.webp)
-2. Límits de temps [Veure captura a204](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-1-291x300.webp)
-3. Activa el límit diari. [Veure captura a205](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-2-291x300.webp)
-4. Horari setmanal
-5. Tria el dia.
-6. Fixa la durada.
-7. Fet
-8. Comprova els altres dies.
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Temps de pantalla
+2. **Smartphone de l’adult** · Límits de temps
+3. **Smartphone de l’adult** · Activa el límit diari. [Veure captura](https://storage.googleapis.com/support-kms-prod/Zub7jIDeQbrMmjWat3FHhBqmEt6jKwieKCQA)
+4. **Smartphone de l’adult** · Horari setmanal [Veure captura](https://storage.googleapis.com/support-kms-prod/htO31A0U3aXONZ7pfz2nMMvZch5OF8GPk5FA)
+5. **Smartphone de l’adult** · Tria el dia.
+6. **Smartphone de l’adult** · Fixa la durada.
+7. **Smartphone de l’adult** · Fet
+8. **Smartphone de l’adult** · Comprova els altres dies.
 
 [Google · 7103340](https://support.google.com/families/answer/7103340?hl=es)
 
 ### Descans nocturn
 
-1. Temps de pantalla
-2. Horaris
-3. Temps de descans [Veure captura a207](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-1-291x300.webp)
-4. Horari setmanal [Veure captura a208](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-2-291x300.webp)
-5. Marca els dies.
-6. Hora d’inici
-7. Hora final
-8. Fet
-9. Revisa les apps disponibles durant el descans. [Veure captura a209](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-3-291x300.webp)
-10. Repetiu-ho per a l’horari escolar si cal. [Veure captura a200](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-school-time-1-291x300.webp) [Veure captura a201](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-school-time-2-291x300.webp)
+Inici de cada bloc · Family Link → perfil del fill
+
+1. **Smartphone de l’adult** · Temps de pantalla
+2. **Smartphone de l’adult** · Horaris
+3. **Smartphone de l’adult** · Activeu Temps de descans si està apagat.
+4. **Smartphone de l’adult** · Horari setmanal
+5. **Smartphone de l’adult** · Marca els dies.
+6. **Smartphone de l’adult** · Hora d’inici
+7. **Smartphone de l’adult** · Hora final
+8. **Smartphone de l’adult** · Fet
+9. **Smartphone de l’adult** · Revisa les apps disponibles durant el descans.
+10. **Smartphone de l’adult** · Repetiu-ho per a l’horari escolar si cal.
 
 [Google · 15938652](https://support.google.com/families/answer/15938652?hl=es)
 
-### Proves al mòbil del fill
+### Reviseu les apps amb el fill
 
-1. Demaneu una app gratuïta mai instal·lada. Ha de quedar bloquejada o demanar permís.
-2. Obriu un web no aprovat. S’ha d’aturar.
-3. Obriu el web escolar. Ha de funcionar.
-4. Al mòbil adult programeu cinc minuts de descans ara.
-5. Durant el descans proveu d’obrir un joc bloquejat.
-6. Truqueu a casa. No proveu el número d’emergències.
-7. Restaureu l’horari habitual.
-8. Si alguna prova falla, reviseu el perfil, la sincronització i les excepcions abans del lliurament.
+Si no podeu limitar una funció, manteniu l’app bloquejada o utilitzeu-la junts. Les restriccions d’un navegador o servei no cobreixen necessàriament els altres.
+
+1. **Smartphone del fill** · Obriu la llista d’apps instal·lades.
+2. **Smartphone del fill** · Compareu-la amb el contracte.
+3. **Smartphone del fill** · Identifiqueu els jocs, xarxes i navegadors alternatius que no hi consten.
+4. **Smartphone del fill** · Confirmeu que ja no són accessibles. Si cal, reviseu les dades abans de desinstal·lar res.
+5. **Smartphone del fill** · Comproveu que la càmera respecta el que heu decidit.
+6. **Smartphone del fill** · Comproveu que compartir la ubicació respecta el que heu decidit.
+
+### Prova abans del lliurament
+
+1. **Smartphone del fill** · Intenteu instal·lar una app gratuïta nova. S’ha de bloquejar o demanar permís.
+2. **Smartphone de l’adult** · Si arriba una petició, denegueu-la.
+3. **Smartphone del fill** · Obriu un web no aprovat al navegador supervisat. S’ha de bloquejar o demanar permís.
+4. **Smartphone del fill** · Si heu acordat un web concret, comproveu que s’obre.
+5. **Smartphone del fill** · Proveu d’obrir una xarxa social bloquejada des d’una app o un enllaç. No hi ha d’haver accés lliure.
+6. **Smartphone de l’adult** · Anoteu l’horari de descans habitual.
+7. **Smartphone de l’adult** · Seguiu el bloc de descans per fer una prova breu ara.
+8. **Smartphone del fill** · Intenteu obrir una app restringida durant el descans.
+9. **Smartphone del fill** · Proveu de trucar a casa. No truqueu a emergències per fer proves.
+10. **Smartphone de l’adult** · Restaureu l’horari habitual.
+11. **Smartphone de l’adult** · Si alguna prova falla, reviseu el perfil, les excepcions i la sincronització. Repetiu la prova abans del lliurament.
 
 ## iOS 27
 
-### Al teu iPhone
+Aquesta ruta fa servir l’iPhone de l’adult que organitza la família o hi figura com a pare, mare o tutor. Trieu la versió dels menús de l’adult. Per comprovar-la, obriu Configuració → General → Informació → Versió de l’iOS. Si només teniu l’iPhone del fill, consulteu la ruta local d’Apple.
 
-1. Configuració
-2. Família (si no hi és, toca el teu nom i configura En família).
-3. Afegeix un membre. [Veure captura i18](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+### Prepareu En família
+
+1. **Smartphone de l’adult** · Obriu Configuració.
+2. **Smartphone de l’adult** · Si encara no teniu grup familiar, toqueu el nom de l’adult.
+3. **Smartphone de l’adult** · Trieu Família i completeu la configuració si cal.
+4. **Smartphone de l’adult** · Torneu a Configuració.
+5. **Smartphone de l’adult** · Obriu Família.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Compte nou · Compte propi
 
-1. Crea un compte infantil. [Veure captura i19](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
-2. Continua.
-3. Confirma que ets adult quan t’ho demani.
-4. Escriu el nom del fill.
-5. Introdueix la data de naixement real.
-6. Segueix la creació de l’adreça.
-7. Defineix una contrasenya única.
-8. Al seu iPhone, inicia sessió amb aquest compte.
+1. **Smartphone de l’adult** · Afegeix un membre [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+2. **Smartphone de l’adult** · Crea un compte infantil. [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
+3. **Smartphone de l’adult** · Continua.
+4. **Smartphone de l’adult** · Escriu el nom del fill.
+5. **Smartphone de l’adult** · Introdueix la data de naixement real.
+6. **Smartphone de l’adult** · Confirma que ets adult quan t’ho demani.
+7. **Smartphone de l’adult** · Segueix la creació de l’adreça.
+8. **Smartphone de l’adult** · Defineix una contrasenya única.
 
 [Apple · 102617](https://support.apple.com/es-es/102617)
 
 ### Ja té compte · Convida’l
 
-1. Convida altres persones.
-2. Envia la invitació al seu compte d’Apple.
-3. Que l’accepti al seu iPhone.
-4. Comprova que apareix a Família. Si ja hi figura, salta’t la invitació.
+Si el fill ja és al grup, salteu la invitació i comproveu l’inici de sessió al seu iPhone.
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+1. **Smartphone de l’adult** · Afegeix un membre
+2. **Smartphone de l’adult** · Convida altres persones.
+3. **Smartphone de l’adult** · Envia la invitació al seu compte d’Apple.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
+
+### Compte del fill a l’iPhone
+
+1. **Smartphone del fill** · Compte nou · Durant la configuració, inicieu sessió amb el compte d’Apple del fill. Ja té compte · Accepteu la invitació a Família si està pendent.
+2. **Smartphone del fill** · Comproveu a Configuració que el nom és el del fill.
+3. **Smartphone del fill** · Deseu el número de l’adult a Contactes.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Protegeix els ajustos
 
-1. Al seu iPhone, afegeix-te als seus contactes.
-2. Al teu iPhone obre Configuració.
-3. Família
-4. Nom del fill
-5. Codi i gestió
-6. Bloqueja els ajustos de Temps d’ús. [Veure captura i20](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-2-iphone-17-pro-manage-screen-time-child-lock-screen-time-settings.PNG)
-7. Tria quatre xifres diferents del codi del mòbil.
-8. Repeteix-les.
+Si no hi ha Codi i gestió, completeu primer la configuració dels controls parentals al perfil del fill. El codi de Temps d’ús és només per als adults.
+
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Codi i gestió
+2. **Smartphone de l’adult** · Bloqueja els ajustos de Temps d’ús. [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-2-iphone-17-pro-manage-screen-time-child-lock-screen-time-settings.PNG)
+3. **Smartphone de l’adult** · Tria quatre xifres diferents del codi del smartphone.
+4. **Smartphone de l’adult** · Repeteix-les.
 
 [Apple · 126533](https://support.apple.com/es-es/126533)
 
 ### Aprovació de descàrregues
 
-1. Apps i llocs web
-2. Restriccions
-3. Sol·licita la compra
-4. Activa la sol·licitud d’aprovació de compra.
+Demanar aprovació i bloquejar instal·lacions són opcions diferents. Si les bloquegeu, és normal que no arribi cap sol·licitud. Per afegir una app, l’adult pot habilitar la instal·lació temporalment i tornar a bloquejar-la després.
+
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Apps i llocs web
+2. **Smartphone de l’adult** · Restriccions
+3. **Smartphone de l’adult** · Sol·licita la compra
+4. **Smartphone de l’adult** · Activa la sol·licitud d’aprovació de compra.
 
 [Apple · 105055](https://support.apple.com/es-es/105055)
 
 ### Compres i bloqueig estricte
 
-1. Apps i llocs web
-2. App Store [Veure captura i22](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-app-store-in-app-purchases-allowed.PNG)
-3. Compres dins les apps
-4. Bloquejat
-5. Torna a App Store.
-6. Per impedir instal·lacions fins que les tornis a habilitar, toca Instal·lació d’apps.
-7. Bloquejat
-8. Si hi ha botigues alternatives, bloqueja-les.
-9. Si apareix la instal·lació des de webs, bloqueja-la.
+Inici del bloc · Configuració → Família → nom del fill
 
-[Apple · 118128](https://support.apple.com/es-es/118128)
-
-### Navegació a Safari i navegadors compatibles
-
-1. Apps i llocs web
-2. Restriccions
-3. Llocs web
-4. Filtratge
-5. Només els llocs web aprovats [Veure captura i26](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-web-filtering.PNG)
-6. Al seu iPhone obriu el web de l’escola.
-7. Si està bloquejat, demaneu permís.
-8. Aprova només l’adreça escolar al teu mòbil.
+1. **Smartphone de l’adult** · Apps i llocs web
+2. **Smartphone de l’adult** · App Store
+3. **Smartphone de l’adult** · Compres dins les apps
+4. **Smartphone de l’adult** · Bloquejat
+5. **Smartphone de l’adult** · Torna a App Store.
+6. **Smartphone de l’adult** · Per impedir instal·lacions fins que les tornis a habilitar, toca Instal·lació d’apps.
+7. **Smartphone de l’adult** · Bloquejat
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
+### Navegació a Safari i navegadors compatibles
+
+Si heu autoritzat un web, afegiu-lo amb l’adreça exacta. Si no, salteu-vos l’alta i reviseu la llista existent.
+
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Apps i llocs web
+2. **Smartphone de l’adult** · Restriccions
+3. **Smartphone de l’adult** · Llocs web
+4. **Smartphone de l’adult** · Filtratge
+5. **Smartphone de l’adult** · Només els llocs web aprovats [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-web-filtering.PNG)
+6. **Smartphone del fill** · Al seu iPhone obriu el web de l’escola.
+7. **Smartphone del fill** · Si està bloquejat, demaneu permís.
+8. **Smartphone de l’adult** · Autoritzeu només el web acordat si arriba la sol·licitud.
+
+[Apple · 127512](https://support.apple.com/es-es/127512)
+
 ### Revisa el que ja té
 
-1. Apps i llocs web
-2. Tria una app que no heu acordat. [Veure captura i27](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-allowed-blocked.PNG)
-3. Bloqueja l’app.
-4. Confirma el bloqueig.
-5. Repeteix-ho amb la resta d’apps i webs no acordats.
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Apps i llocs web
+2. **Smartphone de l’adult** · Tria una app que no heu acordat. [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-allowed-blocked.PNG)
+3. **Smartphone de l’adult** · Bloqueja l’app.
+4. **Smartphone de l’adult** · Confirma el bloqueig.
+5. **Smartphone de l’adult** · Repeteix-ho amb la resta d’apps i webs no acordats.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Telèfon, Missatges i FaceTime
 
-1. Contactes permesos
-2. Durant el temps d’ús [Veure captura i28](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-allowed-contacts-during-screen-time-allowed-contact-options.PNG)
-3. Només contactes
-4. Torna al perfil del fill.
-5. Seguretat en les comunicacions [Veure captura i29](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-communication-safety-on.PNG)
-6. Activa-la.
-7. Revisa per separat els xats d’altres apps.
+Comproveu per separat els xats de cada app al smartphone del fill. Aquest límit s’aplica a Telèfon, Missatges i FaceTime.
+
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Contactes permesos
+2. **Smartphone de l’adult** · Durant el temps d’ús
+3. **Smartphone de l’adult** · Només contactes
+4. **Smartphone de l’adult** · Torna al perfil del fill.
+5. **Smartphone de l’adult** · Seguretat en les comunicacions [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-communication-safety-on.PNG)
+6. **Smartphone de l’adult** · Activa-la.
+7. **Smartphone del fill** · Revisa per separat els xats d’altres apps.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Edat i canvis de compte
 
-1. Restriccions de contingut i privacitat [Veure captura i36](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-content-privacy-restrictions-siri-categories-allow-or-block.PNG)
-2. A Contingut, tria Apps.
-3. Tria la classificació per edat. [Veure captura i34](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-content-privacy-restrictions-movies.PNG)
-4. Torna a Restriccions de contingut i privacitat.
-5. Restriccions de privacitat
-6. Comptes
-7. No permetis canvis.
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Restriccions de contingut i privacitat
+2. **Smartphone de l’adult** · A Contingut, tria Apps.
+3. **Smartphone de l’adult** · Tria la classificació per edat.
+4. **Smartphone de l’adult** · Torna a Restriccions de contingut i privacitat.
+5. **Smartphone de l’adult** · Restriccions de privacitat
+6. **Smartphone de l’adult** · Comptes
+7. **Smartphone de l’adult** · No permetis canvis.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Límits
 
-1. Límits de temps [Veure captura i31](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-time-allowances-overview.PNG)
-2. Afegeix
-3. Tria les apps.
-4. Fixa la durada acordada.
-5. Confirma.
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Límits de temps [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-time-allowances-overview.PNG)
+2. **Smartphone de l’adult** · Afegeix
+3. **Smartphone de l’adult** · Tria les apps.
+4. **Smartphone de l’adult** · Fixa la durada acordada.
+5. **Smartphone de l’adult** · Confirma.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Horari nocturn
 
-1. Horaris de Temps d’ús
-2. Activa Horari.
-3. Afegeix un horari.
-4. Tria els dies. [Veure captura i32](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-screen-time-schedule-add-schedule-days-selected.PNG)
-5. Indica quan comença el descans.
-6. Indica quan acaba.
-7. Revisa les apps permeses en aquest horari.
-8. Desa.
+Inici del bloc · Configuració → Família → nom del fill
+
+1. **Smartphone de l’adult** · Horaris de Temps d’ús
+2. **Smartphone de l’adult** · Activa Horari.
+3. **Smartphone de l’adult** · Afegeix un horari.
+4. **Smartphone de l’adult** · Tria els dies. [Veure captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-screen-time-schedule-add-schedule-days-selected.PNG)
+5. **Smartphone de l’adult** · Indica quan comença el descans.
+6. **Smartphone de l’adult** · Indica quan acaba.
+7. **Smartphone de l’adult** · Revisa les apps permeses en aquest horari.
+8. **Smartphone de l’adult** · Desa.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
-### Proves al mòbil del fill
+### Altres botigues, si apareixen
 
-1. Demaneu una app gratuïta mai instal·lada. Ha de quedar bloquejada o demanar permís.
-2. Obriu un web no aprovat. S’ha d’aturar.
-3. Obriu el web escolar. Ha de funcionar.
-4. Al mòbil adult programeu cinc minuts de descans ara.
-5. Durant el descans proveu d’obrir un joc bloquejat.
-6. Truqueu a casa. No proveu el número d’emergències.
-7. Restaureu l’horari habitual.
-8. Si alguna prova falla, reviseu el perfil, la sincronització i les excepcions abans del lliurament.
+L’adult fa aquests ajustos a l’iPhone del fill amb el codi de Temps d’ús. Si l’opció no està disponible al país, passeu al bloc següent.
+
+1. **Smartphone del fill** · Configuració
+2. **Smartphone del fill** · Temps d’ús
+3. **Smartphone del fill** · Restriccions de contingut i privacitat
+4. **Smartphone del fill** · Instal·lacions i compres d’apps
+5. **Smartphone del fill** · Plataformes de descàrrega d’apps
+6. **Smartphone del fill** · No permetis
+7. **Smartphone del fill** · Torneu a Instal·lacions i compres.
+8. **Smartphone del fill** · Web
+9. **Smartphone del fill** · No permetis
+
+[Apple · 118128](https://support.apple.com/es-es/118128)
+
+### Reviseu les apps amb el fill
+
+Si no podeu limitar una funció, manteniu l’app bloquejada o utilitzeu-la junts. Les restriccions d’un navegador o servei no cobreixen necessàriament els altres.
+
+1. **Smartphone del fill** · Obriu la llista d’apps instal·lades.
+2. **Smartphone del fill** · Compareu-la amb el contracte.
+3. **Smartphone del fill** · Identifiqueu els jocs, xarxes i navegadors alternatius que no hi consten.
+4. **Smartphone del fill** · Confirmeu que ja no són accessibles. Si cal, reviseu les dades abans de desinstal·lar res.
+5. **Smartphone del fill** · Comproveu que la càmera respecta el que heu decidit.
+6. **Smartphone del fill** · Comproveu que compartir la ubicació respecta el que heu decidit.
+
+### Prova abans del lliurament
+
+1. **Smartphone del fill** · Intenteu instal·lar una app gratuïta nova. S’ha de bloquejar o demanar permís.
+2. **Smartphone de l’adult** · Si arriba una petició, denegueu-la.
+3. **Smartphone del fill** · Obriu un web no aprovat al navegador supervisat. S’ha de bloquejar o demanar permís.
+4. **Smartphone del fill** · Si heu acordat un web concret, comproveu que s’obre.
+5. **Smartphone del fill** · Proveu d’obrir una xarxa social bloquejada des d’una app o un enllaç. No hi ha d’haver accés lliure.
+6. **Smartphone de l’adult** · Anoteu l’horari de descans habitual.
+7. **Smartphone de l’adult** · Seguiu el bloc de descans per fer una prova breu ara.
+8. **Smartphone del fill** · Intenteu obrir una app restringida durant el descans.
+9. **Smartphone del fill** · Proveu de trucar a casa. No truqueu a emergències per fer proves.
+10. **Smartphone de l’adult** · Restaureu l’horari habitual.
+11. **Smartphone de l’adult** · Si alguna prova falla, reviseu el perfil, les excepcions i la sincronització. Repetiu la prova abans del lliurament.
 
 ## iOS 26
 
-### Al teu iPhone
+Aquesta ruta fa servir l’iPhone de l’adult que organitza la família o hi figura com a pare, mare o tutor. Trieu la versió dels menús de l’adult. Per comprovar-la, obriu Configuració → General → Informació → Versió de l’iOS. Si només teniu l’iPhone del fill, consulteu la ruta local d’Apple.
 
-1. Configuració
-2. Família (si no hi és, toca el teu nom i configura En família).
-3. Afegeix un membre. [Veure captura i18](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+### Prepareu En família
+
+1. **Smartphone de l’adult** · Obriu Configuració.
+2. **Smartphone de l’adult** · Si encara no teniu grup familiar, toqueu el nom de l’adult.
+3. **Smartphone de l’adult** · Trieu Família i completeu la configuració si cal.
+4. **Smartphone de l’adult** · Torneu a Configuració.
+5. **Smartphone de l’adult** · Obriu Família.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Compte nou · Compte propi
 
-1. Crea un compte infantil. [Veure captura i19](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
-2. Continua.
-3. Confirma que ets adult quan t’ho demani.
-4. Escriu el nom del fill.
-5. Introdueix la data de naixement real.
-6. Segueix la creació de l’adreça.
-7. Defineix una contrasenya única.
-8. Al seu iPhone, inicia sessió amb aquest compte.
+1. **Smartphone de l’adult** · Afegeix un membre
+2. **Smartphone de l’adult** · Crea un compte infantil.
+3. **Smartphone de l’adult** · Continua.
+4. **Smartphone de l’adult** · Escriu el nom del fill.
+5. **Smartphone de l’adult** · Introdueix la data de naixement real.
+6. **Smartphone de l’adult** · Confirma que ets adult quan t’ho demani.
+7. **Smartphone de l’adult** · Segueix la creació de l’adreça.
+8. **Smartphone de l’adult** · Defineix una contrasenya única.
 
 [Apple · 102617](https://support.apple.com/es-es/102617)
 
 ### Ja té compte · Convida’l
 
-1. Convida altres persones.
-2. Envia la invitació al seu compte d’Apple.
-3. Que l’accepti al seu iPhone.
-4. Comprova que apareix a Família. Si ja hi figura, salta’t la invitació.
+Si el fill ja és al grup, salteu la invitació i comproveu l’inici de sessió al seu iPhone.
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+1. **Smartphone de l’adult** · Afegeix un membre
+2. **Smartphone de l’adult** · Convida altres persones.
+3. **Smartphone de l’adult** · Envia la invitació al seu compte d’Apple.
 
-### Al teu iPhone
+[Apple · Family](https://support.apple.com/es-es/108380)
 
-1. Configuració
-2. Temps d’ús
-3. Nom del fill a Família
-4. Activitat d’apps i llocs web
-5. Activa l’activitat.
-6. Torna al perfil del fill.
-7. Bloqueja els ajustos de Temps d’ús.
-8. Introdueix un codi nou.
-9. Confirma’l.
+### Compte del fill a l’iPhone
 
-[Apple · 126533](https://support.apple.com/es-es/126533)
+1. **Smartphone del fill** · Compte nou · Durant la configuració, inicieu sessió amb el compte d’Apple del fill. Ja té compte · Accepteu la invitació a Família si està pendent.
+2. **Smartphone del fill** · Comproveu a Configuració que el nom és el del fill.
+3. **Smartphone del fill** · Deseu el número de l’adult a Contactes.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
+
+### Protegiu Temps d’ús
+
+Si no hi ha Codi i gestió, completeu primer la configuració dels controls parentals al perfil del fill. El codi de Temps d’ús és només per als adults.
+
+1. **Smartphone de l’adult** · Configuració
+2. **Smartphone de l’adult** · Temps d’ús
+3. **Smartphone de l’adult** · Nom del fill a Família
+4. **Smartphone de l’adult** · Activitat d’apps i llocs web
+5. **Smartphone de l’adult** · Activa l’activitat.
+6. **Smartphone de l’adult** · Torna al perfil del fill.
+7. **Smartphone de l’adult** · Si apareix, toqueu Gestiona el temps d’ús.
+8. **Smartphone de l’adult** · Bloqueja els ajustos de Temps d’ús.
+9. **Smartphone de l’adult** · Introdueix un codi nou.
+10. **Smartphone de l’adult** · Confirma’l.
+
+[Apple · iOS 26](https://support.apple.com/es-es/guide/iphone/iph272b4c4bd/26/ios/26)
 
 ### Descàrregues
 
-1. Restriccions de contingut i privacitat
-2. Activa les restriccions.
-3. Compres a iTunes i App Store
-4. Instal·lar apps
-5. No permetre
-6. Torna a Compres.
-7. Compres dins les apps
-8. No permetre
-9. Reviseu junts les apps ja instal·lades.
+Demanar aprovació i bloquejar instal·lacions són opcions diferents. Si les bloquegeu, és normal que no arribi cap sol·licitud. Per afegir una app, l’adult pot habilitar la instal·lació temporalment i tornar a bloquejar-la després.
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+Inici del bloc · Configuració → Temps d’ús → nom del fill
+
+1. **Smartphone de l’adult** · Restriccions de contingut i privacitat
+2. **Smartphone de l’adult** · Activa les restriccions.
+3. **Smartphone de l’adult** · Compres a iTunes i App Store
+4. **Smartphone de l’adult** · Instal·lar apps
+5. **Smartphone de l’adult** · No permetre
+6. **Smartphone de l’adult** · Torna a Compres.
+7. **Smartphone de l’adult** · Compres dins les apps
+8. **Smartphone de l’adult** · No permetre
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
+
+### Apps i funcions ja presents
+
+Inici del bloc · Configuració → Temps d’ús → nom del fill
+
+1. **Smartphone de l’adult** · Obriu Restriccions de contingut i privacitat.
+2. **Smartphone de l’adult** · Obriu Apps i funcions permeses.
+3. **Smartphone de l’adult** · Desactiveu les funcions integrades que no hàgiu autoritzat, com ara la càmera.
+4. **Smartphone de l’adult** · Torneu al perfil del fill.
+5. **Smartphone de l’adult** · Obriu Sempre permès.
+6. **Smartphone de l’adult** · Retireu les excepcions innecessàries.
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
 ### Navegació
 
-1. Restriccions de contingut i privacitat
-2. App Store, contingut, web i jocs
-3. Contingut web
-4. Només llocs web permesos
-5. Afegeix un lloc web.
-6. Escriu el nom de l’escola.
-7. Escriu l’URL.
-8. Desa.
+Si heu autoritzat un web, afegiu-lo amb l’adreça exacta. Si no, salteu-vos l’alta i reviseu la llista existent.
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+Inici del bloc · Configuració → Temps d’ús → nom del fill
+
+1. **Smartphone de l’adult** · Restriccions de contingut i privacitat
+2. **Smartphone de l’adult** · App Store, contingut, web i jocs
+3. **Smartphone de l’adult** · Contingut web
+4. **Smartphone de l’adult** · Només llocs web permesos
+5. **Smartphone de l’adult** · Afegeix un lloc web.
+6. **Smartphone de l’adult** · Escriu el nom de l’escola.
+7. **Smartphone de l’adult** · Escriu l’URL.
+8. **Smartphone de l’adult** · Desa.
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
 ### Descans
 
-1. Temps d’inactivitat
-2. Activa Programat.
-3. Marca els dies.
-4. Tria l’inici.
-5. Tria el final.
-6. Activa el bloqueig durant la inactivitat.
-7. Torna al perfil.
-8. Sempre permès
-9. Comprova el telèfon entre les excepcions.
+Inici del bloc · Configuració → Temps d’ús → nom del fill
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+1. **Smartphone de l’adult** · Temps d’inactivitat
+2. **Smartphone de l’adult** · Activa Programat.
+3. **Smartphone de l’adult** · Marca els dies.
+4. **Smartphone de l’adult** · Tria l’inici.
+5. **Smartphone de l’adult** · Tria el final.
+6. **Smartphone de l’adult** · Activa el bloqueig durant la inactivitat.
+7. **Smartphone de l’adult** · Torna al perfil.
+8. **Smartphone de l’adult** · Sempre permès
+9. **Smartphone de l’adult** · Comprova el telèfon entre les excepcions.
 
-### Proves al mòbil del fill
+[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/iphb0c7313c9/26/ios/26)
 
-1. Demaneu una app gratuïta mai instal·lada. Ha de quedar bloquejada o demanar permís.
-2. Obriu un web no aprovat. S’ha d’aturar.
-3. Obriu el web escolar. Ha de funcionar.
-4. Al mòbil adult programeu cinc minuts de descans ara.
-5. Durant el descans proveu d’obrir un joc bloquejat.
-6. Truqueu a casa. No proveu el número d’emergències.
-7. Restaureu l’horari habitual.
-8. Si alguna prova falla, reviseu el perfil, la sincronització i les excepcions abans del lliurament.
+### Altres botigues, si apareixen
+
+L’adult fa aquests ajustos a l’iPhone del fill amb el codi de Temps d’ús. Si l’opció no està disponible al país, passeu al bloc següent.
+
+1. **Smartphone del fill** · Configuració
+2. **Smartphone del fill** · Temps d’ús
+3. **Smartphone del fill** · Restriccions de contingut i privacitat
+4. **Smartphone del fill** · Instal·lacions i compres d’apps
+5. **Smartphone del fill** · Plataformes de descàrrega d’apps
+6. **Smartphone del fill** · No permetis
+7. **Smartphone del fill** · Torneu a Instal·lacions i compres.
+8. **Smartphone del fill** · Web
+9. **Smartphone del fill** · No permetis
+
+[Apple · 118128](https://support.apple.com/es-es/118128)
+
+### Reviseu les apps amb el fill
+
+Si no podeu limitar una funció, manteniu l’app bloquejada o utilitzeu-la junts. Les restriccions d’un navegador o servei no cobreixen necessàriament els altres.
+
+1. **Smartphone del fill** · Obriu la llista d’apps instal·lades.
+2. **Smartphone del fill** · Compareu-la amb el contracte.
+3. **Smartphone del fill** · Identifiqueu els jocs, xarxes i navegadors alternatius que no hi consten.
+4. **Smartphone del fill** · Confirmeu que ja no són accessibles. Si cal, reviseu les dades abans de desinstal·lar res.
+5. **Smartphone del fill** · Comproveu que la càmera respecta el que heu decidit.
+6. **Smartphone del fill** · Comproveu que compartir la ubicació respecta el que heu decidit.
+
+### Prova abans del lliurament
+
+1. **Smartphone del fill** · Intenteu instal·lar una app gratuïta nova. S’ha de bloquejar o demanar permís.
+2. **Smartphone de l’adult** · Si arriba una petició, denegueu-la.
+3. **Smartphone del fill** · Obriu un web no aprovat al navegador supervisat. S’ha de bloquejar o demanar permís.
+4. **Smartphone del fill** · Si heu acordat un web concret, comproveu que s’obre.
+5. **Smartphone del fill** · Proveu d’obrir una xarxa social bloquejada des d’una app o un enllaç. No hi ha d’haver accés lliure.
+6. **Smartphone de l’adult** · Anoteu l’horari de descans habitual.
+7. **Smartphone de l’adult** · Seguiu el bloc de descans per fer una prova breu ara.
+8. **Smartphone del fill** · Intenteu obrir una app restringida durant el descans.
+9. **Smartphone del fill** · Proveu de trucar a casa. No truqueu a emergències per fer proves.
+10. **Smartphone de l’adult** · Restaureu l’horari habitual.
+11. **Smartphone de l’adult** · Si alguna prova falla, reviseu el perfil, les excepcions i la sincronització. Repetiu la prova abans del lliurament.
 
 ## Guies per edat
 
@@ -708,37 +879,37 @@ Cada bloc comença al perfil del fill al teu dispositiu, tret que s’indiqui el
 
 L’AEP recomana evitar les pantalles fins als 6 anys inclosos. Admet com a excepció un contacte social breu amb una finalitat concreta i amb un adult al costat. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Encara no en té** Reserva el telèfon per als adults. Durant els àpats, explica què cuines i deixa que l’infant imiti els gestos. Per a les esperes, porta un conte petit. Ajornaria el mòbil propi. Deixa que triï la música amb tu i després apaga la pantalla. Practiqueu esperar torn amb un joc de taula.
+**Encara no en té** Reserva el telèfon per als adults. Durant els àpats, explica què cuines i deixa que l’infant imiti els gestos. Per a les esperes, porta un conte petit. Ajornaria el smartphone propi. Deixa que triï la música amb tu i després apaga la pantalla. Practiqueu esperar torn amb un joc de taula.
 
-**Ja té mòbil** Retira l’accés lliure. Substitueix primer el vídeo d’un àpat per una cançó compartida. Mantén el mateix ritual uns dies i després adapta l’hora del bany. Converteix-lo en dispositiu familiar sota custòdia adulta. Treu els vídeos curts i les botigues de l’abast. Avisa abans del final i ofereix-li dues activitats per després.
+**Ja té smartphone** Retira l’accés lliure. Substitueix primer el vídeo d’un àpat per una cançó compartida. Mantén el mateix ritual uns dies i després adapta l’hora del bany. Converteix-lo en dispositiu familiar sota custòdia adulta. Treu els vídeos curts i les botigues de l’abast. Avisa abans del final i ofereix-li dues activitats per després.
 
 **Les altres pantalles** Apaga la tele de fons. Si feu una videotrucada breu, seu al seu costat i anima l’avi a cantar amb vosaltres. Si mireu dibuixos, trieu abans una peça curta, sense reproducció automàtica. Dibuixeu-ne el final en paper.
 
-**Una conversa per començar** Ara guardo el mòbil. Quin conte mirem junts?
+**Una conversa per començar** Ara guardo el smartphone. Quin conte mirem junts?
 
 **Quan fem el següent pas?** Quan una rutina ja funciona sense pantalla, repetiu-la en un altre moment del dia. Si costa molt parar, escurça la sessió i acompanya el canvi. Evita oferir una altra pantalla per calmar-lo.
 
-### 7–12 · Un telèfon per a una necessitat concreta
+### 7–12 · Practicar amb un adult
 
 Dels 7 als 12, l’AEP proposa menys d’una hora diària incloent escola i deures. Si l’escola ja ho supera, parleu amb el tutor de les tasques obligatòries i protegiu joc, moviment i descans. Eviteu penalitzar el treball escolar. Limiteu l’accés a internet. Per als deures, l’AEP prioritza equips fixos amb supervisió adulta, fora del dormitori i del bany. Acordeu abans el temps i els continguts. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Encara no en té** Feu servir un ordinador compartit a la sala. Per buscar informació sobre un animal, obriu junts dos webs de confiança i compareu les respostes. Si comença a anar sol a escola, proveu el trajecte plegats. Pacteu on esperar si arribeu tard. Valoreu un telèfon bàsic per a trucades i SMS.
+**Encara no en té** Feu servir un ordinador compartit a la sala. Per buscar informació sobre un animal, obriu junts dos webs de confiança i compareu les respostes. Per parlar quan va sol, valoreu un telèfon sense internet. L’aprenentatge amb apps pot començar al vostre smartphone.
 
-**Ja té mòbil** Conserveu les trucades necessàries. Bloqueja la instal·lació lliure, els xats oberts i les compres. Trieu junts una sola app creativa i reviseu-la diumenge. Feu inventari de les apps. Manteniu trucades, transports i eines escolars necessàries. Atureu notificacions dels jocs i limiteu el navegador als webs acordats.
+**Ja té smartphone** Conserveu les trucades necessàries. Bloqueja la instal·lació lliure, els xats oberts i les compres. Trieu junts una sola app creativa i reviseu-la diumenge. Feu inventari de les apps. Manteniu trucades, transports i eines escolars necessàries. Atureu notificacions dels jocs i limiteu el navegador als webs acordats.
 
 **Les altres pantalles** A la consola, juga una partida amb ell. Desactiva el xat de veu amb desconeguts i elimina les targetes desades abans de deixar-li el comandament. Al portàtil escolar, separeu deures i lleure. Acabeu una tasca, tanqueu la tapa i feu una pausa abans de decidir si toca jugar.
 
 **Una conversa per començar** Si un jugador et promet monedes a canvi d’una foto, què pots fer?
 
-**Quan fem el següent pas?** Practiqueu sortir del joc sense respondre, buscar un adult i explicar què ha passat. Repetiu-ho abans d’obrir cap funció social. Si sap arribar sense GPS, trucar, rebutjar un missatge estrany i guardar el mòbil a l’hora pactada, parleu del següent permís concret.
+**Quan fem el següent pas?** Practiqueu com sortir d’un joc sense respondre a un desconegut, buscar un adult i explicar què ha passat. Manteniu la supervisió directa si ja té smartphone.
 
 ### 13–16 · Tenir grup sense estar sempre disponible
 
 Entre els 13 i els 16 anys l’AEP recomana menys de dues hores diàries inclosos l’escola i els deures. Aconsella endarrerir el smartphone i prioritzar trucades sense internet. Si decidiu donar-l’hi, comenceu amb poques funcions i supervisió explicada. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Encara no en té** Pregunteu què es perdria sense mòbil. Si són els plans del grup, acordeu un canal alternatiu amb una altra família. Per a desplaçaments, proveu primer trucades i SMS.
+**Encara no en té** Pregunteu quines activitats vol compartir amb els amics. Preserveu la invitació als plans per una altra via. Practiqueu amb el vostre smartphone com rebutjar una petició de dades i com deixar una app a l’hora prevista.
 
-**Ja té mòbil** Reviseu junts qui pot afegir-lo a grups, escriure-li i veure la foto. Silencieu els grups de nit. Pacteu què revisaràs en cas de risc i respecta la resta de converses.
+**Ja té smartphone** Si ja hi ha xats autoritzats, reviseu junts qui pot contactar-hi o afegir-lo a un grup. Silencieu els avisos nocturns. Expliqueu què revisareu i per què. Si encara no té xats, assageu com rebutjar una invitació.
 
 **Les altres pantalles** Proveu una setmana sense vídeos curts durant els deures, també a l’ordinador. Compareu l’hora d’acabar, l’humor i el descans, sense comptar només minuts.
 
@@ -752,7 +923,7 @@ A partir dels 17 no extrapolo el límit de l’AEP. Les cinc preguntes de l’AA
 
 **Encara no en té** Deixa que proposi un pressupost, una tarifa i les apps per estudiar, quedar i moure’s. Compareu què implica cada registre i com podria esborrar el compte.
 
-**Ja té mòbil** Que et mostri els ajustos que vol mantenir. Reviseu subscripcions, recuperació de comptes, doble factor i ubicació compartida. Retireu un control i poseu data per parlar-ne.
+**Ja té smartphone** Reviseu subscripcions, recuperació del compte, doble factor i ubicació. Si ja gestiona bé un límit, deixeu que l’administri i fixeu una revisió.
 
 **Les altres pantalles** En setmanes d’exàmens, que triï què silenciar a tots els dispositius i com protegir el son. Comproveu si el temps de joc s’ha desplaçat a la matinada.
 
@@ -842,9 +1013,9 @@ A Calgary, les mares de 1.994 infants van informar del temps de pantalla i del d
 
 [AEP (25) · Pediatric Research 2022](https://doi.org/10.1038/s41390-021-01572-w)
 
-### El mòbil dels adults
+### El smartphone dels adults
 
-Estudi transversal amb 10.048 adolescents. L’ús parental i la presència de pantalles als àpats i al dormitori s’associaven amb més problemes d’ús. No permet saber què va passar primer. Proveu un sopar en què també els adults deixin el mòbil fora.
+Estudi transversal amb 10.048 adolescents. L’ús parental i la presència de pantalles als àpats i al dormitori s’associaven amb més problemes d’ús. No permet saber què va passar primer. Proveu un sopar en què també els adults deixin el smartphone fora.
 
 [AEP (28) · Pediatric Research 2025](https://doi.org/10.1038/s41390-024-03243-y)
 
@@ -860,7 +1031,7 @@ El comitè cita un altre treball que associa més conflicte familiar i menys sup
 
 [AEP (30) · Acta Paediatrica 2024](https://doi.org/10.1111/apa.17349)
 
-## Què passa quan té mòbil propi?
+## Què canvia amb un smartphone propi?
 
 ### Adquirir-lo als 12
 
@@ -946,7 +1117,7 @@ Una revisió de 72 revisions troba resultats febles i irregulars per a l’ús g
 
 ### N’hi ha prou amb les normes de l’institut?
 
-SMART Schools va comparar 1.227 alumnes de 30 centres anglesos. Amb restriccions utilitzaven menys el mòbil dins l’escola, sense diferència clara en el benestar ni en l’ús total diari. És una fotografia transversal. Acordeu també què passa quan arriben a casa.
+SMART Schools va comparar 1.227 alumnes de 30 centres anglesos. Amb restriccions utilitzaven menys els telèfons estudiats dins l’escola, sense diferència clara en el benestar ni en l’ús total diari. És una fotografia transversal. Acordeu també què passa quan arriben a casa.
 
 [SMART Schools · 2025](https://pubmed.ncbi.nlm.nih.gov/40213498/)
 
@@ -992,14 +1163,14 @@ A Espanya, el 017 d’INCIBE ofereix ajuda gratuïta i confidencial en cibersegu
 
 Soc l’Albert, pare de quatre fills i professional de la tecnologia. Em preocupa com acompanyem els fills quan comencen a tenir una vida digital pròpia. Comparteixo el que he après com a pare. No soc expert en educació i aquesta guia no substitueix l’atenció professional.
 
-Per mi la tecnologia no és dolenta en si mateixa. Quan em plantejo donar un mòbil, em fixo en les apps i en el que permeten fer. Consultar un mapa, entrar en un xat o mirar vídeos sense fi són tres decisions diferents, encara que el dispositiu sigui el mateix.
+Per mi la tecnologia no és dolenta en si mateixa. Quan em plantejo donar un smartphone, em fixo en les apps i en el que permeten fer. Consultar un mapa, entrar en un xat o mirar vídeos sense fi són tres decisions diferents, encara que el dispositiu sigui el mateix.
 
-El meu criteri és bloquejar per defecte i autoritzar excepcions una per una. Primer asseguro les trucades necessàries i les eines d’accessibilitat. Després acordem per què obrim cada permís, quan el revisarem i què farà possible donar més autonomia. Cap filtre cobreix totes les vies d’accés.
+El motiu per donar-li el primer smartphone és poder acompanyar-lo mentre aprèn a gestionar-lo. Jo començaria amb tot bloquejat per defecte i només obriria les eines triades pels pares. Escoltaria totes les peticions i ampliaria l’autonomia quan el fill demostrés que sap gestionar-la.
 
 M’encantarà llegir altres punts de vista, idees que hàgiu provat a casa i articles que valgui la pena afegir.
 
 ## Privacitat
 
-GitHub Pages allotja la web. Per triar l’idioma, GeoJS rep la IP i n’estima la regió, sense GPS. La tria manual i els passos de configuració es desen al navegador. Sense analítica pròpia. La bústia de ChatGPT Sites desa tema, idioma, data i text per revisar propostes. En rebre nous enviaments s’eliminen els de més de 90 dies. L’Albert rep un resum privat a Outlook amb el correu opcional per poder respondre. Les còpies del correu segueixen la conservació de la bústia de destinació. Per limitar abusos, quan tenim la IP generem un identificador amb clau secreta que es desvincula en nous enviaments passades 24 hores. Pots demanar accés o supressió des d’aquest formulari.
+GitHub Pages allotja la web. Per triar l’idioma, GeoJS rep la IP i n’estima la regió, sense GPS. La tria manual i els passos de configuració es desen al navegador. Sense analítica pròpia. La bústia de ChatGPT Sites desa tema, idioma, data i text per revisar propostes. En rebre nous enviaments s’eliminen els de més de 90 dies. L’Albert rep un resum privat a Outlook amb el correu opcional per poder respondre. Les còpies del correu segueixen la conservació de la bústia de destinació. Per limitar abusos, quan tenim la IP generem un identificador amb clau secreta que es desvincula en nous enviaments passades 24 hores. Pots demanar accés o supressió des d’aquest formulari. PDF estàtic per idioma. Les dades del contracte es queden en memòria. El progrés es desa per sistema i tipus de compte. Les imatges externes només es demanen en obrir l’exemple. El proveïdor pot rebre l’adreça IP.
 
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [GeoJS](https://www.geojs.io/docs/v1/endpoints/geo/)

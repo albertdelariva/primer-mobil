@@ -1,16 +1,16 @@
-# Requisitos funcionales · Móvil en familia
+# Requisitos funcionales · Primer smartphone
 
-Las familias que valoran el primer móvil o ya lo han dado deben encontrar una acción útil sin iniciar sesión.
+Confiamos en nuestros hijos. ¿Cómo enseñarles a usar un smartphone de forma saludable, sentirse parte del grupo y saber cuándo desconectar? Empecemos juntos y démosles autonomía poco a poco.
 
-1. Abre con la conversación familiar. Sigue con acuerdo y controles. Deja edades e investigación para consulta. Portada con todos los recursos y la filosofía. Cada sección requiere enlace compartible y navegación atrás.
+1. Cómo plantear la entrega del primer smartphone → Contrato del primer smartphone → Control parental → Todo listo. ¿Y ahora cómo seguimos?
 
-2. Cuatro tramos con dos escenarios. A los 7–12 conservar los usos necesarios si ya tiene móvil.
+2. Para profundizar · Ya tiene smartphone · Guías por edad · Investigación · ¿Le dejo esta app?
 
 3. Seis preguntas sobre apps. Indicar la primera pendiente, permitir reiniciar y evitar valoraciones clínicas.
 
-4. Contrato de cesión con 20 cláusulas base preseleccionadas y 9 capítulos opcionales (36 cláusulas), desactivados por defecto. Autorización específica, alcance, revisión y firma por anexo. Vista previa e impresión del contrato completo o solo de anexos seleccionados. Reiniciar restaura el modelo base y desactiva todos los anexos.
+4. Guía en cinco partes y seguimiento hasta los 18 años. El contrato estricto se lee y descarga sin datos personales. Personalización opcional con tres puntos de partida, categorías, campos libres e impresión. Los tres modelos prohíben redes sociales inicialmente.
 
-5. Pasos individuales persistentes, contador y reinicio. Distinguir cuenta nueva y existente. Enlazar capturas y documentación oficial.
+5. Indicar el dispositivo en cada paso. Separar cuentas nuevas y existentes. Vincular documentación, mostrar ejemplos oficiales ampliables bajo demanda y terminar con pruebas y seguimiento.
 
 6. Separar evidencia, criterio personal y urgencias. Indicar ámbito territorial, límites y enlaces. Publicar el contenido en Markdown.
 
@@ -20,12 +20,8 @@ Las familias que valoran el primer móvil o ya lo han dado deben encontrar una a
 
 [Markdown](Guia.es.md)
 
-## Antes de abrir la caja
+## Personaliza el contrato
 
-Primer móvil → Contrato del móvil → Control parental
+Estricto · recomendado · Más permisivo · Laxo
 
-Propiedad y autoridad · Permisos iniciales · Supervisión y transparencia · Horarios y responsabilidad · Incumplimientos y retirada
-
-Mensajería y grupos · Navegación web · Cámara y fotos compartidas · Juegos y entretenimiento · Redes sociales y publicaciones · Compras y suscripciones · IA y asistentes · Ubicación y desplazamientos · Más autonomía
-
-Separar criterio de AEP de investigación posterior. Relacionar resultados, límites y decisiones familiares.
+Propiedad y autoridad · Permisos iniciales · ¿Qué puedo hacer con el smartphone? · Redes sociales y publicaciones · Supervisión y transparencia · Horarios y responsabilidad · Incumplimientos y retirada · Mensajería y grupos · Navegación web · Cámara y fotos compartidas · Juegos y entretenimiento · Compras y suscripciones · IA y asistentes · Ubicación y desplazamientos · Más autonomía

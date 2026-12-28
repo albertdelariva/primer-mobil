@@ -1,4 +1,4 @@
-# Plan de desarrollo · Móvil en familia
+# Plan de desarrollo · Primer smartphone
 
 1. Definir público y necesidades. Identificar Pages, inventariar páginas y separar buzón.
 
@@ -14,16 +14,17 @@
 
 [FR](FR.es.md) · [TR](TR.es.md) · [Markdown](Guia.es.md)
 
+
+## Cómo plantear la entrega del primer smartphone
+
+Guía en cinco partes y seguimiento hasta los 18 años. El contrato estricto se lee y descarga sin datos personales. Personalización opcional con tres puntos de partida, categorías, campos libres e impresión. Los tres modelos prohíben redes sociales inicialmente.
+
+Indicar el dispositivo en cada paso. Separar cuentas nuevas y existentes. Vincular documentación, mostrar ejemplos oficiales ampliables bajo demanda y terminar con pruebas y seguimiento.
+
 ## QA
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Contrato del móvil 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
-- Contacto 201 · 422 · 429
+- Estricto · recomendado → Más permisivo → Laxo · 20 / 26 / 40
+- PDF · A4 × 2
 - Investigación · 23
-
-## Capítulos para más adelante
-
-Contrato de cesión con 20 cláusulas base preseleccionadas y 9 capítulos opcionales (36 cláusulas), desactivados por defecto. Autorización específica, alcance, revisión y firma por anexo. Vista previa e impresión del contrato completo o solo de anexos seleccionados. Reiniciar restaura el modelo base y desactiva todos los anexos.
-
-La selección, alcance y fechas de los anexos también son volátiles. La vista previa excluye anexos desactivados; el modo de impresión de anexos oculta el contrato base. El editor no configura permisos reales.

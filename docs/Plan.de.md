@@ -1,4 +1,4 @@
-# Entwicklungsplan · Handy & Familie
+# Entwicklungsplan · Erstes Smartphone
 
 1. Bedarf eingrenzen. Pages ermitteln, Bestand prüfen und Postfach trennen.
 
@@ -14,16 +14,17 @@
 
 [FR](FR.de.md) · [TR](TR.de.md) · [Markdown](Guia.de.md)
 
+
+## So gelingt der Einstieg ins erste Smartphone
+
+Fünfteiliger Leitfaden bis zum 18. Lebensjahr. Strenge Vorlage ohne persönliche Daten lesen und herunterladen. Drei anpassbare Modelle mit Kategorien, Freitext und Druck. Soziale Netzwerke sind in allen drei Vorlagen gesperrt.
+
+Gerät pro Schritt nennen. Neue und vorhandene Konten trennen. Dokumentation verlinken, offizielle Bilder auf Wunsch vergrößern und mit Tests und Begleitung abschließen.
+
 ## QA
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Handyvertrag 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
-- Kontakt 201 · 422 · 429
+- Streng · empfohlen → Flexibler → Locker · 20 / 26 / 40
+- PDF · A4 × 2
 - Forschung · 23
-
-## Kapitel für später
-
-Leihvertrag mit 20 vorausgewählten Grundregeln und 9 optionalen Kapiteln (36 Regeln), standardmäßig deaktiviert. Konkrete Freigabe, Umfang, Prüftermin und Unterschriften je Anhang. Vorschau und Druck des gesamten Vertrags oder nur ausgewählter Anhänge. Zurücksetzen stellt die Grundregeln wieder her und deaktiviert alle Anhänge.
-
-Anhangauswahl, Umfang und Prüftermine liegen ebenfalls nur im Arbeitsspeicher. Die Vorschau lässt deaktivierte Anhänge aus, der Anhangdruck blendet den Grundvertrag aus. Der Editor verändert keine Geräteeinstellungen.

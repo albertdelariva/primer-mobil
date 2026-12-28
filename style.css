@@ -132,30 +132,83 @@ form p{font-size:1rem}form [role=status]{font-weight:700}
 @media(max-width:410px){.brand{white-space:normal;line-height:1.04}.bar .brand{min-width:0}.bar .brand img{width:1.8rem}.bar{gap:.65rem}.bar .brand{font-size:1.04rem}}
 @media(max-width:740px){h1,h2,.hero h1,.tile h3,.box h2{overflow-wrap:anywhere;hyphens:auto}html:lang(fr) .hero h1,html:lang(de) .hero h1{font-size:min(9vw,3.8rem)}}
 .resources{padding-bottom:.5rem}
-/* First-phone agreement: starter rules, optional permissions and printable annexes. */
 .contract-count{font-size:.96rem;font-weight:700;color:var(--blue);margin:.35rem 0 1rem}
 .scope-note{font-size:.95rem;background:#edf5ef;padding:1rem;border-radius:12px;margin:0 0 1.7rem}
-.addons{display:grid;gap:.8rem;margin:1.2rem 0 2rem}
-.addon-card{border:1px solid var(--rule);border-radius:14px;background:#fff;overflow:hidden}
-.addon-toggle{display:flex;align-items:flex-start;gap:.85rem;padding:1rem;cursor:pointer;line-height:1.3}
-.addon-toggle input{width:1.3rem;height:1.3rem;flex-shrink:0;accent-color:var(--blue);margin:.1rem 0}
-.addon-toggle span{flex:1}
-.addon-status{display:block;color:#565e70;font-size:.83rem;font-weight:400;margin-top:.35rem}
-.addon-card:has([data-addon]:checked){border-color:#408566;background:#f4faf6}
-.addon-card:has([data-addon]:checked) .addon-status{color:#256744;font-weight:700}
-.addon-options{padding:.2rem 1rem 1rem}
-.addon-options[hidden]{display:none}
-.addon-options>p{font-size:.91rem;margin:.5rem 0 1rem}
-.addon-options>label:not(.check){font-size:.95rem}
 .paper-actions{display:flex;flex-direction:column;align-items:stretch;gap:.7rem;background:white;padding:.7rem 0 .1rem}
 .paper-actions .line{font-size:.96rem;white-space:normal;text-align:center;padding:.5rem}
 .paper-actions button:disabled{opacity:.48;cursor:not-allowed}
-#preview h2#annex-title{display:none}
-#preview .initial-print-note,#preview .annex-terms{font-size:.88em;color:#3c4454;margin:1em 0}
-#preview .annex-heading{margin:1.8rem 0 1rem}
-#preview .printed-annex{border-top:1px solid var(--rule);padding:1rem 0;margin-top:1rem}
 #preview h3{margin:0 0 .6rem;font-size:1.22rem}
-#preview .annex-warning{font-size:.89em;color:#8a491a;font-weight:700}
 #preview .sign div{vertical-align:top}
 @media(min-width:961px){.paper-actions{position:sticky;bottom:-2rem;box-shadow:0 0 0 7px white}#print{position:static;box-shadow:none}}
-@media print{.paper-actions{display:none!important}.contract #preview h3{break-after:avoid}.contract #preview .printed-annex{break-before:page;border:0;padding:0;margin:0}.contract #preview .annex-heading{display:none}.print-addenda #baseAgreement,.print-addenda #base-title{display:none!important}.print-addenda #preview #annex-title{display:block}.print-addenda #preview .printed-annex:first-of-type{break-before:auto}.contract #preview .annex-warning{color:#111}.contract #preview .sign{break-inside:avoid}}
+.hero h1{font-size:clamp(2.65rem,4.35vw,3.8rem)}
+.hero h1 span{display:inline-block}
+.hero p{max-width:44ch}
+.resources .tile h3{font-size:clamp(1.2rem,1.65vw,1.43rem);text-wrap:pretty}
+.more{margin-top:1.75rem;border-top:1px solid var(--rule);padding:2rem 0;gap:1.35rem}
+.more>div{display:flex;flex-wrap:wrap;gap:.8rem 1.65rem}
+.more .line{font-size:1.04rem}
+.more h2{font-size:1.5rem;margin-right:auto}
+.lesson{margin:2.2rem 0 1.2rem}
+.lesson h2{font-size:1.75rem}
+.lesson p{margin:.8rem 0}
+.lesson+.lesson{border-top:1px solid var(--rule);padding-top:2rem}
+.lessons .btn+.lesson{margin-top:2.8rem}
+.first .head h1,.contract .head h1{font-size:clamp(2.25rem,4.5vw,3.75rem)}
+.contract .head,.contract-nav,.sample,.next-setup,.models,.edit-panel:not(:has([aria-expanded=true])){max-width:860px;margin-inline:auto}
+.contract-nav,.sample-head,.shot-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.contract-nav{justify-content:flex-start;gap:1rem 2rem;margin-bottom:1.4rem}
+.sample{background:#fff;border:1px solid var(--rule);border-radius:1.15rem;padding:clamp(1.1rem,3vw,2.4rem);box-shadow:0 6px 24px #17254609}
+.sample-head{border-bottom:1px solid var(--rule);padding-bottom:1.2rem}
+.sample-head h2{font-size:1.6rem;color:#185238}
+.sample-head p{margin:.55rem 0 0}
+.sample-head .btn{display:none}
+.terms h3{font-size:1.35rem;margin:1.45rem 0 .65rem}
+.terms ol{margin:.4rem 0;padding-left:1.6rem}
+.terms li{margin:.48rem 0;padding-left:.2rem}
+.terms li::marker{font-weight:bold;color:#214dbd}
+#preview .terms h3{font-size:1.12rem;margin:1rem 0 .5rem}
+.edit-panel{margin-top:1.55rem}
+#customToggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;border-radius:1rem;background:#dce5ff;font:700 1.55rem/1.2 var(--serif);padding:1.3rem;scroll-margin-top:1.25rem}
+#customToggle span{font:700 1.7rem DM}
+#editor{padding-top:1.4rem}
+.presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.preset{text-align:left;align-self:stretch;border:2px solid #d5d9de;padding:1.1rem 1.2rem;border-radius:1rem;background:white;display:flex;flex-direction:column;gap:.55rem}
+.preset strong{font-size:1.12rem;line-height:1.25}
+.preset span,.hint,.setup-note,.path{font-size:1rem;line-height:1.5}
+.preset[aria-pressed=true]{border-color:#214dbd;background:#edf2ff}
+.preset[aria-pressed=true] strong:before{content:'✓ ';color:var(--blue)}
+.next-setup{margin-top:2rem}
+.scope-note{margin-top:1rem}
+.columns{padding-top:1.2rem}
+.fields label:nth-child(4),.fields label:nth-child(3){grid-column:1/-1}
+.setup .hint,.contract .hint{color:#394969}
+.setup .fold summary{align-items:center;line-height:1.32}
+.setup .fold summary span{flex:1}
+.device{display:block;color:#15408f;font:700 .83rem/1.4 DM,sans-serif;margin:0 0 .24rem}
+.device.K{color:#8e421d}
+.setup .check>span{display:block;flex:1;min-width:0}
+.setup .check input{margin-top:.15rem}
+.setup .fold ol{padding-left:1.9rem}
+.setup .fold li{padding-left:.2rem}
+.setup .device-change{border-top:2px solid #90a4c4}
+.setup .path{border-radius:10px;background:#e6eefb;padding:.85rem 1rem;font-weight:bold}
+.setup .capture{margin:0 0 .9rem 2rem;text-align:left}
+.setup .omit{font-size:.92rem;margin:0 0 .85rem}
+.setup .omitted ol,.setup .omitted .path{display:none}
+.setup .manual{font-size:.95rem;background:#f4efe4;border-radius:10px;padding:.65rem .85rem}
+#shotDialog{border:0;border-radius:18px;padding:1rem 1.3rem;max-width:min(94vw,850px);width:100%;max-height:95vh;color:var(--ink);background:var(--cream)}
+#shotDialog::backdrop{background:#0b153ec0}
+.shot-bar{background:var(--cream);padding:.5rem 0;position:sticky;top:0;gap:.7rem;font-size:.95rem}
+.shot-bar .btn{padding:.68rem 1rem}
+#shotTitle{font-size:1.2rem;padding:.7rem 0}
+.shot-viewport{width:100%;max-height:63vh;overflow:auto;overscroll-behavior:contain;text-align:center;background:white;border-radius:10px}
+.shot-viewport img{display:block;width:auto;max-height:62vh;max-width:100%;margin:auto}
+.shot-viewport.zoomed img{height:auto;max-height:none;max-width:none;width:max(660px,145%)}
+.models .line,.line,button,.btn,.bar,.contract h3{overflow-wrap:anywhere;white-space:normal}
+#menu .popover{width:min(280px,86vw)}
+#menu .popover a{white-space:normal}
+@media(min-width:1151px) and (max-width:1320px){nav{gap:1rem}.bar{font-size:.92rem;gap:.75rem}}
+@media(max-width:960px){.hero h1{font-size:4.65vw}.hero p{font-size:1.06rem}.presets{grid-template-columns:1fr}.preset{gap:.3rem}.sample{font-size:1rem}.contract .columns{padding-top:0}}
+@media(max-width:740px){.hero h1,html:lang(fr) .hero h1,html:lang(de) .hero h1{font-size:clamp(1.9rem,8.35vw,3.4rem);hyphens:none}.brand{font-size:1.16rem}.hero p{font-size:1.08rem}.hero .actions .btn{padding:1rem 1.3rem}.more>div{display:grid;gap:1rem}.more{gap:.85rem;padding:1.6rem 0}.contract-nav{align-items:flex-start;flex-direction:column}.sample-head h2,.lesson h2{font-size:1.42rem}.sample .terms h3{font-size:1.23rem}.sample .terms li{line-height:1.49}.contract .btn,.setup .btn,.first .btn{text-align:center}.contract .fields{display:block}.setup .tabs{gap:.45rem}.setup .tabs a{font-size:.92rem}.shot-bar .btn{font-size:.86rem}.shot-bar{font-size:.86rem}#customToggle{font-size:1.28rem}.guide .lesson p{font-size:1.05rem}.contract .head h1,.first .head h1{font-size:2.13rem}#shotDialog{padding:.75rem}}
+@media(max-width:405px){.brand,.bar .brand{font-size:.98rem;white-space:normal}.brand img{width:1.7rem}.bar{gap:.4rem}.setup .fold summary{gap:.35rem}}
+@media print{.contract-nav,.next-setup,.edit-panel>button,.presets,#editor>.hint,#editor>.scope-note,.setup .omit,dialog{display:none!important}.contract:has(#editor:not([hidden])) .sample{display:none!important}.contract #editor{padding:0}.contract .sample{box-shadow:none;padding:0;border:none}.contract .terms h3{break-after:avoid}.contract .terms li{break-inside:avoid}.contract .columns{padding:0}.contract #paper{overflow:visible!important;max-height:none!important}.edit-panel{margin:0}.contract #preview h2{font-size:17pt}.contract #preview{font-size:10pt}.contract #preview .terms h3{font-size:12pt}.contract #preview .terms li{margin:.4em 0}.contract #preview .sign{break-inside:avoid}.contract .sample-head h2{font-size:15pt}.contract .terms h3{font-size:12pt}.setup .fold li{break-inside:avoid}}

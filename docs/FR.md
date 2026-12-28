@@ -1,16 +1,16 @@
-# Requisits funcionals · Mòbil en família
+# Requisits funcionals · Primer smartphone
 
-Famílies que valoren el primer mòbil i famílies que ja l’han donat han de trobar una acció útil sense iniciar sessió.
+Confiem en els nostres fills. Com els podem ensenyar a fer servir un smartphone de manera saludable, a sentir-se part del grup i a saber quan desconnectar? Comencem junts i donem-los autonomia a poc a poc.
 
-1. Obre el recorregut amb la conversa familiar. Continua amb l’acord i els controls. Deixa edats i recerca com a consulta. Portada amb accés a tots els recursos i a la filosofia. Cada secció ha de tenir una adreça compartible i admetre la navegació enrere.
+1. Com enfocar el lliurament del primer smartphone → Contracte del primer smartphone → Control parental → Tot preparat. I ara, com seguim?
 
-2. Quatre trams, dues situacions per tram. Als 7–12 cal conservar els usos imprescindibles si ja té mòbil.
+2. Per aprofundir-hi · Ja té smartphone · Guies per edat · Recerca · Li deixo aquesta app?
 
 3. Sis preguntes sobre apps. Indicar la primera comprovació pendent, permetre reiniciar i evitar presentar el resultat com una valoració clínica.
 
-4. Contracte de cessió amb 20 clàusules base preseleccionades i 9 capítols opcionals (36 clàusules), tots desactivats per defecte. Autorització específica, abast, revisió i signatura per annex. Previsualització i impressió del contracte complet o només dels annexos seleccionats. Reiniciar restaura el base i desactiva tots els annexos.
+4. Guia en cinc parts i seguiment fins als 18 anys. El model estricte es pot llegir i descarregar sense dades personals. La personalització opcional ofereix tres punts de partida, categories, camps lliures i impressió. Les xarxes estan prohibides als tres models inicials.
 
-5. Passos individuals persistents, comptador i reinici. Distingir compte nou i existent. Vincular captures d’exemple i documentació oficial.
+5. Cada instrucció indica el dispositiu. Separar compte nou i existent. Enllaçar documentació, mostrar exemples oficials ampliables a demanda i acabar amb les proves i el seguiment.
 
 6. Separar evidència, criteri personal i ajuda urgent. Mostrar abast territorial, límits dels estudis i enllaços originals. Fer accessible el corpus en Markdown.
 
@@ -20,12 +20,8 @@ Famílies que valoren el primer mòbil i famílies que ja l’han donat han de t
 
 [Markdown](Guia.md)
 
-## Abans d’obrir la capsa
+## Personalitza el contracte
 
-Primer mòbil → Contracte del mòbil → Control parental
+Estricte · recomanat · Més permissiu · Lax
 
-Propietat i autoritat · Permisos inicials · Supervisió i transparència · Horaris i responsabilitat · Incompliments i retirada
-
-Missatgeria i grups · Navegació web · Càmera i compartició d'imatges · Jocs i entreteniment · Xarxes socials i publicació · Compres i subscripcions · IA i assistents · Ubicació i desplaçaments · Més autonomia
-
-Separar el criteri de l’AEP de la recerca posterior. Relacionar resultats, límits i decisions familiars.
+Propietat i autoritat · Permisos inicials · Què puc fer amb el smartphone? · Xarxes socials i publicació · Supervisió i transparència · Horaris i responsabilitat · Incompliments i retirada · Missatgeria i grups · Navegació web · Càmera i compartició d'imatges · Jocs i entreteniment · Compres i subscripcions · IA i assistents · Ubicació i desplaçaments · Més autonomia

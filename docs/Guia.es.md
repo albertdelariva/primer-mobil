@@ -1,706 +1,877 @@
-# El primer móvil, paso a paso.
+# El primer smartphone, paso a paso.
 
-Quieres que pueda llamarte cuando salga a solas. También te preocupa qué pasará en el grupo de clase a las once de la noche. Prepara el primer smartphone desde la conversación hasta la primera semana de uso.
+Confiamos en nuestros hijos. ¿Cómo enseñarles a usar un smartphone de forma saludable, sentirse parte del grupo y saber cuándo desconectar? Empecemos juntos y démosles autonomía poco a poco.
 
-## Antes de abrir la caja
+## Cómo plantear la entrega del primer smartphone
 
-«Soy el único de clase que no tiene». Quizá lo has oído cien veces. O quizá tienes más prisa tú porque ahora vuelve a casa a solas. Las dos preocupaciones son legítimas. Empezad por escucharos, con el móvil todavía apagado.
+«¿Me dejaréis tener un smartphone?» Antes de responder, imaginad la primera tarde en casa. ¿Qué podrá hacer por su cuenta? ¿Qué queréis practicar juntos? ¿Y qué haréis cuando pida algo que todavía no queréis permitir?
 
-### ¿Qué cambiará mañana?
+### ¿Por qué darle un smartphone?
 
-Preguntadle qué haría el primer día. «Quiero enterarme de los planes del sábado» es distinto de «Quiero ver vídeos en el bus». Explicad también qué necesitáis vosotros. Completad «El móvil nos ayudará a…» con dos usos concretos.
+Quizá os diga que es el último de la clase. Preguntadle qué se está perdiendo. Si los amigos quedaron el sábado y nadie le avisó, duele. Podéis pedir que alguien le confirme los planes directamente sin abrirle todos los chats. Para llamar, avisar de un cambio o acordar dónde encontraros ya tenéis otras opciones.
 
-### ¿Es momento de un smartphone?
+Yo daría el paso cuando podamos enseñarle a gestionar internet, las apps y la atención que le piden. ¿Sabe parar y contaros si algo le incomoda? ¿Tenéis tiempo para practicar juntos? Si aún cuesta, probad con vuestro smartphone y fijad una fecha para volver a hablarlo.
 
-Para llamar, probad un teléfono básico. Si es por el grupo, averiguad cómo organizan los planes y si existe una alternativa. Para el mapa y el billete digital podéis empezar solo con esas herramientas. Si esperáis, poned fecha para volver a hablar.
+### Confiar y poner límites desde el primer día
 
-### Haced un ensayo
+Yo le diría «Confiamos en ti y te enseñaremos a usarlo. El smartphone es nuestro y te lo prestamos. Nosotros decidimos qué habilitamos, cuándo lo guardas y cuándo lo revisamos contigo. Puedes preguntarnos por cualquier app».
 
-Plantead tres situaciones. «El bus no llega y tienes un 3 % de batería». «Un compañero te pide una foto que no quieres enviar». «Mañana madrugas y el grupo no para». Que os enseñe qué haría. Si duda, practicad juntos antes de salir a solas.
+Empezaría con todo bloqueado salvo las funciones imprescindibles y las herramientas elegidas por los padres. Sin redes sociales, grupos, instalaciones libres ni navegación abierta. Practicad cómo consultar un horario en una web aprobada y cerrarla al terminar. Si pide un chat, escuchadle y decidid cuándo revisarlo. Insistir no cambia la norma.
 
-### El móvil sigue siendo de los padres
+### Escribid las reglas
 
-Explicad antes de entregarlo que los padres conservarán su propiedad, los códigos de acceso y el control de los permisos. Podréis pedir el teléfono y revisar cualquier parte, incluso contenidos y conversaciones cuando la supervisión lo requiera. El menor debe saberlo desde el primer día. Revisad de forma transparente y proporcionada.
+Leed juntos el contrato estricto. Concretad herramientas, horario y lugar de carga nocturna. Explicad que podéis pedirle el smartphone desbloqueado, qué podéis revisar para protegerle y qué pasará si incumple una norma.
 
-### El contrato del primer móvil
+Pedidle un ejemplo. «Si mañana te invitan a un grupo, ¿qué harás?» Debe saber que puede pedir ayuda sin miedo y que los padres deciden si se abre ese grupo. Anotad la primera revisión y firmad cuando todos lo hayáis entendido.
 
-Empezad con el contrato base. Los padres fijan qué se permite, los horarios y cuándo se devuelve el móvil. Las redes sociales, los juegos y la navegación libre empiezan prohibidos. Si se incumple una norma, los padres pueden retirar el móvil o volver a los permisos iniciales, conservando un medio seguro de contacto. Los capítulos adicionales solo entran en vigor cuando los padres los autorizan.
+### Llevad las reglas al smartphone
 
-### El día de la entrega
+Con el contrato delante, configurad la cuenta del menor y proteged los controles con una clave de adulto. Revisad apps instaladas, webs, compras y descanso. Si una herramienta útil incluye un chat que no podéis limitar, dejadla fuera o usadla juntos.
 
-Reservad tiempo sin prisas. Cread su cuenta, instalad lo imprescindible y configurad los límites en su presencia. Antes de salir, debe poder llamar a casa, pedir una app y saber qué pasa de noche. Probadlo con el móvil en sus manos.
+Antes de entregárselo, pedidle que abra una web autorizada, intente instalar una app y os llame durante el descanso. Corregid cualquier diferencia con lo escrito. Así sabréis qué pasa cuando aparece una petición de permiso.
 
-### La primera semana
+### Todo listo. ¿Y ahora cómo seguimos?
 
-Al día siguiente preguntad qué le ha gustado y sorprendido. A los siete días mirad qué ha interrumpido estudio, descanso o comidas. Al mes, que proponga un cambio. Probad uno solo y acordad cómo saber si ha funcionado.
+Al día siguiente, preguntadle qué ha podido hacer solo y dónde se ha atascado. Reservad diez minutos al cabo de una semana para hablar del descanso, los deberes y los amigos. Después, revisadlo cada mes o cuando haya un cambio importante.
 
-### Si ya tiene móvil
+### ¿Qué preguntamos?
 
-«Cuando te lo dimos quedaron cosas por hablar. También es responsabilidad nuestra». Empezad por una dificultad real. Si son los mensajes nocturnos, conservad contactos importantes y probad una semana de carga fuera del dormitorio. Explicad cada cambio antes y revisadlo después.
+«¿Cuándo te ha ayudado? ¿Cuándo te ha costado guardarlo? ¿Te has perdido algún plan? ¿Algo te ha incomodado?» Escuchad antes de abrir los informes. Mirad juntos un caso y decidid si algo debe cambiar. Podéis mantener los mismos permisos.
 
-## Contrato del móvil
+### ¿Cómo probar un permiso nuevo?
 
-El primer móvil es una cesión de los padres. Empezad por el contrato base, que deja claro quién tiene el control y qué se puede hacer desde el primer día. Solo cuando los padres lo decidan, añadid capítulos para autorizar otros usos. Los datos se quedan en esta pestaña y se borran al recargar.
+Si respeta los horarios y sabe pedir ayuda, probad dos semanas un chat con un contacto conocido, si la edad y el servicio lo permiten. Practicad silenciar, bloquear y salir. Mantened cerrados grupos y redes. Anotad el cambio en el contrato, ajustad los controles y probadlos. Al final, decidid si mantenerlo, limitarlo o retirarlo.
 
-### Contrato de cesión de mi primer móvil
+### ¿Y si incumple una norma?
 
-Hijo o hija _______
-Padres o tutores _______
-Fecha de revisión _______
-Apps y herramientas autorizadas inicialmente (lista cerrada) _______
-Horarios y lugar de carga _______
+Si reinstala un juego a escondidas, bloqueadlo y averiguad cómo ha entrado. Los padres decidís si retiráis el smartphone y qué debe demostrar para recuperarlo. Acordad cuándo hablarlo de nuevo. Ante una amenaza, protegedle primero. Pedir ayuda debe ser seguro incluso tras un error.
 
-La lista inicial no permite activar categorías reservadas a los anexos. Si una función de este tipo está dentro de una app autorizada, debe quedar bloqueada hasta que los padres la autoricen expresamente. Las llamadas de emergencia deben estar siempre disponibles.
+### ¿Hasta cuándo acompañarle?
 
-### Contrato base · desde el primer día
+Es mi propuesta como padre. Antes de los 13, si ya tiene smartphone, mantendría lo imprescindible bajo supervisión directa. De 13 a 15, probaría funciones concretas con revisiones frecuentes. A los 16 y 17, si sabe ponerse límites y resolver incidentes, le dejaría gestionar horarios y avisos y espaciaría las revisiones. A los 18, revisaría los accesos compartidos y cerraría la supervisión parental, conservando solo acuerdos voluntarios entre adultos. Ningún cumpleaños abre automáticamente una red social.
+
+### Si ya tiene smartphone, ¿por dónde empezamos?
+
+Haced juntos una lista de lo que usa de verdad. Separad lo que necesita para estudiar, desplazarse o mantener el contacto de las funciones que le quitan tiempo o le hacen sentir mal. Preguntadle qué le dolería perder. Si hay peligro inmediato, actuad ya.
+
+Podéis decirle «Cuando te lo dimos quedaron cosas por hablar. El domingo revisaremos las apps y por la noche lo cargaremos en la cocina». Elegid el contrato más cercano al uso actual. Marcad las excepciones que queréis mantener. En la guía técnica elegid la cuenta existente y probad los cambios juntos. Revisadlo en una semana.
+
+## Contrato del primer smartphone
+
+Recomiendo empezar por el modelo estricto. Leedlo juntos y descargadlo sin rellenar nada. Para adaptarlo podéis elegir otro punto de partida y cambiar cada cláusula.
+
+[Descarga el contrato estricto en PDF](../pdf/primer-smartphone-es.pdf)
+
+Estricto · recomendado
+
+### Propiedad y autoridad
+
+- Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+- El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+- Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+- Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
+
+### Permisos iniciales
+
+- Puedo llamar y enviar SMS a contactos aprobados. Salvo emergencias, solo usaré las apps y webs de la lista para los usos indicados. Ante la duda preguntaré primero.
+- No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+
+### ¿Qué puedo hacer con el smartphone?
+
+- Empiezo solo con herramientas imprescindibles y webs concretas aprobadas. Quedan cerrados chats, grupos, cámara, juegos, entretenimiento, navegación libre, compras, IA y ubicación compartida.
+
+### Redes sociales y publicaciones
+
+- Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+
+### Supervisión y transparencia
+
+- Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+- Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+- No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+- No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+
+### Horarios y responsabilidad
+
+- El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+- No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+- Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+- Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
+
+### Incumplimientos y retirada
+
+- Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+- Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+- Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+- Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+
+Apps, webs y usos autorizados por los padres __________
+
+Horarios y lugar de carga __________
+
+Fecha de revisión __________
+
+Fecha y firmas __________
+
+### Personaliza el contrato
+
+Todos los campos son opcionales. El texto se queda en esta pestaña y se pierde al recargarla. Podéis dejarlos en blanco y escribir a mano.
+
+Cambiar de modelo sustituye las casillas marcadas y conserva el texto. Marcar normas sobre una actividad no la autoriza por sí solo. Escribid las excepciones en la lista y configuradlas en el dispositivo.
+
+#### Estricto · recomendado
+
+Solo herramientas esenciales y webs concretas aprobadas. Sin chats, juegos ni redes.
+
+C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20
+
+#### Más permisivo
+
+Añade mensajes individuales a contactos aprobados y cámara para uso personal. Sin grupos.
+
+C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C57, C21, C23, C24, C29, C31, C32
+
+#### Laxo
+
+Admite también grupos concretos, juegos acordados y más autonomía con los horarios. Las redes siguen cerradas.
+
+C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C58, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C53, C54, C55, C56
 
 #### Propiedad y autoridad
 
-- [x] El móvil, la línea y las cuentas que mis padres gestionan para mí siguen bajo su responsabilidad. El dispositivo es propiedad de mis padres y me lo prestan.
-- [x] El uso del móvil es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
-- [x] Si mis padres me piden el móvil, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
-- [x] Ningún permiso nuevo se adquiere por edad, por insistencia o porque lo tengan los amigos. Solo los padres pueden aprobar un anexo con los usos concretos y habilitarlos.
+- [ ] C1 · Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+- [ ] C2 · El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+- [ ] C3 · Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+- [ ] C4 · Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
 
 #### Permisos iniciales
 
-- [x] Al principio solo puedo llamar y enviar SMS a contactos aprobados y usar las herramientas incluidas expresamente en la lista inicial. Todo lo que no consta está prohibido.
-- [x] Prohibidas las redes sociales, perfiles, publicaciones y vídeos cortos con feed, también vía navegador u otros dispositivos para eludir el bloqueo. Solo una futura autorización específica de los padres puede abrir esta categoría.
-- [x] También quedan inicialmente prohibidos los chats y grupos por apps, la navegación web libre, juegos, entretenimiento, compras y asistentes de IA. Cada categoría requiere su permiso específico. También quedan desactivadas la cámara, la compartición de imágenes y la ubicación compartida hasta su autorización.
-- [x] No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+- [ ] C5 · Puedo llamar y enviar SMS a contactos aprobados. Salvo emergencias, solo usaré las apps y webs de la lista para los usos indicados. Ante la duda preguntaré primero.
+- [ ] C8 · No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
 
-#### Supervisión y transparencia
+#### ¿Qué puedo hacer con el smartphone?
 
-- [x] Mis padres conocerán en todo momento el código del móvil y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
-- [x] Sé que mis padres pueden pedir acceso y revisar cualquier parte del móvil para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
-- [x] No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
-- [x] No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+Elegid como máximo una de las tres opciones de uso. Para un acuerdo a medida, desmarcad las tres y detallad los usos permitidos en la lista.
 
-#### Horarios y responsabilidad
-
-- [x] El móvil se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
-- [x] No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
-- [x] Cuando salga por mi cuenta mantendré el móvil cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
-- [x] Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el móvil al cruzar la calle, en bicicleta o en actividades que requieren atención.
-
-#### Incumplimientos y retirada
-
-- [x] Si incumplo una norma, mis padres podrán bloquear apps o retirarme el móvil inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
-- [x] Mis padres también pueden reducir permisos o suspender el uso si el móvil perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
-- [x] Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el móvil, mantendremos una vía segura de contacto y emergencia.
-- [x] Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
-
-Otros acuerdos de casa _______
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
-
-### Capítulos para más adelante
-
-Todos están desactivados por defecto. Activad uno solo cuando queráis autorizar ese uso concreto. Indicad qué apps o funciones se autorizan y la fecha de revisión. Podéis imprimir solo los capítulos nuevos y añadirlos al contrato original. Marcar una casilla aquí no modifica los controles del teléfono.
-
-#### Mensajería y grupos
-
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Solo usaré las apps de mensajería autorizadas y hablaré con contactos aprobados por mis padres.
-- [x] Mis padres deben autorizar cada grupo. No aceptaré desconocidos ni quedaré con contactos en línea por mi cuenta.
-- [x] No participaré en burlas, exclusiones, amenazas ni reenvíos de contenido humillante. Si ocurre, lo comunicaré a mis padres.
-- [x] Respetaré el horario de mensajería, silenciaré los grupos cuando corresponda y no me sentiré obligado a responder de inmediato.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
-
-#### Navegación web
-
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Solo visitaré los sitios web o categorías expresamente aprobados. Se mantendrán activos los filtros y el navegador autorizado.
-- [x] No introduciré datos personales, contraseñas, direcciones ni datos familiares en webs sin permiso.
-- [x] No abriré enlaces sospechosos, archivos inesperados ni anuncios que pidan descargar cosas. Consultaré a mis padres antes de continuar.
-- [x] Si llego a contenido sexual, violento o incómodo, lo cerraré y lo contaré a mis padres. Comprobaré la fiabilidad de la información antes de compartirla.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
-
-#### Cámara y fotos compartidas
-
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Solo haré fotos o vídeos de personas con su consentimiento. No usaré la cámara en espacios privados como baños o vestuarios.
-- [x] Solo enviaré imágenes por vías aprobadas y cuando las personas que aparecen lo permitan. Este anexo no autoriza publicar en redes sociales.
-- [x] No crearé, pediré ni reenviaré imágenes íntimas. Ante presión o amenaza, pediré ayuda enseguida y no difundiré el contenido.
-- [x] No compartiré imágenes que revelen domicilio, colegio, documentos, ubicación u otros datos personales sin autorización.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
-
-#### Juegos y entretenimiento
-
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Solo usaré juegos y servicios de entretenimiento aprobados, en las franjas que fijen mis padres y respetando su edad recomendada.
-- [x] No activaré el chat de voz, el multijugador con desconocidos ni las funciones sociales internas sin autorización expresa.
-- [x] No realizaré compras, aceptaré monedas virtuales a cambio de dinero ni abriré cajas de botín de pago sin permiso específico.
-- [x] Cuando acabe el tiempo dejaré de jugar aunque la partida no haya terminado. No activaré reproducción automática ni notificaciones no autorizadas.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
+- [ ] C7 · Empiezo solo con herramientas imprescindibles y webs concretas aprobadas. Quedan cerrados chats, grupos, cámara, juegos, entretenimiento, navegación libre, compras, IA y ubicación compartida.
+- [ ] C57 · Puedo usar los chats individuales indicados con contactos aprobados y la cámara para fotos personales. Grupos, envío de fotos, juegos, compras, IA, ubicación compartida y navegación libre siguen cerrados.
+- [ ] C58 · Puedo organizar mi tiempo dentro de los límites acordados, usar la cámara y entrar en los chats, grupos y juegos que mis padres anoten en la lista. Las compras, la IA, la ubicación compartida y la navegación libre siguen cerradas.
 
 #### Redes sociales y publicaciones
 
-- [ ] Añadir este capítulo al contrato
+Autorizar una red sustituye la prohibición general. Especificad el nombre y los usos permitidos en la lista.
 
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+- [ ] C6 · Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+- [ ] C37 · Solo podré usar la red social que mis padres indiquen en la lista, si cumplo la edad del servicio y la normativa aplicable.
+- [ ] C38 · Mantendré el perfil privado, verificaré seguidores y contactos con mis padres y no aceptaré desconocidos. No crearé perfiles alternativos ni mentiré sobre mi edad.
+- [ ] C39 · No publicaré datos personales ni fotos de otros sin permiso. Mensajes directos, emisiones en directo, comentarios abiertos y publicaciones públicas quedan bloqueados salvo autorización específica.
+- [ ] C40 · Respetaré el límite específico de la red y contaré cualquier acoso, comparación que me haga sentir mal o contacto inquietante. Mis padres podrán suspenderla enseguida.
 
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+#### Supervisión y transparencia
 
-Fecha de revisión del permiso _______
+- [ ] C9 · Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+- [ ] C10 · Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+- [ ] C11 · No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+- [ ] C12 · No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
 
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
+#### Horarios y responsabilidad
 
-- [x] Este capítulo solo puede abrirse cuando mis padres lo consideren adecuado y se cumplan la edad mínima del servicio y la normativa aplicable. Solo se autoriza la red escrita aquí.
-- [x] Mantendré el perfil privado, verificaré seguidores y contactos con mis padres y no aceptaré desconocidos. No crearé perfiles alternativos ni mentiré sobre mi edad.
-- [x] No publicaré datos personales ni fotos de otros sin permiso. Mensajes directos, emisiones en directo, comentarios abiertos y publicaciones públicas quedan bloqueados salvo autorización específica.
-- [x] Respetaré el límite específico de la red y contaré cualquier acoso, comparación que me haga sentir mal o contacto inquietante. Mis padres podrán suspenderla enseguida.
+- [ ] C13 · El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+- [ ] C14 · No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+- [ ] C15 · Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+- [ ] C16 · Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
 
-Fecha y firmas _______
+#### Incumplimientos y retirada
 
-Padres o tutores _______   Hijo o hija _______
+- [ ] C17 · Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+- [ ] C18 · Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+- [ ] C19 · Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+- [ ] C20 · Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+
+#### Mensajería y grupos
+
+- [ ] C21 · Solo usaré las apps de mensajería autorizadas y hablaré con contactos aprobados por mis padres.
+- [ ] C22 · Mis padres deben autorizar cada grupo. No aceptaré desconocidos ni quedaré con contactos en línea por mi cuenta.
+- [ ] C23 · No participaré en burlas, exclusiones, amenazas ni reenvíos de contenido humillante. Si ocurre, lo comunicaré a mis padres.
+- [ ] C24 · Respetaré el horario de mensajería, silenciaré los grupos cuando corresponda y no me sentiré obligado a responder de inmediato.
+
+#### Navegación web
+
+- [ ] C25 · Solo visitaré los sitios web o categorías expresamente aprobados. Se mantendrán activos los filtros y el navegador autorizado.
+- [ ] C26 · No introduciré datos personales, contraseñas, direcciones ni datos familiares en webs sin permiso.
+- [ ] C27 · No abriré enlaces sospechosos, archivos inesperados ni anuncios que pidan descargar cosas. Consultaré a mis padres antes de continuar.
+- [ ] C28 · Si llego a contenido sexual, violento o incómodo, lo cerraré y lo contaré a mis padres. Comprobaré la fiabilidad de la información antes de compartirla.
+
+#### Cámara y fotos compartidas
+
+- [ ] C29 · Solo haré fotos o vídeos de personas con su consentimiento. No usaré la cámara en espacios privados como baños o vestuarios.
+- [ ] C30 · Antes de enviar una imagen pediré permiso a quienes aparecen y a mis padres. Solo la compartiré por el canal autorizado.
+- [ ] C31 · No crearé, pediré ni reenviaré imágenes íntimas. Ante presión o amenaza, pediré ayuda enseguida y no difundiré el contenido.
+- [ ] C32 · No compartiré imágenes que revelen domicilio, colegio, documentos, ubicación u otros datos personales sin autorización.
+
+#### Juegos y entretenimiento
+
+- [ ] C33 · Solo usaré juegos y servicios de entretenimiento aprobados, en las franjas que fijen mis padres y respetando su edad recomendada.
+- [ ] C34 · No activaré el chat de voz, el multijugador con desconocidos ni las funciones sociales internas sin autorización expresa.
+- [ ] C35 · No realizaré compras, aceptaré monedas virtuales a cambio de dinero ni abriré cajas de botín de pago sin permiso específico.
+- [ ] C36 · Cuando acabe el tiempo dejaré de jugar aunque la partida no haya terminado. No activaré reproducción automática ni notificaciones no autorizadas.
 
 #### Compras y suscripciones
 
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Mis padres fijarán qué se puede comprar, el presupuesto y el medio de pago. Cada transacción requiere su aprobación antes de confirmarla.
-- [x] No guardaré tarjetas, compartiré códigos de pago ni haré transferencias a terceros. Ante una petición de dinero, consultaré a mis padres por una vía conocida.
-- [x] No contrataré pruebas gratuitas con renovación ni suscripciones por mi cuenta. Revisaremos la fecha de cancelación y los recibos con mis padres.
-- [x] Avisaré si aparece un cargo inesperado o una compra que no reconozco. Mis padres decidirán si retiran este permiso.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
+- [ ] C41 · Mis padres fijarán qué se puede comprar, el presupuesto y el medio de pago. Cada transacción requiere su aprobación antes de confirmarla.
+- [ ] C42 · No guardaré tarjetas, compartiré códigos de pago ni haré transferencias a terceros. Ante una petición de dinero, consultaré a mis padres por una vía conocida.
+- [ ] C43 · No contrataré pruebas gratuitas con renovación ni suscripciones por mi cuenta. Revisaremos la fecha de cancelación y los recibos con mis padres.
+- [ ] C44 · Avisaré si aparece un cargo inesperado o una compra que no reconozco. Mis padres decidirán si retiran este permiso.
 
 #### IA y asistentes
 
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Solo usaré herramientas de IA y funciones autorizadas, con una finalidad acordada. No usaré bots de compañía o de rol sin permiso específico.
-- [x] No facilitaré a la IA nombres, datos familiares, conversaciones privadas, fotos identificables ni documentos personales.
-- [x] No entregaré trabajos generados por IA como propios. Verificaré los resultados y respetaré las normas del colegio.
-- [x] No usaré la IA para suplantar a alguien, crear imágenes engañosas o acosar. Si una respuesta me preocupa, la comentaré con mis padres.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
+- [ ] C45 · Solo usaré herramientas de IA y funciones autorizadas, con una finalidad acordada. No usaré bots de compañía o de rol sin permiso específico.
+- [ ] C46 · No facilitaré a la IA nombres, datos familiares, conversaciones privadas, fotos identificables ni documentos personales.
+- [ ] C47 · No entregaré trabajos generados por IA como propios. Verificaré los resultados y respetaré las normas del colegio.
+- [ ] C48 · No usaré la IA para suplantar a alguien, crear imágenes engañosas o acosar. Si una respuesta me preocupa, la comentaré con mis padres.
 
 #### Ubicación y desplazamientos
 
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Mis padres decidirán si es necesario compartir la ubicación, cuándo y con qué familiares. No modificaré estos ajustes sin autorización ni compartiré la ubicación con otras personas.
-- [x] Avisaré si cambia el trayecto, la hora o el lugar acordado. Si no puedo contactar, seguiré el plan de seguridad pactado.
-- [x] Usaré los mapas y billetes digitales aprobados solo cuando sea seguro detenerme y mirar la pantalla.
-- [x] Mis padres me explicarán cómo y por qué consultan la ubicación y limitarán el acceso a las personas autorizadas; no la publicaremos.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
+- [ ] C49 · Mis padres decidirán si es necesario compartir la ubicación, cuándo y con qué familiares. No modificaré estos ajustes sin autorización ni compartiré la ubicación con otras personas.
+- [ ] C50 · Avisaré si cambia el trayecto, la hora o el lugar acordado. Si no puedo contactar, seguiré el plan de seguridad pactado.
+- [ ] C51 · Usaré los mapas y billetes digitales aprobados solo cuando sea seguro detenerme y mirar la pantalla.
+- [ ] C52 · Mis padres me explicarán cómo y por qué consultan la ubicación y limitarán el acceso a las personas autorizadas; no la publicaremos.
 
 #### Más autonomía
 
-- [ ] Añadir este capítulo al contrato
-
-Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
-
-Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
-
-Fecha de revisión del permiso _______
-
-Sin un uso concreto escrito, el anexo no concede ningún permiso.
-
-- [x] Mis padres describirán el cambio concreto de límite, horario o supervisión que autorizan. El resto del control parental sigue activo.
-- [x] El nuevo permiso se probará hasta la fecha de revisión indicada. Mis padres decidirán si lo mantienen, ajustan o retiran.
-- [x] Explicaré cómo gestiono los límites y pediré ayuda si me cuesta respetarlos. No ampliaré permisos por mi cuenta.
-- [x] Mis padres podrán volver al nivel anterior de control en caso de incumplimiento o riesgo. Este anexo no elimina su propiedad ni autoriza otras categorías.
-
-Fecha y firmas _______
-
-Padres o tutores _______   Hijo o hija _______
+- [ ] C53 · Mis padres describirán el cambio concreto de límite, horario o supervisión que autorizan. El resto del control parental sigue activo.
+- [ ] C54 · El nuevo permiso se probará hasta la fecha de revisión indicada. Mis padres decidirán si lo mantienen, ajustan o retiran.
+- [ ] C55 · Explicaré cómo gestiono los límites y pediré ayuda si me cuesta respetarlos. No ampliaré permisos por mi cuenta.
+- [ ] C56 · Mis padres pueden volver al control anterior si hay riesgo o incumplo una norma. El smartphone sigue siendo suyo.
 
 ### Límite de la supervisión
 
-El modelo prevé que los padres puedan acceder al móvil y revisar todas sus partes, con conocimiento del menor. Hacedlo de forma transparente, proporcionada y con finalidad de protección, respetando los derechos del menor y de terceros. La firma no elimina el derecho a la intimidad ni autoriza vigilancia indiscriminada. Los controles de Android e iPhone no muestran automáticamente todo el contenido de las apps. Es un acuerdo educativo, no una renuncia legal a derechos.
+El modelo prevé que los padres puedan acceder al smartphone y revisar todas sus partes, con conocimiento del menor. Hacedlo de forma transparente, proporcionada y con finalidad de protección, respetando los derechos del menor y de terceros. La firma no elimina el derecho a la intimidad ni autoriza vigilancia indiscriminada. Los controles de Android e iPhone no muestran automáticamente todo el contenido de las apps. Es un acuerdo educativo, no una renuncia legal a derechos.
 
 [BOE · LO 1/1996, art. 4 (ES)](https://www.boe.es/buscar/act.php?id=BOE-A-1996-1069#a4) · [UNICEF · Online privacy](https://www.unicef.org/parenting/child-care/online-privacy)
 
 ### Modelos consultados y adaptados
 
-El modelo de cesión y supervisión toma ideas de iMOM, Empowering Parents, INCIBE y otras guías del primer móvil. La AAP también plantea empezar con pocos usos, contraseña conocida por los padres y ampliación gradual. Hemos adaptado estos criterios a un contrato base estricto con anexos independientes.
+He adaptado ideas de estos modelos familiares. Los tres niveles son una propuesta propia. Podéis mantener el estricto el tiempo que consideréis oportuno.
 
 [INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Control parental
 
-Elige el sistema del móvil del menor. Ten ambos dispositivos actualizados, conectados y a mano. Las opciones dependen de edad, país y versión. Marca cada paso tras comprobarlo.
+Elegid el sistema del smartphone del menor e indicad si ya tiene cuenta personal. Tened ambos dispositivos actualizados, conectados y a mano. Cada paso indica dónde hacerlo. Marcadlo tras comprobarlo.
 
-Cada bloque empieza en el perfil del menor en tu dispositivo salvo indicación contraria. Toca cada opción por orden. Las capturas externas orientan sobre el menú. Elige el valor del texto aunque la imagen muestre otro.
+Los menús varían según idioma, país, edad y versión. Las imágenes oficiales solo se cargan si las pedís. Seguid los valores del texto. Una captura puede mostrar otra opción.
 
 ## Android · Family Link
 
-### En tu móvil
-
-1. Instala Google Family Link.
-2. Abre Family Link.
-3. Accede con la cuenta personal del adulto.
+Family Link funciona en el Android o iPhone del adulto para gestionar el Android del menor. La cuenta escolar no sustituye a la personal. Si se reutiliza el Android, haced copia de seguridad y consultad a Google antes de quitar cuentas. No hace falta restablecerlo para seguir esta guía.
 
 [Google · 7158477](https://support.google.com/families/answer/7158477?hl=es)
 
-### Cuenta nueva · Crea la cuenta
+### Preparad Family Link
 
-1. Toca el perfil arriba a la izquierda.
-2. Añade un hijo. [Ver captura a188](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-1.webp)
-3. Elige crear cuenta. [Ver captura a192](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-1-291x300.webp)
-4. Indica el nombre.
-5. Pon la fecha de nacimiento real.
-6. Elige la dirección. [Ver captura a193](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-2.1-291x300.webp)
-7. Crea una contraseña única.
-8. Confirma el consentimiento parental.
-9. En el nuevo Android inicia sesión con la cuenta del menor.
-10. Valida la supervisión cuando se solicite. [Ver captura a194](https://www.internetmatters.org/wp-content/uploads/2025/01/create-child-google-account-3-291x300.webp)
+1. **Smartphone del adulto** · Instala Google Family Link.
+2. **Smartphone del adulto** · Abre Family Link.
+3. **Smartphone del adulto** · Accede con la cuenta personal del adulto.
 
 [Google · 7103338](https://support.google.com/families/answer/7103338?hl=es)
 
-### Ya tiene cuenta · En el Android del menor
+### Cuenta nueva · Cread la cuenta en el nuevo Android
 
-1. Ajustes
-2. Google [Ver captura a186](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-setup-1-291x300.webp)
-3. Todos los servicios
-4. Busca Niños y familia.
-5. Controles parentales
-6. Empezar [Ver captura a187](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-setup-3-291x300.webp)
-7. Selecciona su cuenta personal. [Ver captura a189](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-2-291x300.webp)
-8. Leed qué se compartirá.
-9. El menor acepta la supervisión.
-10. Identifícate como adulto cuando se solicite. [Ver captura a190](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-add-child-step-3-291x300.webp)
+Si ya hay supervisión, iniciad sesión en el Android del menor y pasad a comprobar el vínculo. En caso contrario, empezad con su sesión iniciada en su Android. Para una cuenta nueva en un Android ya configurado, creadla en Family Link del adulto con Añadir niño/a y seguid la guía de Google para añadirla.
+
+1. **Smartphone del menor** · Encended el Android del menor.
+2. **Smartphone del menor** · Conectadlo a la red wifi.
+3. **Smartphone del menor** · Avanzad hasta el inicio de sesión de Google.
+4. **Smartphone del menor** · Tocad Crear cuenta. Si no aparece, abrid Más opciones.
+5. **Smartphone del menor** · Elegid Para mi hijo/a si aparece.
+6. **Smartphone del menor** · Introducid el nombre del menor.
+7. **Smartphone del menor** · Indicad la fecha de nacimiento real.
+8. **Smartphone del menor** · Completad los datos que pida Google.
+9. **Smartphone del menor** · Elegid la dirección del menor.
+10. **Smartphone del menor** · Cread una contraseña única.
+11. **Smartphone del menor** · Al solicitar el consentimiento, el adulto se identifica en esta misma pantalla con su cuenta.
+12. **Smartphone del menor** · Confirmad la supervisión parental cuando se ofrezca.
+13. **Smartphone del menor** · Completad el asistente hasta ver la cuenta del menor.
+
+[Google · 7103338](https://support.google.com/families/answer/7103338?hl=es)
+
+### Ya tiene cuenta · Activad la supervisión de la cuenta existente
+
+Si ya hay supervisión, iniciad sesión en el Android del menor y pasad a comprobar el vínculo. En caso contrario, empezad con su sesión iniciada en su Android. Para una cuenta nueva en un Android ya configurado, creadla en Family Link del adulto con Añadir niño/a y seguid la guía de Google para añadirla.
+
+Si el menor tiene cuenta pero el Android es nuevo, iniciad sesión con su cuenta durante la configuración. Después seguid esta ruta si falta supervisión.
+
+1. **Smartphone del menor** · Ajustes
+2. **Smartphone del menor** · Google
+3. **Smartphone del menor** · Todos los servicios
+4. **Smartphone del menor** · Busca Niños y familia.
+5. **Smartphone del menor** · Controles parentales
+6. **Smartphone del menor** · Empezar
+7. **Smartphone del menor** · Selecciona su cuenta personal.
+8. **Smartphone del menor** · Leed qué se compartirá.
+9. **Smartphone del menor** · Identifícate como adulto cuando se solicite.
+10. **Smartphone del menor** · El menor acepta la supervisión.
 
 [Google · 9055704](https://support.google.com/families/answer/9055704?hl=es)
 
-### Vuelve a tu móvil
+### Comprobad la vinculación
 
-1. Abre Family Link.
-2. Selecciona al menor.
-3. Comprueba que aparece su Android.
+1. **Smartphone del adulto** · Abre Family Link.
+2. **Smartphone del adulto** · Selecciona al menor.
+3. **Smartphone del adulto** · Comprueba que aparece su Android.
+4. **Smartphone del adulto** · Si no aparece, parad. Comprobad conexión y cuenta activa del menor antes de seguir.
 
 [Google · 7158477](https://support.google.com/families/answer/7158477?hl=es)
 
 ### Descargas de Google Play
 
-1. Controles
-2. Google Play [Ver captura a213](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-1-291x300.webp)
-3. Aprobaciones de compras y descargas
-4. Requerir aprobación para
-5. Todo el contenido
-6. Vuelve a Google Play.
-7. Aplicaciones y juegos [Ver captura a215](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-2-291x300.webp)
-8. Elige la clasificación adecuada. Las apps ya aprobadas pueden no volver a preguntar.
+Revisad también las apps preinstaladas y las anteriores. Google Play no cubre todas las tiendas ni otros sistemas de pago.
+
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Controles
+2. **Smartphone del adulto** · Google Play
+3. **Smartphone del adulto** · Aprobaciones de compras y descargas
+4. **Smartphone del adulto** · Requerir aprobación para
+5. **Smartphone del adulto** · Todo el contenido
+6. **Smartphone del adulto** · Vuelve a Google Play.
+7. **Smartphone del adulto** · Aplicaciones y juegos
+8. **Smartphone del adulto** · Elige la clasificación adecuada. Las apps ya aprobadas pueden no volver a preguntar.
 
 [Google · 7039872](https://support.google.com/families/answer/7039872?hl=es)
 
 ### Apps instaladas
 
-1. Tiempo de pantalla
-2. Límites de tiempo
-3. Límites de aplicaciones [Ver captura a206](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-3-291x300.webp)
-4. Toca una app prescindible.
-5. Desactiva Permitida.
-6. Hecho
-7. Repite con otras tiendas y navegadores. Algunas apps del sistema no se pueden bloquear.
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Tiempo de pantalla
+2. **Smartphone del adulto** · Límites de tiempo
+3. **Smartphone del adulto** · Límites de aplicaciones
+4. **Smartphone del adulto** · Toca una app prescindible.
+5. **Smartphone del adulto** · Desactiva Permitida.
+6. **Smartphone del adulto** · Hecho
+7. **Smartphone del adulto** · Repite con otras tiendas y navegadores. Algunas apps del sistema no se pueden bloquear.
 
 [Google · 7103028](https://support.google.com/families/answer/7103028?hl=es)
 
 ### Webs permitidas en Chrome
 
-1. Controles
-2. Google Chrome y Web [Ver captura a216](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-3-291x300.webp)
-3. Permitir solo sitios aprobados
-4. Gestionar sitios
-5. Sitios aprobados
-6. Añadir sitio web [Ver captura a218](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-5-291x300.webp)
-7. Escribe la dirección exacta del colegio.
-8. Confirma.
-9. Revisa los dominios que ya había.
+Si habéis autorizado una web, añadid su dirección exacta. Si no, omitid el alta y revisad la lista existente.
+
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Controles
+2. **Smartphone del adulto** · Google Chrome y Web
+3. **Smartphone del adulto** · Permitir solo sitios aprobados
+4. **Smartphone del adulto** · Gestionar sitios
+5. **Smartphone del adulto** · Sitios aprobados
+6. **Smartphone del adulto** · Añadir sitio web
+7. **Smartphone del adulto** · Escribe la dirección exacta del colegio.
+8. **Smartphone del adulto** · Confirma.
+9. **Smartphone del adulto** · Revisa los dominios que ya había.
 
 [Google · 7087030](https://support.google.com/families/answer/7087030?hl=es)
 
 ### Filtro de búsqueda
 
-1. Controles
-2. Búsqueda de Google
-3. SafeSearch [Ver captura a219](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-restrict-content-6-291x300.webp)
-4. Filtrar. Solo afecta a resultados de Google.
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Controles
+2. **Smartphone del adulto** · Búsqueda de Google
+3. **Smartphone del adulto** · SafeSearch
+4. **Smartphone del adulto** · Filtrar. Solo afecta a resultados de Google.
 
 [Google · 7086922](https://support.google.com/families/answer/7086922?hl=es)
 
 ### Permisos
 
-1. Controles
-2. Dispositivos con sesión iniciada
-3. Selecciona el Android.
-4. Permisos de aplicaciones
-5. Cámara
-6. Solo padres
-7. Retira los permisos antiguos innecesarios en los ajustes de cada app del menor.
-8. Repite con el micrófono.
-9. Repite con la ubicación.
+Si no podéis limitar una función, mantened bloqueada la app o usadla juntos. Las restricciones de un navegador o servicio no siempre cubren los demás.
+
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Controles
+2. **Smartphone del adulto** · Dispositivos con sesión iniciada
+3. **Smartphone del adulto** · Selecciona el Android.
+4. **Smartphone del adulto** · Permisos de aplicaciones
+5. **Smartphone del adulto** · Cámara
+6. **Smartphone del adulto** · Solo padres
+7. **Smartphone del adulto** · Repite con el micrófono.
+8. **Smartphone del adulto** · Repite con la ubicación.
 
 [Google · 10436839](https://support.google.com/families/answer/10436839?hl=es)
 
+### Permisos ya concedidos
+
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Tiempo de pantalla
+2. **Smartphone del adulto** · Límites de tiempo
+3. **Smartphone del adulto** · Límites de aplicaciones
+4. **Smartphone del adulto** · Elegid una app.
+5. **Smartphone del adulto** · Información de la aplicación
+6. **Smartphone del adulto** · Permisos
+7. **Smartphone del adulto** · Desactivad un permiso innecesario.
+8. **Smartphone del adulto** · Repetid con las demás apps. «Solo los padres» no revoca los permisos anteriores.
+
+[Google · 10436839](https://support.google.com/families/answer/10436839?hl=es)
+
+### Contactos en Android compatible
+
+Esta ruta requiere un Android del adulto compatible. Puede permitir grupos con un solo contacto aprobado y no controla WhatsApp. Si no está disponible, revisad los contactos juntos y bloquead los chats no autorizados.
+
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Controles
+2. **Smartphone del adulto** · Contactos, llamadas y mensajes
+3. **Smartphone del adulto** · Empezar o Añadir contactos
+4. **Smartphone del adulto** · Escribid el nombre del adulto.
+5. **Smartphone del adulto** · Introducid su número.
+6. **Smartphone del adulto** · Guardar
+7. **Smartphone del adulto** · Volved a Contactos, llamadas y mensajes.
+8. **Smartphone del adulto** · Llamadas y mensajes permitidos
+9. **Smartphone del adulto** · Elegid Contactos que añado y grupos limitados.
+
+[Google · Family Link](https://support.google.com/families/answer/15843584?hl=es)
+
 ### Límite diario por dispositivo
 
-1. Tiempo de pantalla [Ver captura a199](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-usage-291x300.webp)
-2. Límites de tiempo [Ver captura a204](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-1-291x300.webp)
-3. Activa el límite diario. [Ver captura a205](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-screen-time-limits-2-291x300.webp)
-4. Horario semanal
-5. Elige el día.
-6. Fija la duración.
-7. Hecho
-8. Revisa los demás días.
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Tiempo de pantalla
+2. **Smartphone del adulto** · Límites de tiempo
+3. **Smartphone del adulto** · Activa el límite diario. [Ver captura](https://storage.googleapis.com/support-kms-prod/Zub7jIDeQbrMmjWat3FHhBqmEt6jKwieKCQA)
+4. **Smartphone del adulto** · Horario semanal [Ver captura](https://storage.googleapis.com/support-kms-prod/htO31A0U3aXONZ7pfz2nMMvZch5OF8GPk5FA)
+5. **Smartphone del adulto** · Elige el día.
+6. **Smartphone del adulto** · Fija la duración.
+7. **Smartphone del adulto** · Hecho
+8. **Smartphone del adulto** · Revisa los demás días.
 
 [Google · 7103340](https://support.google.com/families/answer/7103340?hl=es)
 
 ### Descanso nocturno
 
-1. Tiempo de pantalla
-2. Horarios
-3. Tiempo de descanso [Ver captura a207](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-1-291x300.webp)
-4. Horario semanal [Ver captura a208](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-2-291x300.webp)
-5. Marca los días.
-6. Hora de inicio
-7. Hora de fin
-8. Hecho
-9. Revisa las apps disponibles durante el descanso. [Ver captura a209](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-downtime-3-291x300.webp)
-10. Repite para el horario escolar si hace falta. [Ver captura a200](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-school-time-1-291x300.webp) [Ver captura a201](https://www.internetmatters.org/wp-content/uploads/2025/01/google-family-link-school-time-2-291x300.webp)
+Inicio de cada bloque · Family Link → perfil del menor
+
+1. **Smartphone del adulto** · Tiempo de pantalla
+2. **Smartphone del adulto** · Horarios
+3. **Smartphone del adulto** · Activad Tiempo de desconexión si está desactivado.
+4. **Smartphone del adulto** · Horario semanal
+5. **Smartphone del adulto** · Marca los días.
+6. **Smartphone del adulto** · Hora de inicio
+7. **Smartphone del adulto** · Hora de fin
+8. **Smartphone del adulto** · Hecho
+9. **Smartphone del adulto** · Revisa las apps disponibles durante el descanso.
+10. **Smartphone del adulto** · Repite para el horario escolar si hace falta.
 
 [Google · 15938652](https://support.google.com/families/answer/15938652?hl=es)
 
-### Pruebas en el móvil del menor
+### Revisad las apps con el menor
 
-1. Pedid una app gratuita nunca instalada. Debe bloquearse o pedir permiso.
-2. Abrid una web no aprobada. Debe bloquearse.
-3. Abrid la web escolar. Debe funcionar.
-4. Desde tu móvil programa cinco minutos de descanso ahora.
-5. Durante el descanso intentad abrir un juego bloqueado.
-6. Llamad a casa. No probéis el número de emergencias.
-7. Restableced el horario normal.
-8. Si falla alguna prueba revisad el perfil, la sincronización y las excepciones antes de la entrega.
+Si no podéis limitar una función, mantened bloqueada la app o usadla juntos. Las restricciones de un navegador o servicio no siempre cubren los demás.
+
+1. **Smartphone del menor** · Abrid la lista de apps instaladas.
+2. **Smartphone del menor** · Comparadla con el contrato.
+3. **Smartphone del menor** · Identificad juegos, redes y navegadores alternativos no autorizados.
+4. **Smartphone del menor** · Confirmad que ya no están accesibles. Revisad los datos antes de desinstalar nada.
+5. **Smartphone del menor** · Comprobad el acceso a la cámara según lo acordado.
+6. **Smartphone del menor** · Comprobad si se comparte la ubicación según lo acordado.
+
+### Prueba antes de la entrega
+
+1. **Smartphone del menor** · Intentad instalar una app gratuita nueva. Debe bloquearse o pedir permiso.
+2. **Smartphone del adulto** · Si llega una solicitud, denegadla.
+3. **Smartphone del menor** · Abrid una web no aprobada en el navegador supervisado. Debe bloquearse o pedir permiso.
+4. **Smartphone del menor** · Si habéis acordado una web, comprobad que se abre.
+5. **Smartphone del menor** · Probad una red social bloqueada desde una app o enlace. No debe haber acceso libre.
+6. **Smartphone del adulto** · Anotad el horario habitual de descanso.
+7. **Smartphone del adulto** · Seguid el bloque de descanso para hacer una prueba breve ahora.
+8. **Smartphone del menor** · Intentad abrir una app restringida durante el descanso.
+9. **Smartphone del menor** · Probad llamar a casa. Nunca probéis el número de emergencias.
+10. **Smartphone del adulto** · Restaurad el horario habitual.
+11. **Smartphone del adulto** · Si falla una prueba, revisad perfil, excepciones y sincronización. Repetidla antes de la entrega.
 
 ## iOS 27
 
-### En tu iPhone
+Esta ruta usa el iPhone del adulto organizador o designado como padre, madre o tutor. Elegid la versión de sus menús en Ajustes → General → Información → Versión de iOS. Si solo tenéis el iPhone del menor, consultad la ruta local de Apple.
 
-1. Ajustes
-2. Familia (si falta, toca tu nombre y configura En Familia).
-3. Añadir miembro [Ver captura i18](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+### Preparad En familia
+
+1. **Smartphone del adulto** · Abrid Ajustes.
+2. **Smartphone del adulto** · Si aún no hay grupo, tocad el nombre del adulto.
+3. **Smartphone del adulto** · Elegid Familia y completad la configuración si procede.
+4. **Smartphone del adulto** · Volved a Ajustes.
+5. **Smartphone del adulto** · Abrid Familia.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Cuenta nueva · Cuenta propia
 
-1. Crear cuenta infantil [Ver captura i19](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
-2. Continuar
-3. Acredita tu mayoría de edad si se solicita.
-4. Introduce su nombre.
-5. Usa su fecha real de nacimiento.
-6. Completa la creación de la dirección.
-7. Define una contraseña única.
-8. En su iPhone inicia sesión con esa cuenta.
+1. **Smartphone del adulto** · Añadir miembro [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+2. **Smartphone del adulto** · Crear cuenta infantil [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
+3. **Smartphone del adulto** · Continuar
+4. **Smartphone del adulto** · Introduce su nombre.
+5. **Smartphone del adulto** · Usa su fecha real de nacimiento.
+6. **Smartphone del adulto** · Acredita tu mayoría de edad si se solicita.
+7. **Smartphone del adulto** · Completa la creación de la dirección.
+8. **Smartphone del adulto** · Define una contraseña única.
 
 [Apple · 102617](https://support.apple.com/es-es/102617)
 
 ### Ya tiene cuenta · Invitación
 
-1. Invitar a otras personas
-2. Envía la invitación a su cuenta de Apple.
-3. Debe aceptarla en su iPhone.
-4. Comprueba que aparece en Familia. Si ya está, omite la invitación.
+Si el menor ya está en el grupo, omitid la invitación y verificad la sesión en su iPhone.
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+1. **Smartphone del adulto** · Añadir miembro
+2. **Smartphone del adulto** · Invitar a otras personas
+3. **Smartphone del adulto** · Envía la invitación a su cuenta de Apple.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
+
+### Cuenta del menor en el iPhone
+
+1. **Smartphone del menor** · Cuenta nueva · Durante la configuración, iniciad sesión con la cuenta de Apple del menor. Ya tiene cuenta · Aceptad la invitación a Familia si está pendiente.
+2. **Smartphone del menor** · Comprobad en Ajustes que aparece su nombre.
+3. **Smartphone del menor** · Guardad el número del adulto en Contactos.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Protege los ajustes
 
-1. En su iPhone añádete a sus contactos.
-2. En tu iPhone abre Ajustes.
-3. Familia
-4. Nombre del menor
-5. Código y gestión
-6. Bloquear ajustes de Tiempo de Uso [Ver captura i20](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-2-iphone-17-pro-manage-screen-time-child-lock-screen-time-settings.PNG)
-7. Elige cuatro cifras distintas del código del móvil.
-8. Repítelas.
+Si no aparece Código y gestión, completad primero los controles parentales del perfil del menor. El código de Tiempo de uso es solo para adultos.
+
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Código y gestión
+2. **Smartphone del adulto** · Bloquear ajustes de Tiempo de Uso [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-2-iphone-17-pro-manage-screen-time-child-lock-screen-time-settings.PNG)
+3. **Smartphone del adulto** · Elige cuatro cifras distintas del código del smartphone.
+4. **Smartphone del adulto** · Repítelas.
 
 [Apple · 126533](https://support.apple.com/es-es/126533)
 
 ### Aprobación de descargas
 
-1. Apps y Sitios Web
-2. Restricciones
-3. Solicitar la Compra
-4. Activa Solicitar Aprobación de Compra.
+Pedir aprobación y bloquear instalaciones son ajustes distintos. Con las instalaciones bloqueadas puede no llegar ninguna solicitud. El adulto puede habilitarlas temporalmente para añadir una app y volver a bloquearlas.
+
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Apps y Sitios Web
+2. **Smartphone del adulto** · Restricciones
+3. **Smartphone del adulto** · Solicitar la Compra
+4. **Smartphone del adulto** · Activa Solicitar Aprobación de Compra.
 
 [Apple · 105055](https://support.apple.com/es-es/105055)
 
 ### Compras y bloqueo estricto
 
-1. Apps y Sitios Web
-2. App Store [Ver captura i22](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-app-store-in-app-purchases-allowed.PNG)
-3. Compras dentro de apps
-4. Bloqueado
-5. Vuelve a App Store.
-6. Para impedir instalaciones hasta que las habilites, toca Instalar Apps.
-7. Bloqueado
-8. Si hay tiendas alternativas, bloquéalas.
-9. Si aparece la instalación desde webs, bloquéala.
+Inicio del bloque · Ajustes → Familia → nombre del menor
 
-[Apple · 118128](https://support.apple.com/es-es/118128)
-
-### Safari y navegadores compatibles
-
-1. Apps y Sitios Web
-2. Restricciones
-3. Sitios Web
-4. Filtrado
-5. Solo los Sitios Web Aprobados [Ver captura i26](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-web-filtering.PNG)
-6. En su iPhone abrid la web escolar.
-7. Si se bloquea, pedid permiso.
-8. Aprueba solo la dirección escolar en tu móvil.
+1. **Smartphone del adulto** · Apps y Sitios Web
+2. **Smartphone del adulto** · App Store
+3. **Smartphone del adulto** · Compras dentro de apps
+4. **Smartphone del adulto** · Bloqueado
+5. **Smartphone del adulto** · Vuelve a App Store.
+6. **Smartphone del adulto** · Para impedir instalaciones hasta que las habilites, toca Instalar Apps.
+7. **Smartphone del adulto** · Bloqueado
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
+### Safari y navegadores compatibles
+
+Si habéis autorizado una web, añadid su dirección exacta. Si no, omitid el alta y revisad la lista existente.
+
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Apps y Sitios Web
+2. **Smartphone del adulto** · Restricciones
+3. **Smartphone del adulto** · Sitios Web
+4. **Smartphone del adulto** · Filtrado
+5. **Smartphone del adulto** · Solo los Sitios Web Aprobados [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-web-filtering.PNG)
+6. **Smartphone del menor** · En su iPhone abrid la web escolar.
+7. **Smartphone del menor** · Si se bloquea, pedid permiso.
+8. **Smartphone del adulto** · Autorizad solo la web acordada si llega la solicitud.
+
+[Apple · 127512](https://support.apple.com/es-es/127512)
+
 ### Revisa lo que ya tiene
 
-1. Apps y Sitios Web
-2. Selecciona una app no acordada. [Ver captura i27](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-allowed-blocked.PNG)
-3. Bloquear App
-4. Confirma el bloqueo.
-5. Repite para las demás apps y webs no acordadas.
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Apps y Sitios Web
+2. **Smartphone del adulto** · Selecciona una app no acordada. [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-apps-websites-allowed-blocked.PNG)
+3. **Smartphone del adulto** · Bloquear App
+4. **Smartphone del adulto** · Confirma el bloqueo.
+5. **Smartphone del adulto** · Repite para las demás apps y webs no acordadas.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Teléfono, Mensajes y FaceTime
 
-1. Contactos Permitidos
-2. Durante el Tiempo de Uso [Ver captura i28](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-allowed-contacts-during-screen-time-allowed-contact-options.PNG)
-3. Solo Contactos
-4. Vuelve al perfil del menor.
-5. Seguridad en las Comunicaciones [Ver captura i29](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-communication-safety-on.PNG)
-6. Actívala.
-7. Revisa aparte los chats de otras apps.
+Comprobad por separado los chats de cada app en el smartphone del menor. Este límite se aplica a Teléfono, Mensajes y FaceTime.
+
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Contactos Permitidos
+2. **Smartphone del adulto** · Durante el Tiempo de Uso
+3. **Smartphone del adulto** · Solo Contactos
+4. **Smartphone del adulto** · Vuelve al perfil del menor.
+5. **Smartphone del adulto** · Seguridad en las Comunicaciones [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-communication-safety-on.PNG)
+6. **Smartphone del adulto** · Actívala.
+7. **Smartphone del menor** · Revisa aparte los chats de otras apps.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Edad y cambios de cuenta
 
-1. Restricciones de Contenido y Privacidad [Ver captura i36](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-content-privacy-restrictions-siri-categories-allow-or-block.PNG)
-2. En Contenido selecciona Apps.
-3. Elige la clasificación por edad. [Ver captura i34](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-content-privacy-restrictions-movies.PNG)
-4. Vuelve a Restricciones de Contenido y Privacidad.
-5. Restricciones de Privacidad
-6. Cuentas
-7. No permitir cambios
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Restricciones de Contenido y Privacidad
+2. **Smartphone del adulto** · En Contenido selecciona Apps.
+3. **Smartphone del adulto** · Elige la clasificación por edad.
+4. **Smartphone del adulto** · Vuelve a Restricciones de Contenido y Privacidad.
+5. **Smartphone del adulto** · Restricciones de Privacidad
+6. **Smartphone del adulto** · Cuentas
+7. **Smartphone del adulto** · No permitir cambios
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Límites
 
-1. Límites de Tiempo [Ver captura i31](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-time-allowances-overview.PNG)
-2. Añadir
-3. Elige las apps.
-4. Fija la duración acordada.
-5. Confirma.
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Límites de Tiempo [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-time-allowances-overview.PNG)
+2. **Smartphone del adulto** · Añadir
+3. **Smartphone del adulto** · Elige las apps.
+4. **Smartphone del adulto** · Fija la duración acordada.
+5. **Smartphone del adulto** · Confirma.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
 ### Horario nocturno
 
-1. Horarios de Tiempo de Uso
-2. Activa Horario.
-3. Añadir horario
-4. Elige los días. [Ver captura i32](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-screen-time-schedule-add-schedule-days-selected.PNG)
-5. Define el inicio del descanso.
-6. Define el final.
-7. Revisa las apps permitidas en ese horario.
-8. Guarda.
+Inicio del bloque · Ajustes → Familia → nombre del menor
+
+1. **Smartphone del adulto** · Horarios de Tiempo de Uso
+2. **Smartphone del adulto** · Activa Horario.
+3. **Smartphone del adulto** · Añadir horario
+4. **Smartphone del adulto** · Elige los días. [Ver captura](https://cdsassets.apple.com/live/7WUAS350/images/apple-account/locale/es-es/ios-27-iphone-17-pro-settings-family-child-screen-time-schedule-add-schedule-days-selected.PNG)
+5. **Smartphone del adulto** · Define el inicio del descanso.
+6. **Smartphone del adulto** · Define el final.
+7. **Smartphone del adulto** · Revisa las apps permitidas en ese horario.
+8. **Smartphone del adulto** · Guarda.
 
 [Apple · 105121](https://support.apple.com/es-es/105121)
 
-### Pruebas en el móvil del menor
+### Otras tiendas, si aparecen
 
-1. Pedid una app gratuita nunca instalada. Debe bloquearse o pedir permiso.
-2. Abrid una web no aprobada. Debe bloquearse.
-3. Abrid la web escolar. Debe funcionar.
-4. Desde tu móvil programa cinco minutos de descanso ahora.
-5. Durante el descanso intentad abrir un juego bloqueado.
-6. Llamad a casa. No probéis el número de emergencias.
-7. Restableced el horario normal.
-8. Si falla alguna prueba revisad el perfil, la sincronización y las excepciones antes de la entrega.
+El adulto hace estos ajustes en el iPhone del menor con el código de Tiempo de uso. Si la opción no está disponible en el país, pasad al siguiente bloque.
+
+1. **Smartphone del menor** · Ajustes
+2. **Smartphone del menor** · Tiempo de uso
+3. **Smartphone del menor** · Restricciones de contenido y privacidad
+4. **Smartphone del menor** · Instalaciones y compras de apps
+5. **Smartphone del menor** · Plataformas de descarga de apps
+6. **Smartphone del menor** · No permitir
+7. **Smartphone del menor** · Volved a Instalaciones y compras.
+8. **Smartphone del menor** · Web
+9. **Smartphone del menor** · No permitir
+
+[Apple · 118128](https://support.apple.com/es-es/118128)
+
+### Revisad las apps con el menor
+
+Si no podéis limitar una función, mantened bloqueada la app o usadla juntos. Las restricciones de un navegador o servicio no siempre cubren los demás.
+
+1. **Smartphone del menor** · Abrid la lista de apps instaladas.
+2. **Smartphone del menor** · Comparadla con el contrato.
+3. **Smartphone del menor** · Identificad juegos, redes y navegadores alternativos no autorizados.
+4. **Smartphone del menor** · Confirmad que ya no están accesibles. Revisad los datos antes de desinstalar nada.
+5. **Smartphone del menor** · Comprobad el acceso a la cámara según lo acordado.
+6. **Smartphone del menor** · Comprobad si se comparte la ubicación según lo acordado.
+
+### Prueba antes de la entrega
+
+1. **Smartphone del menor** · Intentad instalar una app gratuita nueva. Debe bloquearse o pedir permiso.
+2. **Smartphone del adulto** · Si llega una solicitud, denegadla.
+3. **Smartphone del menor** · Abrid una web no aprobada en el navegador supervisado. Debe bloquearse o pedir permiso.
+4. **Smartphone del menor** · Si habéis acordado una web, comprobad que se abre.
+5. **Smartphone del menor** · Probad una red social bloqueada desde una app o enlace. No debe haber acceso libre.
+6. **Smartphone del adulto** · Anotad el horario habitual de descanso.
+7. **Smartphone del adulto** · Seguid el bloque de descanso para hacer una prueba breve ahora.
+8. **Smartphone del menor** · Intentad abrir una app restringida durante el descanso.
+9. **Smartphone del menor** · Probad llamar a casa. Nunca probéis el número de emergencias.
+10. **Smartphone del adulto** · Restaurad el horario habitual.
+11. **Smartphone del adulto** · Si falla una prueba, revisad perfil, excepciones y sincronización. Repetidla antes de la entrega.
 
 ## iOS 26
 
-### En tu iPhone
+Esta ruta usa el iPhone del adulto organizador o designado como padre, madre o tutor. Elegid la versión de sus menús en Ajustes → General → Información → Versión de iOS. Si solo tenéis el iPhone del menor, consultad la ruta local de Apple.
 
-1. Ajustes
-2. Familia (si falta, toca tu nombre y configura En Familia).
-3. Añadir miembro [Ver captura i18](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-magnifier.png)
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+### Preparad En familia
+
+1. **Smartphone del adulto** · Abrid Ajustes.
+2. **Smartphone del adulto** · Si aún no hay grupo, tocad el nombre del adulto.
+3. **Smartphone del adulto** · Elegid Familia y completad la configuración si procede.
+4. **Smartphone del adulto** · Volved a Ajustes.
+5. **Smartphone del adulto** · Abrid Familia.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
 
 ### Cuenta nueva · Cuenta propia
 
-1. Crear cuenta infantil [Ver captura i19](https://cdsassets.apple.com/live/7WUAS350/images/ios/locale/es-es/ios-27-iphone-18-pro-settings-family-add-create-child-account.png)
-2. Continuar
-3. Acredita tu mayoría de edad si se solicita.
-4. Introduce su nombre.
-5. Usa su fecha real de nacimiento.
-6. Completa la creación de la dirección.
-7. Define una contraseña única.
-8. En su iPhone inicia sesión con esa cuenta.
+1. **Smartphone del adulto** · Añadir miembro
+2. **Smartphone del adulto** · Crear cuenta infantil
+3. **Smartphone del adulto** · Continuar
+4. **Smartphone del adulto** · Introduce su nombre.
+5. **Smartphone del adulto** · Usa su fecha real de nacimiento.
+6. **Smartphone del adulto** · Acredita tu mayoría de edad si se solicita.
+7. **Smartphone del adulto** · Completa la creación de la dirección.
+8. **Smartphone del adulto** · Define una contraseña única.
 
 [Apple · 102617](https://support.apple.com/es-es/102617)
 
 ### Ya tiene cuenta · Invitación
 
-1. Invitar a otras personas
-2. Envía la invitación a su cuenta de Apple.
-3. Debe aceptarla en su iPhone.
-4. Comprueba que aparece en Familia. Si ya está, omite la invitación.
+Si el menor ya está en el grupo, omitid la invitación y verificad la sesión en su iPhone.
 
-[Apple · 102617](https://support.apple.com/es-es/102617)
+1. **Smartphone del adulto** · Añadir miembro
+2. **Smartphone del adulto** · Invitar a otras personas
+3. **Smartphone del adulto** · Envía la invitación a su cuenta de Apple.
 
-### En tu iPhone
+[Apple · Family](https://support.apple.com/es-es/108380)
 
-1. Ajustes
-2. Tiempo de Uso
-3. Nombre del menor en Familia
-4. Actividad de Apps y Sitios Web
-5. Activa la actividad.
-6. Vuelve al perfil del menor.
-7. Bloquear ajustes de Tiempo de Uso
-8. Introduce un código nuevo.
-9. Confírmalo.
+### Cuenta del menor en el iPhone
 
-[Apple · 126533](https://support.apple.com/es-es/126533)
+1. **Smartphone del menor** · Cuenta nueva · Durante la configuración, iniciad sesión con la cuenta de Apple del menor. Ya tiene cuenta · Aceptad la invitación a Familia si está pendiente.
+2. **Smartphone del menor** · Comprobad en Ajustes que aparece su nombre.
+3. **Smartphone del menor** · Guardad el número del adulto en Contactos.
+
+[Apple · Family](https://support.apple.com/es-es/108380)
+
+### Proteged Tiempo de uso
+
+Si no aparece Código y gestión, completad primero los controles parentales del perfil del menor. El código de Tiempo de uso es solo para adultos.
+
+1. **Smartphone del adulto** · Ajustes
+2. **Smartphone del adulto** · Tiempo de Uso
+3. **Smartphone del adulto** · Nombre del menor en Familia
+4. **Smartphone del adulto** · Actividad de Apps y Sitios Web
+5. **Smartphone del adulto** · Activa la actividad.
+6. **Smartphone del adulto** · Vuelve al perfil del menor.
+7. **Smartphone del adulto** · Si aparece, pulsad Gestionar tiempo de uso.
+8. **Smartphone del adulto** · Bloquear ajustes de Tiempo de Uso
+9. **Smartphone del adulto** · Introduce un código nuevo.
+10. **Smartphone del adulto** · Confírmalo.
+
+[Apple · iOS 26](https://support.apple.com/es-es/guide/iphone/iph272b4c4bd/26/ios/26)
 
 ### Descargas
 
-1. Restricciones de contenido y privacidad
-2. Activa las restricciones.
-3. Compras en iTunes y App Store
-4. Instalar apps
-5. No permitir
-6. Vuelve a Compras.
-7. Compras dentro de apps
-8. No permitir
-9. Revisad juntos las apps ya instaladas.
+Pedir aprobación y bloquear instalaciones son ajustes distintos. Con las instalaciones bloqueadas puede no llegar ninguna solicitud. El adulto puede habilitarlas temporalmente para añadir una app y volver a bloquearlas.
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+Inicio del bloque · Ajustes → Tiempo de uso → nombre del menor
+
+1. **Smartphone del adulto** · Restricciones de contenido y privacidad
+2. **Smartphone del adulto** · Activa las restricciones.
+3. **Smartphone del adulto** · Compras en iTunes y App Store
+4. **Smartphone del adulto** · Instalar apps
+5. **Smartphone del adulto** · No permitir
+6. **Smartphone del adulto** · Vuelve a Compras.
+7. **Smartphone del adulto** · Compras dentro de apps
+8. **Smartphone del adulto** · No permitir
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
+
+### Apps y funciones presentes
+
+Inicio del bloque · Ajustes → Tiempo de uso → nombre del menor
+
+1. **Smartphone del adulto** · Abrid Restricciones de contenido y privacidad.
+2. **Smartphone del adulto** · Abrid Apps y funciones permitidas.
+3. **Smartphone del adulto** · Desactivad las funciones integradas no autorizadas, como la cámara.
+4. **Smartphone del adulto** · Volved al perfil del menor.
+5. **Smartphone del adulto** · Abrid Siempre permitido.
+6. **Smartphone del adulto** · Quitad las excepciones innecesarias.
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
 ### Navegación
 
-1. Restricciones de contenido y privacidad
-2. App Store, contenido, web y juegos
-3. Contenido web
-4. Solo sitios web permitidos
-5. Añadir sitio web
-6. Escribe el nombre del colegio.
-7. Introduce la URL.
-8. Guarda.
+Si habéis autorizado una web, añadid su dirección exacta. Si no, omitid el alta y revisad la lista existente.
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+Inicio del bloque · Ajustes → Tiempo de uso → nombre del menor
+
+1. **Smartphone del adulto** · Restricciones de contenido y privacidad
+2. **Smartphone del adulto** · App Store, contenido, web y juegos
+3. **Smartphone del adulto** · Contenido web
+4. **Smartphone del adulto** · Solo sitios web permitidos
+5. **Smartphone del adulto** · Añadir sitio web
+6. **Smartphone del adulto** · Escribe el nombre del colegio.
+7. **Smartphone del adulto** · Introduce la URL.
+8. **Smartphone del adulto** · Guarda.
+
+[Apple · Screen Time](https://support.apple.com/es-es/108806)
 
 ### Descanso
 
-1. Tiempo de inactividad
-2. Activa Programado.
-3. Marca los días.
-4. Elige el inicio.
-5. Elige el final.
-6. Activa Bloquear durante la inactividad.
-7. Vuelve al perfil.
-8. Siempre permitido
-9. Comprueba el teléfono entre las excepciones.
+Inicio del bloque · Ajustes → Tiempo de uso → nombre del menor
 
-[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/-iphb0c7313c9/ios)
+1. **Smartphone del adulto** · Tiempo de inactividad
+2. **Smartphone del adulto** · Activa Programado.
+3. **Smartphone del adulto** · Marca los días.
+4. **Smartphone del adulto** · Elige el inicio.
+5. **Smartphone del adulto** · Elige el final.
+6. **Smartphone del adulto** · Activa Bloquear durante la inactividad.
+7. **Smartphone del adulto** · Vuelve al perfil.
+8. **Smartphone del adulto** · Siempre permitido
+9. **Smartphone del adulto** · Comprueba el teléfono entre las excepciones.
 
-### Pruebas en el móvil del menor
+[Apple · iPhone](https://support.apple.com/es-es/guide/iphone/iphb0c7313c9/26/ios/26)
 
-1. Pedid una app gratuita nunca instalada. Debe bloquearse o pedir permiso.
-2. Abrid una web no aprobada. Debe bloquearse.
-3. Abrid la web escolar. Debe funcionar.
-4. Desde tu móvil programa cinco minutos de descanso ahora.
-5. Durante el descanso intentad abrir un juego bloqueado.
-6. Llamad a casa. No probéis el número de emergencias.
-7. Restableced el horario normal.
-8. Si falla alguna prueba revisad el perfil, la sincronización y las excepciones antes de la entrega.
+### Otras tiendas, si aparecen
+
+El adulto hace estos ajustes en el iPhone del menor con el código de Tiempo de uso. Si la opción no está disponible en el país, pasad al siguiente bloque.
+
+1. **Smartphone del menor** · Ajustes
+2. **Smartphone del menor** · Tiempo de uso
+3. **Smartphone del menor** · Restricciones de contenido y privacidad
+4. **Smartphone del menor** · Instalaciones y compras de apps
+5. **Smartphone del menor** · Plataformas de descarga de apps
+6. **Smartphone del menor** · No permitir
+7. **Smartphone del menor** · Volved a Instalaciones y compras.
+8. **Smartphone del menor** · Web
+9. **Smartphone del menor** · No permitir
+
+[Apple · 118128](https://support.apple.com/es-es/118128)
+
+### Revisad las apps con el menor
+
+Si no podéis limitar una función, mantened bloqueada la app o usadla juntos. Las restricciones de un navegador o servicio no siempre cubren los demás.
+
+1. **Smartphone del menor** · Abrid la lista de apps instaladas.
+2. **Smartphone del menor** · Comparadla con el contrato.
+3. **Smartphone del menor** · Identificad juegos, redes y navegadores alternativos no autorizados.
+4. **Smartphone del menor** · Confirmad que ya no están accesibles. Revisad los datos antes de desinstalar nada.
+5. **Smartphone del menor** · Comprobad el acceso a la cámara según lo acordado.
+6. **Smartphone del menor** · Comprobad si se comparte la ubicación según lo acordado.
+
+### Prueba antes de la entrega
+
+1. **Smartphone del menor** · Intentad instalar una app gratuita nueva. Debe bloquearse o pedir permiso.
+2. **Smartphone del adulto** · Si llega una solicitud, denegadla.
+3. **Smartphone del menor** · Abrid una web no aprobada en el navegador supervisado. Debe bloquearse o pedir permiso.
+4. **Smartphone del menor** · Si habéis acordado una web, comprobad que se abre.
+5. **Smartphone del menor** · Probad una red social bloqueada desde una app o enlace. No debe haber acceso libre.
+6. **Smartphone del adulto** · Anotad el horario habitual de descanso.
+7. **Smartphone del adulto** · Seguid el bloque de descanso para hacer una prueba breve ahora.
+8. **Smartphone del menor** · Intentad abrir una app restringida durante el descanso.
+9. **Smartphone del menor** · Probad llamar a casa. Nunca probéis el número de emergencias.
+10. **Smartphone del adulto** · Restaurad el horario habitual.
+11. **Smartphone del adulto** · Si falla una prueba, revisad perfil, excepciones y sincronización. Repetidla antes de la entrega.
 
 ## Guías por edad
 
@@ -708,37 +879,37 @@ Cada bloque empieza en el perfil del menor en tu dispositivo salvo indicación c
 
 La AEP recomienda evitar las pantallas hasta los 6 años incluidos. Admite el contacto social breve con una finalidad concreta y supervisión adulta. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Aún no tiene móvil** Reserva el teléfono para los adultos. En las comidas, explica qué cocinas y deja que imite tus gestos. Lleva un cuento para las esperas. Aplazaría el móvil propio. Elegid música juntos y apaga la pantalla. Practicad esperar turno con un juego de mesa.
+**Aún no tiene** Reserva el teléfono para los adultos. En las comidas, explica qué cocinas y deja que imite tus gestos. Lleva un cuento para las esperas. Aplazaría el smartphone propio. Elegid música juntos y apaga la pantalla. Practicad esperar turno con un juego de mesa.
 
-**Ya tiene móvil** Retira el acceso libre. Sustituye primero el vídeo de una comida por una canción juntos. Repite unos días y adapta luego la hora del baño. Conviértelo en dispositivo familiar a cargo de un adulto. Retira el acceso a vídeos cortos y tiendas. Avisa antes del final y ofrece dos actividades para después.
+**Ya tiene smartphone** Retira el acceso libre. Sustituye primero el vídeo de una comida por una canción juntos. Repite unos días y adapta luego la hora del baño. Conviértelo en dispositivo familiar a cargo de un adulto. Retira el acceso a vídeos cortos y tiendas. Avisa antes del final y ofrece dos actividades para después.
 
 **Las demás pantallas** Apaga la tele de fondo. En una videollamada breve, siéntate a su lado e invita al abuelo a cantar. Si veis dibujos, elegid un episodio corto sin reproducción automática. Dibujad el final en papel.
 
-**Una conversación para empezar** Ahora guardo el móvil. ¿Qué cuento miramos juntos?
+**Una conversación para empezar** Ahora guardo el smartphone. ¿Qué cuento miramos juntos?
 
 **¿Cuándo damos el siguiente paso?** Cuando una rutina funcione sin pantalla, repetidla en otro momento del día. Si cuesta parar, acorta la sesión y acompaña el cambio. Evita ofrecer otra pantalla para calmarle.
 
-### 7–12 · Un teléfono para una necesidad concreta
+### 7–12 · Practicar con un adulto
 
 De 7 a 12 la AEP propone menos de una hora diaria incluyendo clase y deberes. Si la escuela ya lo supera, comentad las tareas obligatorias con el tutor y proteged juego, movimiento y descanso. Evitad penalizar las tareas. Limitad internet. Para las tareas la AEP prioriza equipos fijos con supervisión adulta, fuera de dormitorio y baño. Pactad antes tiempo y contenidos. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Aún no tiene móvil** Usad un ordenador compartido en el salón. Para investigar un animal, abrid dos webs de confianza y comparad respuestas. Si empieza a ir solo al colegio, ensayad la ruta juntos. Acordad dónde esperar si llegáis tarde. Valorad un teléfono básico para llamadas y SMS.
+**Aún no tiene** Usad un ordenador compartido en el salón. Para investigar un animal, abrid dos webs de confianza y comparad respuestas. Para hablar cuando va solo, valorad un teléfono sin internet. Podéis practicar con apps en vuestro smartphone.
 
-**Ya tiene móvil** Conservad las llamadas necesarias. Bloquea la instalación libre, los chats abiertos y las compras. Elegid una app creativa y revisadla el domingo. Revisad las apps. Conservad llamadas, transporte y herramientas escolares necesarias. Silenciad juegos y limitad el navegador a las webs acordadas.
+**Ya tiene smartphone** Conservad las llamadas necesarias. Bloquea la instalación libre, los chats abiertos y las compras. Elegid una app creativa y revisadla el domingo. Revisad las apps. Conservad llamadas, transporte y herramientas escolares necesarias. Silenciad juegos y limitad el navegador a las webs acordadas.
 
 **Las demás pantallas** Jugad una partida juntos. Desactiva el chat de voz con desconocidos y quita las tarjetas guardadas antes de darle el mando. En el portátil escolar, separad deberes y ocio. Cerrad la tapa tras la tarea y haced una pausa antes de decidir si toca jugar.
 
 **Una conversación para empezar** Si un jugador te promete monedas por una foto, ¿qué puedes hacer?
 
-**¿Cuándo damos el siguiente paso?** Practicad salir sin responder, buscar a un adulto y contar qué ha pasado. Repetidlo antes de abrir funciones sociales. Si sabe orientarse sin GPS, llamar, rechazar un mensaje extraño y guardar el móvil a tiempo, hablad del siguiente permiso concreto.
+**¿Cuándo damos el siguiente paso?** Practicad salir de un juego sin responder a un desconocido, buscar a un adulto y contar lo ocurrido. Mantened la supervisión directa si ya tiene smartphone.
 
 ### 13–16 · Estar en el grupo sin estar siempre disponible
 
 De 13 a 16 años la AEP recomienda menos de dos horas diarias incluyendo colegio y deberes. Aconseja retrasar el smartphone y priorizar teléfonos sin internet. Si lo dais, empezad con pocas funciones y supervisión explicada. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
-**Aún no tiene móvil** Preguntad qué se perdería sin móvil. Si son los planes del grupo, acordad un canal alternativo con otra familia. Para desplazamientos, probad llamadas y SMS.
+**Aún no tiene** Preguntad qué actividades quiere compartir con amigos. Asegurad que le lleguen las invitaciones por otra vía. Practicad en vuestro smartphone cómo rechazar una petición de datos y cerrar una app a tiempo.
 
-**Ya tiene móvil** Revisad quién puede añadirle a grupos, escribirle y ver su foto. Silenciad grupos de noche. Acordad qué revisarás si hay riesgo y respeta el resto de conversaciones.
+**Ya tiene smartphone** Si ya tiene chats autorizados, revisad quién puede contactar o añadirle a un grupo. Silenciad los avisos nocturnos. Explicad qué revisaréis y por qué. Si no tiene chats, practicad rechazar una invitación.
 
 **Las demás pantallas** Probad una semana sin vídeos cortos durante los deberes, también en el ordenador. Comparad hora de acabar, ánimo y descanso además de los minutos.
 
@@ -750,9 +921,9 @@ De 13 a 16 años la AEP recomienda menos de dos horas diarias incluyendo colegio
 
 A partir de los 17 no extrapolo el límite de la AEP. Las cinco preguntas de la AAP sirven a cualquier edad. ¿Cómo es? ¿Qué consume? ¿Cómo se calma? ¿Qué desplaza la pantalla? ¿Cómo hablamos? Aplicadlas a una app. [AAP · 5 Cs](https://www.healthychildren.org/English/family-life/Media/Pages/kids-and-screen-time-how-to-use-the-5-cs-of-media-guidance.aspx)
 
-**Aún no tiene móvil** Que proponga un presupuesto, una tarifa y apps para estudiar, quedar y desplazarse. Comparad qué implica registrarse y cómo borrar la cuenta.
+**Aún no tiene** Que proponga un presupuesto, una tarifa y apps para estudiar, quedar y desplazarse. Comparad qué implica registrarse y cómo borrar la cuenta.
 
-**Ya tiene móvil** Que te muestre qué ajustes quiere mantener. Revisad suscripciones, recuperación de cuentas, doble factor y ubicación compartida. Retirad un control y fijad una revisión.
+**Ya tiene smartphone** Revisad suscripciones, recuperación, doble factor y ubicación. Si ya gestiona bien un límite, dejad que lo administre y fijad una revisión.
 
 **Las demás pantallas** En exámenes, que elija qué silenciar en todos los dispositivos y cómo proteger el sueño. Mirad si el juego se ha desplazado a la madrugada.
 
@@ -842,9 +1013,9 @@ En Calgary, las madres de 1.994 niños informaron del tiempo de pantalla y el de
 
 [AEP (25) · Pediatric Research 2022](https://doi.org/10.1038/s41390-021-01572-w)
 
-### El móvil adulto
+### El smartphone de los adultos
 
-Estudio transversal con 10.048 adolescentes. El uso parental y las pantallas en comidas y dormitorio se asociaban a más problemas de uso. No sabemos qué pasó primero. Probad una cena sin móviles también para adultos.
+Estudio transversal con 10.048 adolescentes. El uso parental y las pantallas en comidas y dormitorio se asociaban a más problemas de uso. No sabemos qué pasó primero. Probad una cena sin smartphones también para adultos.
 
 [AEP (28) · Pediatric Research 2025](https://doi.org/10.1038/s41390-024-03243-y)
 
@@ -860,11 +1031,11 @@ Otro estudio citado vincula más conflicto y menos supervisión con más tiempo 
 
 [AEP (30) · Acta Paediatrica 2024](https://doi.org/10.1111/apa.17349)
 
-## ¿Qué pasa cuando tiene móvil propio?
+## ¿Qué cambia con un smartphone propio?
 
 ### Recibirlo a los 12
 
-ABCD comparó 10.588 participantes a los 12 años. Tener smartphone se asoció con sueño insuficiente (OR 1,62), obesidad (1,40) y depresión (1,31). Entre 3.486 sin móvil, recibirlo al año siguiente se asoció a sueño insuficiente a los 13 (OR 1,50). Hubo ajustes pero no asignación aleatoria.
+ABCD comparó 10.588 participantes a los 12 años. Tener smartphone se asoció con sueño insuficiente (OR 1,62), obesidad (1,40) y depresión (1,31). Entre 3.486 sin smartphone, recibirlo al año siguiente se asoció a sueño insuficiente a los 13 (OR 1,50). Hubo ajustes pero no asignación aleatoria.
 
 [Pediatrics · 2026](https://pubmed.ncbi.nlm.nih.gov/41324306/)
 
@@ -992,14 +1163,14 @@ En España, el 017 de INCIBE ofrece ayuda gratuita y confidencial en ciberseguri
 
 Soy Albert, padre de cuatro hijos y profesional de la tecnología. Me preocupa cómo acompañarlos al empezar su propia vida digital. Comparto lo que he aprendido como padre. No soy experto en educación y esta guía no sustituye la atención profesional.
 
-Para mí la tecnología no es mala en sí misma. Al pensar en dar un móvil me fijo en las apps y en lo que permiten hacer. Mirar un mapa, entrar en un chat o ver vídeos sin fin son tres decisiones distintas en un mismo dispositivo.
+Para mí la tecnología no es mala en sí misma. Al pensar en dar un smartphone me fijo en las apps y en lo que permiten hacer. Mirar un mapa, entrar en un chat o ver vídeos sin fin son tres decisiones distintas en un mismo dispositivo.
 
-Mi criterio es bloquear por defecto y autorizar excepciones una a una. Primero aseguro llamadas necesarias y accesibilidad. Después acordamos para qué abrimos cada permiso, cuándo revisarlo y cómo ganar autonomía. Ningún filtro cubre todos los accesos.
+La razón para darle su primer smartphone es acompañarle mientras aprende a gestionarlo. Empezaría con todo bloqueado y abriría solo las herramientas elegidas por los padres. Escucharía cada petición y ampliaría la autonomía al demostrar que sabe gestionarla.
 
 Me encantará leer otros puntos de vista, ideas que hayáis probado en casa y artículos que merezca la pena añadir.
 
 ## Privacidad
 
-GitHub Pages aloja la web. Para elegir idioma, GeoJS recibe la IP y estima la región sin GPS. La selección manual y los pasos se guardan en el navegador. Sin analítica propia. El buzón de ChatGPT Sites guarda tema, idioma, fecha y texto para revisar propuestas. Al recibir envíos se eliminan los de más de 90 días. Albert recibe un resumen privado en Outlook con el correo opcional para responder. Las copias siguen la retención de esa cuenta. Para limitar abusos, si hay IP generamos un identificador con clave secreta que desvinculamos en nuevos envíos tras 24 horas. Puedes pedir acceso o supresión por este formulario.
+GitHub Pages aloja la web. Para elegir idioma, GeoJS recibe la IP y estima la región sin GPS. La selección manual y los pasos se guardan en el navegador. Sin analítica propia. El buzón de ChatGPT Sites guarda tema, idioma, fecha y texto para revisar propuestas. Al recibir envíos se eliminan los de más de 90 días. Albert recibe un resumen privado en Outlook con el correo opcional para responder. Las copias siguen la retención de esa cuenta. Para limitar abusos, si hay IP generamos un identificador con clave secreta que desvinculamos en nuevos envíos tras 24 horas. Puedes pedir acceso o supresión por este formulario. PDF estático por idioma. El contrato se queda en memoria. Progreso por sistema y tipo de cuenta. Las imágenes externas solo se cargan al abrir el ejemplo. El proveedor puede recibir la IP.
 
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [GeoJS](https://www.geojs.io/docs/v1/endpoints/geo/)
