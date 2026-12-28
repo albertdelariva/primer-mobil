@@ -132,3 +132,30 @@ form p{font-size:1rem}form [role=status]{font-weight:700}
 @media(max-width:410px){.brand{white-space:normal;line-height:1.04}.bar .brand{min-width:0}.bar .brand img{width:1.8rem}.bar{gap:.65rem}.bar .brand{font-size:1.04rem}}
 @media(max-width:740px){h1,h2,.hero h1,.tile h3,.box h2{overflow-wrap:anywhere;hyphens:auto}html:lang(fr) .hero h1,html:lang(de) .hero h1{font-size:min(9vw,3.8rem)}}
 .resources{padding-bottom:.5rem}
+/* First-phone agreement: starter rules, optional permissions and printable annexes. */
+.contract-count{font-size:.96rem;font-weight:700;color:var(--blue);margin:.35rem 0 1rem}
+.scope-note{font-size:.95rem;background:#edf5ef;padding:1rem;border-radius:12px;margin:0 0 1.7rem}
+.addons{display:grid;gap:.8rem;margin:1.2rem 0 2rem}
+.addon-card{border:1px solid var(--rule);border-radius:14px;background:#fff;overflow:hidden}
+.addon-toggle{display:flex;align-items:flex-start;gap:.85rem;padding:1rem;cursor:pointer;line-height:1.3}
+.addon-toggle input{width:1.3rem;height:1.3rem;flex-shrink:0;accent-color:var(--blue);margin:.1rem 0}
+.addon-toggle span{flex:1}
+.addon-status{display:block;color:#565e70;font-size:.83rem;font-weight:400;margin-top:.35rem}
+.addon-card:has([data-addon]:checked){border-color:#408566;background:#f4faf6}
+.addon-card:has([data-addon]:checked) .addon-status{color:#256744;font-weight:700}
+.addon-options{padding:.2rem 1rem 1rem}
+.addon-options[hidden]{display:none}
+.addon-options>p{font-size:.91rem;margin:.5rem 0 1rem}
+.addon-options>label:not(.check){font-size:.95rem}
+.paper-actions{display:flex;flex-direction:column;align-items:stretch;gap:.7rem;background:white;padding:.7rem 0 .1rem}
+.paper-actions .line{font-size:.96rem;white-space:normal;text-align:center;padding:.5rem}
+.paper-actions button:disabled{opacity:.48;cursor:not-allowed}
+#preview h2#annex-title{display:none}
+#preview .initial-print-note,#preview .annex-terms{font-size:.88em;color:#3c4454;margin:1em 0}
+#preview .annex-heading{margin:1.8rem 0 1rem}
+#preview .printed-annex{border-top:1px solid var(--rule);padding:1rem 0;margin-top:1rem}
+#preview h3{margin:0 0 .6rem;font-size:1.22rem}
+#preview .annex-warning{font-size:.89em;color:#8a491a;font-weight:700}
+#preview .sign div{vertical-align:top}
+@media(min-width:961px){.paper-actions{position:sticky;bottom:-2rem;box-shadow:0 0 0 7px white}#print{position:static;box-shadow:none}}
+@media print{.paper-actions{display:none!important}.contract #preview h3{break-after:avoid}.contract #preview .printed-annex{break-before:page;border:0;padding:0;margin:0}.contract #preview .annex-heading{display:none}.print-addenda #baseAgreement,.print-addenda #base-title{display:none!important}.print-addenda #preview #annex-title{display:block}.print-addenda #preview .printed-annex:first-of-type{break-before:auto}.contract #preview .annex-warning{color:#111}.contract #preview .sign{break-inside:avoid}}

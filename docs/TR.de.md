@@ -4,7 +4,7 @@
 
 2. Manuelle Wahl vor Region vor Browser. GeoJS hat 3,5 Sekunden. Rückfall auf erste unterstützte Browsersprache oder Englisch. VPN und Mobilfunk können die Region verfälschen.
 
-3. localStorage mit Präfix mf für Sprache und Schritte. Vertrag und App-Antworten nur im Arbeitsspeicher. Eingaben vor Vorschau maskieren. A4-Druck und Tastaturbedienung.
+3. localStorage mit Präfix mf für Sprache und Schritte. Vertrag und App-Antworten nur im Arbeitsspeicher. Eingaben vor Vorschau maskieren. A4-Druck und Tastaturbedienung. Anhangauswahl, Umfang und Prüftermine liegen ebenfalls nur im Arbeitsspeicher. Die Vorschau lässt deaktivierte Anhänge aus, der Anhangdruck blendet den Grundvertrag aus. Der Editor verändert keine Geräteeinstellungen.
 
 4. ChatGPT Sites · Worker + D1 · POST · JSON ≤ 10 000 B · Origin · honeypot · SQL bind · 10/min · 100/24 h · HMAC(IP) 4/15 min, 10/24 h · dedup 5 min. Freiwillige Antwortadresse und private Zusammenfassung um 9 Uhr nur bei neuen Nachrichten. Empfängeradresse nicht im Browser speichern.
 

@@ -8,7 +8,7 @@ Les familles avec ou sans premier mobile doivent trouver une action utile sans c
 
 3. Six vérifications par appli. Montrer la première action restante, permettre de recommencer, éviter les scores cliniques.
 
-4. Accord avec 52 clauses dont 11 cochées, texte libre et signatures. Retirer la première en laisse 10. Imprimer uniquement l’accord actif.
+4. Contrat de prêt avec 20 clauses de base présélectionnées et 9 chapitres facultatifs (36 clauses), désactivés par défaut. Autorisation précise, périmètre, révision et signatures par annexe. Aperçu et impression du contrat complet ou des annexes seules. Réinitialisation du modèle de base et désactivation des annexes.
 
 5. Étapes mémorisées, compteurs et remise à zéro. Distinguer les comptes existants des nouveaux. Lier captures et documents officiels.
 
@@ -24,6 +24,8 @@ Les familles avec ou sans premier mobile doivent trouver une action utile sans c
 
 Premier mobile → Contrat du téléphone → Contrôle parental
 
-Accord de départ · Horaires et école · Appels et trajets · Amis et réseaux · Intimité et images · Sécurité du compte · Argent et entretien · Jeux et contenus · Engagements des adultes
+Propriété et autorité · Autorisations initiales · Supervision et transparence · Horaires et responsabilité · Non-respect et retrait
+
+Messagerie et groupes · Navigation web · Appareil photo et partage d’images · Jeux et divertissement · Réseaux sociaux et publications · Achats et abonnements · IA et assistants · Localisation et déplacements · Plus d’autonomie
 
 Distinguer conseils de l’AEP et recherche ultérieure. Relier résultats, limites et décisions familiales.

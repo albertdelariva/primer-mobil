@@ -8,7 +8,7 @@ Las familias que valoran el primer móvil o ya lo han dado deben encontrar una a
 
 3. Seis preguntas sobre apps. Indicar la primera pendiente, permitir reiniciar y evitar valoraciones clínicas.
 
-4. Acuerdo de 52 cláusulas, 11 marcadas, texto libre y firmas. Al quitar la primera quedan 10 puntos. Imprimir solo el acuerdo vigente.
+4. Contrato de cesión con 20 cláusulas base preseleccionadas y 9 capítulos opcionales (36 cláusulas), desactivados por defecto. Autorización específica, alcance, revisión y firma por anexo. Vista previa e impresión del contrato completo o solo de anexos seleccionados. Reiniciar restaura el modelo base y desactiva todos los anexos.
 
 5. Pasos individuales persistentes, contador y reinicio. Distinguir cuenta nueva y existente. Enlazar capturas y documentación oficial.
 
@@ -24,6 +24,8 @@ Las familias que valoran el primer móvil o ya lo han dado deben encontrar una a
 
 Primer móvil → Contrato del móvil → Control parental
 
-Acuerdo inicial · Horarios y escuela · Llamadas y trayectos · Amistades y redes · Intimidad e imágenes · Seguridad de la cuenta · Dinero y cuidado del móvil · Juegos y contenidos · Compromisos de los adultos
+Propiedad y autoridad · Permisos iniciales · Supervisión y transparencia · Horarios y responsabilidad · Incumplimientos y retirada
+
+Mensajería y grupos · Navegación web · Cámara y fotos compartidas · Juegos y entretenimiento · Redes sociales y publicaciones · Compras y suscripciones · IA y asistentes · Ubicación y desplazamientos · Más autonomía
 
 Separar criterio de AEP de investigación posterior. Relacionar resultados, límites y decisiones familiares.

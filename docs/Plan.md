@@ -18,6 +18,12 @@
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Contracte del mòbil 11/52 → 10/52 → 0/52 → 11/52
+- Contracte del mòbil 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
 - Contacte 201 · 422 · 429
 - Recerca · 23
+
+## Capítols per a més endavant
+
+Contracte de cessió amb 20 clàusules base preseleccionades i 9 capítols opcionals (36 clàusules), tots desactivats per defecte. Autorització específica, abast, revisió i signatura per annex. Previsualització i impressió del contracte complet o només dels annexos seleccionats. Reiniciar restaura el base i desactiva tots els annexos.
+
+L'estat de selecció dels annexos, l'abast i la data de revisió també són volàtils. La previsualització exclou els annexos desactivats; el mode d'impressió d'annexos oculta el contracte base. L'editor no configura permisos reals del dispositiu.

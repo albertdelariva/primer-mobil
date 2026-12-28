@@ -18,13 +18,13 @@ Para llamar, probad un teléfono básico. Si es por el grupo, averiguad cómo or
 
 Plantead tres situaciones. «El bus no llega y tienes un 3 % de batería». «Un compañero te pide una foto que no quieres enviar». «Mañana madrugas y el grupo no para». Que os enseñe qué haría. Si duda, practicad juntos antes de salir a solas.
 
-### ¿Qué podréis ver los padres?
+### El móvil sigue siendo de los padres
 
-Explicad qué muestra el control parental. «Veremos el tiempo de cada app. No leeremos los chats por rutina. Si preocupa una amenaza, veremos contigo el mensaje concreto». Acordad si compartiréis la ubicación, cuándo y con quién.
+Explicad antes de entregarlo que los padres conservarán su propiedad, los códigos de acceso y el control de los permisos. Podréis pedir el teléfono y revisar cualquier parte, incluso contenidos y conversaciones cuando la supervisión lo requiera. El menor debe saberlo desde el primer día. Revisad de forma transparente y proporcionada.
 
-### Un pacto que también nos comprometa
+### El contrato del primer móvil
 
-Elegid pocas normas que podáis cumplir. Si el móvil duerme en la cocina, ¿dónde duerme el vuestro? Escribid horario, apps y fecha de revisión. Pedidle una cláusula para los adultos. Si incumple algo, reparad ese problema y mantened una vía para pedir ayuda.
+Empezad con el contrato base. Los padres fijan qué se permite, los horarios y cuándo se devuelve el móvil. Las redes sociales, los juegos y la navegación libre empiezan prohibidos. Si se incumple una norma, los padres pueden retirar el móvil o volver a los permisos iniciales, conservando un medio seguro de contacto. Los capítulos adicionales solo entran en vigor cuando los padres los autorizan.
 
 ### El día de la entrega
 
@@ -40,98 +40,265 @@ Al día siguiente preguntad qué le ha gustado y sorprendido. A los siete días 
 
 ## Contrato del móvil
 
-Marcad solo lo que todos estéis dispuestos a cumplir, adultos incluidos. Los datos se quedan en esta pestaña y se borran al recargar. Imprimid o guardad como PDF.
+El primer móvil es una cesión de los padres. Empezad por el contrato base, que deja claro quién tiene el control y qué se puede hacer desde el primer día. Solo cuando los padres lo decidan, añadid capítulos para autorizar otros usos. Los datos se quedan en esta pestaña y se borran al recargar.
 
-### Acuerdo inicial
+### Contrato de cesión de mi primer móvil
 
-- [x] Usaré solo las apps acordadas. Antes de añadir una explicaré para qué la necesito.
-- [x] Dejaré el móvil cargando fuera del dormitorio a la hora acordada.
-- [x] En la mesa, todos apartaremos el móvil, también los adultos.
-- [x] Respetaré las normas del colegio y silenciaré las alertas al estudiar.
-- [x] Pediremos permiso antes de hacer o publicar fotos de otras personas, también de los hijos.
-- [x] No compartiré contraseñas, códigos ni ubicación con desconocidos. No quedaré a solas con contactos de internet.
-- [x] Ante una amenaza o imagen íntima, no la reenviaré y buscaré a un adulto de confianza.
-- [x] Los adultos escucharemos primero. Pedir ayuda no será motivo de castigo.
-- [x] Los adultos explicaremos los controles. Respetaremos la privacidad y limitaremos cualquier revisión al riesgo concreto.
-- [x] Si incumplimos un pacto, hablaremos, repararemos el daño y acordaremos cuándo recuperar el permiso afectado.
-- [x] Pediré permiso antes de gastar dinero, incluso en juegos o pruebas con renovación.
+Hijo o hija _______
+Padres o tutores _______
+Fecha de revisión _______
+Apps y herramientas autorizadas inicialmente (lista cerrada) _______
+Horarios y lugar de carga _______
 
-### Horarios y escuela
+La lista inicial no permite activar categorías reservadas a los anexos. Si una función de este tipo está dentro de una app autorizada, debe quedar bloqueada hasta que los padres la autoricen expresamente. Las llamadas de emergencia deben estar siempre disponibles.
 
-- [ ] Al acabar los deberes cerraré las apps escolares antes del ocio.
-- [ ] Al acostarme no usaré otro dispositivo para eludir el límite.
-- [ ] Acordaremos tiempos de ocio distintos para días de clase y festivos.
-- [ ] Dejaré el móvil fuera del baño y los vestuarios.
-- [ ] No usaré la IA ni el móvil para entregar como mío un trabajo ajeno.
+### Contrato base · desde el primer día
 
-### Llamadas y trayectos
+#### Propiedad y autoridad
 
-- [ ] Compartiremos ubicación solo en el trayecto acordado y la desactivaremos al llegar.
-- [ ] Antes de volver a solas, avisaré si cambian el plan o la hora de llegada.
-- [ ] Devolveré las llamadas familiares cuando sea seguro.
-- [ ] Guardaré el móvil antes de cruzar, conducir o ir en bici o patinete.
-- [ ] Saldré con batería y memorizaré un teléfono de confianza.
-- [ ] Avisaré al llegar al destino acordado.
+- [x] El móvil, la línea y las cuentas que mis padres gestionan para mí siguen bajo su responsabilidad. El dispositivo es propiedad de mis padres y me lo prestan.
+- [x] El uso del móvil es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+- [x] Si mis padres me piden el móvil, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+- [x] Ningún permiso nuevo se adquiere por edad, por insistencia o porque lo tengan los amigos. Solo los padres pueden aprobar un anexo con los usos concretos y habilitarlos.
 
-### Amistades y redes
+#### Permisos iniciales
 
-- [ ] Solo aceptaré contactos que conozca en persona.
-- [ ] Pediré permiso antes de añadir a alguien a un grupo.
-- [ ] Si me enfado esperaré antes de contestar y hablaré en persona si hace falta.
-- [ ] No participaré en burlas ni exclusiones. Apoyaré a quien las sufra.
-- [ ] No exigiré respuestas inmediatas ni mantendré rachas a costa del sueño.
-- [ ] Mantendré el perfil privado y revisaré seguidores cada mes.
+- [x] Al principio solo puedo llamar y enviar SMS a contactos aprobados y usar las herramientas incluidas expresamente en la lista inicial. Todo lo que no consta está prohibido.
+- [x] Prohibidas las redes sociales, perfiles, publicaciones y vídeos cortos con feed, también vía navegador u otros dispositivos para eludir el bloqueo. Solo una futura autorización específica de los padres puede abrir esta categoría.
+- [x] También quedan inicialmente prohibidos los chats y grupos por apps, la navegación web libre, juegos, entretenimiento, compras y asistentes de IA. Cada categoría requiere su permiso específico. También quedan desactivadas la cámara, la compartición de imágenes y la ubicación compartida hasta su autorización.
+- [x] No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
 
-### Intimidad e imágenes
+#### Supervisión y transparencia
 
-- [ ] Antes de publicar en abierto, miraremos a quién puede llegar y si revela dónde vivimos.
-- [ ] No publicaré colegio, dirección ni rutinas familiares.
-- [ ] No pediré ni enviaré imágenes íntimas. Si me presionan pediré ayuda sin miedo.
-- [ ] No difundiré capturas de chats privados. Si hay peligro las mostraré a un adulto de confianza.
-- [ ] Retiraré una publicación si me lo pide quien aparece en ella.
+- [x] Mis padres conocerán en todo momento el código del móvil y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+- [x] Sé que mis padres pueden pedir acceso y revisar cualquier parte del móvil para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada.
+- [x] No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+- [x] No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
 
-### Seguridad de la cuenta
+#### Horarios y responsabilidad
 
-- [ ] Usaré bloqueo de pantalla y no prestaré el teléfono desbloqueado.
-- [ ] Activaremos la verificación en dos pasos y acordaremos cómo recuperar la cuenta.
-- [ ] Si piden dinero o códigos por mensaje, llamaré a un número conocido para comprobarlo.
-- [ ] No crearé cuentas alternativas ni cambiaré la edad para saltarme las normas.
-- [ ] Actualizaremos el sistema y haremos copias de los datos importantes.
+- [x] El móvil se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+- [x] No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+- [x] Cuando salga por mi cuenta mantendré el móvil cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+- [x] Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el móvil al cruzar la calle, en bicicleta o en actividades que requieren atención.
 
-### Dinero y cuidado del móvil
+#### Incumplimientos y retirada
 
-- [ ] Respetaré el presupuesto de datos y consultaré antes de activar la itinerancia.
-- [ ] Si se pierde o me lo roban, avisaré enseguida para bloquearlo.
-- [ ] Acordaremos de antemano quién paga las reparaciones y cuándo.
-- [ ] No guardaré tarjetas de pago ni aceptaré transferencias de desconocidos.
-
-### Juegos y contenidos
-
-- [ ] Desactivaré la reproducción automática y los avisos comerciales cuando sea posible.
-- [ ] No jugaré con chat de voz abierto a desconocidos.
-- [ ] Si veo pornografía o violencia que me inquieta, cerraré la pantalla y hablaré con alguien de confianza.
-- [ ] Antes de compartir una noticia o imagen sorprendente comprobaré la fuente.
-- [ ] No subiré datos personales, chats o fotos ajenas a herramientas de IA.
-
-### Compromisos de los adultos
-
-- [ ] Los adultos responderemos a las solicitudes de apps en el plazo pactado y explicaremos por qué.
-- [ ] Si no podemos escucharte ahora buscaremos otro momento del mismo día.
-- [ ] Los adultos no exigiremos respuesta durante clases, deporte o descanso.
-- [ ] No usaremos la ubicación para vigilar cada movimiento ni la compartiremos sin hablarlo.
-- [ ] Cuando gestiones bien un permiso revisaremos si aún necesitas la restricción.
+- [x] Si incumplo una norma, mis padres podrán bloquear apps o retirarme el móvil inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+- [x] Mis padres también pueden reducir permisos o suspender el uso si el móvil perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+- [x] Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el móvil, mantendremos una vía segura de contacto y emergencia.
+- [x] Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
 
 Otros acuerdos de casa _______
 
-Fecha de revisión _______
+Fecha y firmas _______
 
-Firmas _______
+Padres o tutores _______   Hijo o hija _______
+
+### Capítulos para más adelante
+
+Todos están desactivados por defecto. Activad uno solo cuando queráis autorizar ese uso concreto. Indicad qué apps o funciones se autorizan y la fecha de revisión. Podéis imprimir solo los capítulos nuevos y añadirlos al contrato original. Marcar una casilla aquí no modifica los controles del teléfono.
+
+#### Mensajería y grupos
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Solo usaré las apps de mensajería autorizadas y hablaré con contactos aprobados por mis padres.
+- [x] Mis padres deben autorizar cada grupo. No aceptaré desconocidos ni quedaré con contactos en línea por mi cuenta.
+- [x] No participaré en burlas, exclusiones, amenazas ni reenvíos de contenido humillante. Si ocurre, lo comunicaré a mis padres.
+- [x] Respetaré el horario de mensajería, silenciaré los grupos cuando corresponda y no me sentiré obligado a responder de inmediato.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Navegación web
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Solo visitaré los sitios web o categorías expresamente aprobados. Se mantendrán activos los filtros y el navegador autorizado.
+- [x] No introduciré datos personales, contraseñas, direcciones ni datos familiares en webs sin permiso.
+- [x] No abriré enlaces sospechosos, archivos inesperados ni anuncios que pidan descargar cosas. Consultaré a mis padres antes de continuar.
+- [x] Si llego a contenido sexual, violento o incómodo, lo cerraré y lo contaré a mis padres. Comprobaré la fiabilidad de la información antes de compartirla.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Cámara y fotos compartidas
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Solo haré fotos o vídeos de personas con su consentimiento. No usaré la cámara en espacios privados como baños o vestuarios.
+- [x] Solo enviaré imágenes por vías aprobadas y cuando las personas que aparecen lo permitan. Este anexo no autoriza publicar en redes sociales.
+- [x] No crearé, pediré ni reenviaré imágenes íntimas. Ante presión o amenaza, pediré ayuda enseguida y no difundiré el contenido.
+- [x] No compartiré imágenes que revelen domicilio, colegio, documentos, ubicación u otros datos personales sin autorización.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Juegos y entretenimiento
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Solo usaré juegos y servicios de entretenimiento aprobados, en las franjas que fijen mis padres y respetando su edad recomendada.
+- [x] No activaré el chat de voz, el multijugador con desconocidos ni las funciones sociales internas sin autorización expresa.
+- [x] No realizaré compras, aceptaré monedas virtuales a cambio de dinero ni abriré cajas de botín de pago sin permiso específico.
+- [x] Cuando acabe el tiempo dejaré de jugar aunque la partida no haya terminado. No activaré reproducción automática ni notificaciones no autorizadas.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Redes sociales y publicaciones
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Este capítulo solo puede abrirse cuando mis padres lo consideren adecuado y se cumplan la edad mínima del servicio y la normativa aplicable. Solo se autoriza la red escrita aquí.
+- [x] Mantendré el perfil privado, verificaré seguidores y contactos con mis padres y no aceptaré desconocidos. No crearé perfiles alternativos ni mentiré sobre mi edad.
+- [x] No publicaré datos personales ni fotos de otros sin permiso. Mensajes directos, emisiones en directo, comentarios abiertos y publicaciones públicas quedan bloqueados salvo autorización específica.
+- [x] Respetaré el límite específico de la red y contaré cualquier acoso, comparación que me haga sentir mal o contacto inquietante. Mis padres podrán suspenderla enseguida.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Compras y suscripciones
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Mis padres fijarán qué se puede comprar, el presupuesto y el medio de pago. Cada transacción requiere su aprobación antes de confirmarla.
+- [x] No guardaré tarjetas, compartiré códigos de pago ni haré transferencias a terceros. Ante una petición de dinero, consultaré a mis padres por una vía conocida.
+- [x] No contrataré pruebas gratuitas con renovación ni suscripciones por mi cuenta. Revisaremos la fecha de cancelación y los recibos con mis padres.
+- [x] Avisaré si aparece un cargo inesperado o una compra que no reconozco. Mis padres decidirán si retiran este permiso.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### IA y asistentes
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Solo usaré herramientas de IA y funciones autorizadas, con una finalidad acordada. No usaré bots de compañía o de rol sin permiso específico.
+- [x] No facilitaré a la IA nombres, datos familiares, conversaciones privadas, fotos identificables ni documentos personales.
+- [x] No entregaré trabajos generados por IA como propios. Verificaré los resultados y respetaré las normas del colegio.
+- [x] No usaré la IA para suplantar a alguien, crear imágenes engañosas o acosar. Si una respuesta me preocupa, la comentaré con mis padres.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Ubicación y desplazamientos
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Mis padres decidirán si es necesario compartir la ubicación, cuándo y con qué familiares. No modificaré estos ajustes sin autorización ni compartiré la ubicación con otras personas.
+- [x] Avisaré si cambia el trayecto, la hora o el lugar acordado. Si no puedo contactar, seguiré el plan de seguridad pactado.
+- [x] Usaré los mapas y billetes digitales aprobados solo cuando sea seguro detenerme y mirar la pantalla.
+- [x] Mis padres me explicarán cómo y por qué consultan la ubicación y limitarán el acceso a las personas autorizadas; no la publicaremos.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+#### Más autonomía
+
+- [ ] Añadir este capítulo al contrato
+
+Este anexo es una excepción limitada al contrato base. Solo entra en vigor cuando los padres han identificado expresamente los usos autorizados, han firmado el anexo y han configurado los permisos correspondientes. El resto de prohibiciones y normas siguen vigentes. Los padres pueden revocarlo en cualquier momento.
+
+Apps, funciones o permisos concretos (obligatorio para conceder la excepción) _______
+
+Fecha de revisión del permiso _______
+
+Sin un uso concreto escrito, el anexo no concede ningún permiso.
+
+- [x] Mis padres describirán el cambio concreto de límite, horario o supervisión que autorizan. El resto del control parental sigue activo.
+- [x] El nuevo permiso se probará hasta la fecha de revisión indicada. Mis padres decidirán si lo mantienen, ajustan o retiran.
+- [x] Explicaré cómo gestiono los límites y pediré ayuda si me cuesta respetarlos. No ampliaré permisos por mi cuenta.
+- [x] Mis padres podrán volver al nivel anterior de control en caso de incumplimiento o riesgo. Este anexo no elimina su propiedad ni autoriza otras categorías.
+
+Fecha y firmas _______
+
+Padres o tutores _______   Hijo o hija _______
+
+### Límite de la supervisión
+
+El modelo prevé que los padres puedan acceder al móvil y revisar todas sus partes, con conocimiento del menor. Hacedlo de forma transparente, proporcionada y con finalidad de protección, respetando los derechos del menor y de terceros. La firma no elimina el derecho a la intimidad ni autoriza vigilancia indiscriminada. Los controles de Android e iPhone no muestran automáticamente todo el contenido de las apps. Es un acuerdo educativo, no una renuncia legal a derechos.
+
+[BOE · LO 1/1996, art. 4 (ES)](https://www.boe.es/buscar/act.php?id=BOE-A-1996-1069#a4) · [UNICEF · Online privacy](https://www.unicef.org/parenting/child-care/online-privacy)
 
 ### Modelos consultados y adaptados
 
-He agrupado ideas de estos modelos y las he reescrito como compromisos recíprocos. Es un pacto educativo. Empezad con el modelo breve, elegid excepciones y acordad cuándo retirarlas.
+El modelo de cesión y supervisión toma ideas de iMOM, Empowering Parents, INCIBE y otras guías del primer móvil. La AAP también plantea empezar con pocos usos, contraseña conocida por los padres y ampliación gradual. Hemos adaptado estos criterios a un contrato base estricto con anexos independientes.
 
-[INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
+[INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Control parental
 

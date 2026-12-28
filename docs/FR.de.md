@@ -8,7 +8,7 @@ Familien vor und nach dem ersten Handy sollen ohne Anmeldung einen konkreten Sch
 
 3. Sechs App-Fragen. Erste offene Aufgabe anzeigen, Zurücksetzen ermöglichen, keine klinische Bewertung.
 
-4. Vereinbarung mit 52 Regeln, 11 vorausgewählt, Freitext und Unterschriften. Erste abwählen ergibt 10. Nur aktuelle Vereinbarung drucken.
+4. Leihvertrag mit 20 vorausgewählten Grundregeln und 9 optionalen Kapiteln (36 Regeln), standardmäßig deaktiviert. Konkrete Freigabe, Umfang, Prüftermin und Unterschriften je Anhang. Vorschau und Druck des gesamten Vertrags oder nur ausgewählter Anhänge. Zurücksetzen stellt die Grundregeln wieder her und deaktiviert alle Anhänge.
 
 5. Einzelschritte mit Zähler und Zurücksetzen speichern. Neue und bestehende Konten trennen. Bilder und Herstellerdokumentation verlinken.
 
@@ -24,6 +24,8 @@ Familien vor und nach dem ersten Handy sollen ohne Anmeldung einen konkreten Sch
 
 Erstes Handy → Handyvertrag → Kindersicherung
 
-Grundvereinbarung · Zeiten und Schule · Anrufe und Wege · Freunde und Netzwerke · Privatsphäre und Bilder · Kontosicherheit · Kosten und Pflege · Spiele und Inhalte · Zusagen der Erwachsenen
+Eigentum und Entscheidungsrecht · Anfängliche Freigaben · Aufsicht und Transparenz · Zeiten und Verantwortung · Verstöße und Entzug
+
+Messenger und Gruppen · Web-Browsing · Kamera und Bilder teilen · Spiele und Unterhaltung · Soziale Medien und Beiträge · Käufe und Abonnements · KI und Assistenten · Standort und Wege · Mehr Selbstständigkeit
 
 AEP-Empfehlungen und spätere Forschung trennen. Ergebnisse, Grenzen und Familienentscheidungen verknüpfen.

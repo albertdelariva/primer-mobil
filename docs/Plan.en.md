@@ -18,6 +18,12 @@
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Phone agreement 11/52 → 10/52 → 0/52 → 11/52
+- Phone agreement 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
 - Contact 201 · 422 · 429
 - Research · 23
+
+## Chapters for later
+
+Loan agreement with 20 preselected base clauses and 9 optional chapters (36 clauses), off by default. Specific authorisation, scope, review and signatures per annex. Preview and print the whole contract or selected annexes only. Reset restores the base and disables all annexes.
+
+Annex selection, scope and review dates are also volatile. Preview excludes disabled annexes; annex-only print hides the base contract. The editor does not configure actual device permissions.

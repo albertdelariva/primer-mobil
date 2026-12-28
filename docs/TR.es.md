@@ -4,7 +4,7 @@
 
 2. Prioridad manual, región y navegador. GeoJS dispone de 3,5 segundos. Si falla, primer idioma compatible del navegador o inglés. La IP puede fallar con VPN o redes móviles.
 
-3. localStorage con prefijo mf para idioma y pasos. Acuerdo y respuestas solo en memoria. Escapar entradas antes de mostrarlas. CSS para A4 y acceso por teclado.
+3. localStorage con prefijo mf para idioma y pasos. Acuerdo y respuestas solo en memoria. Escapar entradas antes de mostrarlas. CSS para A4 y acceso por teclado. La selección, alcance y fechas de los anexos también son volátiles. La vista previa excluye anexos desactivados; el modo de impresión de anexos oculta el contrato base. El editor no configura permisos reales.
 
 4. ChatGPT Sites · Worker + D1 · POST · JSON ≤ 10 000 B · Origin · honeypot · SQL bind · 10/min · 100/24 h · HMAC(IP) 4/15 min, 10/24 h · dedup 5 min. Formulario con correo opcional y resumen privado a las 9 solo con novedades. Sin dirección de destino en el navegador.
 

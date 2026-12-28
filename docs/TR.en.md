@@ -4,7 +4,7 @@
 
 2. Manual choice, region, then browser. GeoJS has 3.5 seconds. Fall back to the first supported browser language or English. VPNs and mobile networks may distort IP estimates.
 
-3. localStorage with mf prefix for language and steps. Agreement and app answers in memory only. Escape input before preview. A4 print CSS and keyboard access.
+3. localStorage with mf prefix for language and steps. Agreement and app answers in memory only. Escape input before preview. A4 print CSS and keyboard access. Annex selection, scope and review dates are also volatile. Preview excludes disabled annexes; annex-only print hides the base contract. The editor does not configure actual device permissions.
 
 4. ChatGPT Sites · Worker + D1 · POST · JSON ≤ 10 000 B · Origin · honeypot · SQL bind · 10/min · 100/24 h · HMAC(IP) 4/15 min, 10/24 h · dedup 5 min. Optional reply email and private 9 am digest only for new entries. Keep the destination out of the browser.
 

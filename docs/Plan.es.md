@@ -18,6 +18,12 @@
 
 - CA · ES · EN · FR · DE
 - Android · iOS 27 · iOS 26 × 2
-- Contrato del móvil 11/52 → 10/52 → 0/52 → 11/52
+- Contrato del móvil 20/20 → 19/20 → 0/20 → 20/20 · 0/9 → 1/9 → 0/9
 - Contacto 201 · 422 · 429
 - Investigación · 23
+
+## Capítulos para más adelante
+
+Contrato de cesión con 20 cláusulas base preseleccionadas y 9 capítulos opcionales (36 cláusulas), desactivados por defecto. Autorización específica, alcance, revisión y firma por anexo. Vista previa e impresión del contrato completo o solo de anexos seleccionados. Reiniciar restaura el modelo base y desactiva todos los anexos.
+
+La selección, alcance y fechas de los anexos también son volátiles. La vista previa excluye anexos desactivados; el modo de impresión de anexos oculta el contrato base. El editor no configura permisos reales.

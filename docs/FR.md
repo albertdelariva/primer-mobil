@@ -8,7 +8,7 @@ Famílies que valoren el primer mòbil i famílies que ja l’han donat han de t
 
 3. Sis preguntes sobre apps. Indicar la primera comprovació pendent, permetre reiniciar i evitar presentar el resultat com una valoració clínica.
 
-4. Acord amb 52 clàusules, 11 marcades, camps lliures i signatures. Treure la primera ha de deixar 10 punts. En imprimir només apareixeran les condicions vigents i les dades introduïdes.
+4. Contracte de cessió amb 20 clàusules base preseleccionades i 9 capítols opcionals (36 clàusules), tots desactivats per defecte. Autorització específica, abast, revisió i signatura per annex. Previsualització i impressió del contracte complet o només dels annexos seleccionats. Reiniciar restaura el base i desactiva tots els annexos.
 
 5. Passos individuals persistents, comptador i reinici. Distingir compte nou i existent. Vincular captures d’exemple i documentació oficial.
 
@@ -24,6 +24,8 @@ Famílies que valoren el primer mòbil i famílies que ja l’han donat han de t
 
 Primer mòbil → Contracte del mòbil → Control parental
 
-Acord inicial · Horaris i escola · Trucades i desplaçaments · Amistats i xarxes · Intimitat i imatges · Seguretat del compte · Diners i cura del mòbil · Jocs i continguts · Compromisos dels adults
+Propietat i autoritat · Permisos inicials · Supervisió i transparència · Horaris i responsabilitat · Incompliments i retirada
+
+Missatgeria i grups · Navegació web · Càmera i compartició d'imatges · Jocs i entreteniment · Xarxes socials i publicació · Compres i subscripcions · IA i assistents · Ubicació i desplaçaments · Més autonomia
 
 Separar el criteri de l’AEP de la recerca posterior. Relacionar resultats, límits i decisions familiars.

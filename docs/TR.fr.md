@@ -4,7 +4,7 @@
 
 2. Choix manuel, région puis navigateur. GeoJS dispose de 3,5 secondes. Repli sur la première langue compatible ou l’anglais. VPN et réseaux mobiles peuvent fausser la région.
 
-3. localStorage avec préfixe mf pour langue et étapes. Accord et réponses en mémoire uniquement. Échapper les entrées avant affichage. CSS A4 et accès clavier.
+3. localStorage avec préfixe mf pour langue et étapes. Accord et réponses en mémoire uniquement. Échapper les entrées avant affichage. CSS A4 et accès clavier. La sélection, le périmètre et les dates des annexes restent en mémoire volatile. L'aperçu exclut les annexes désactivées et l'impression des annexes masque le contrat de base. L'éditeur ne configure aucun droit réel sur le mobile.
 
 4. ChatGPT Sites · Worker + D1 · POST · JSON ≤ 10 000 B · Origin · honeypot · SQL bind · 10/min · 100/24 h · HMAC(IP) 4/15 min, 10/24 h · dedup 5 min. Courriel facultatif et résumé privé à 9 h uniquement si nouveautés. Garder le destinataire hors du navigateur.
 

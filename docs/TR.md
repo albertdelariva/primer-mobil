@@ -4,7 +4,7 @@
 
 2. Prioritat d’idioma manual, regió i navegador. En mode automàtic, GeoJS té 3,5 segons. Si falla, es manté la primera llengua compatible del navegador o l’anglès. La regió IP pot ser errònia amb VPN o xarxes mòbils.
 
-3. localStorage amb prefix mf per a idioma i passos. L’acord i les respostes sobre apps només viuen en memòria. Escapar les entrades abans d’inserir-les a la previsualització. CSS per a impressió A4 i navegació amb teclat.
+3. localStorage amb prefix mf per a idioma i passos. L’acord i les respostes sobre apps només viuen en memòria. Escapar les entrades abans d’inserir-les a la previsualització. CSS per a impressió A4 i navegació amb teclat. L'estat de selecció dels annexos, l'abast i la data de revisió també són volàtils. La previsualització exclou els annexos desactivats; el mode d'impressió d'annexos oculta el contracte base. L'editor no configura permisos reals del dispositiu.
 
 4. ChatGPT Sites · Worker + D1 · POST · JSON ≤ 10 000 B · Origin · honeypot · SQL bind · 10/min · 100/24 h · HMAC(IP) 4/15 min, 10/24 h · dedup 5 min. Formulari amb correu opcional i resum privat a les 9 només amb novetats. Cap adreça del destinatari al navegador.
 
