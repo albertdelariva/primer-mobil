@@ -212,3 +212,25 @@ form p{font-size:1rem}form [role=status]{font-weight:700}
 @media(max-width:740px){.hero h1,html:lang(fr) .hero h1,html:lang(de) .hero h1{font-size:clamp(1.9rem,8.35vw,3.4rem);hyphens:none}.brand{font-size:1.16rem}.hero p{font-size:1.08rem}.hero .actions .btn{padding:1rem 1.3rem}.more>div{display:grid;gap:1rem}.more{gap:.85rem;padding:1.6rem 0}.contract-nav{align-items:flex-start;flex-direction:column}.sample-head h2,.lesson h2{font-size:1.42rem}.sample .terms h3{font-size:1.23rem}.sample .terms li{line-height:1.49}.contract .btn,.setup .btn,.first .btn{text-align:center}.contract .fields{display:block}.setup .tabs{gap:.45rem}.setup .tabs a{font-size:.92rem}.shot-bar .btn{font-size:.86rem}.shot-bar{font-size:.86rem}#customToggle{font-size:1.28rem}.guide .lesson p{font-size:1.05rem}.contract .head h1,.first .head h1{font-size:2.13rem}#shotDialog{padding:.75rem}}
 @media(max-width:405px){.brand,.bar .brand{font-size:.98rem;white-space:normal}.brand img{width:1.7rem}.bar{gap:.4rem}.setup .fold summary{gap:.35rem}}
 @media print{.contract-nav,.next-setup,.edit-panel>button,.presets,#editor>.hint,#editor>.scope-note,.setup .omit,dialog{display:none!important}.contract:has(#editor:not([hidden])) .sample{display:none!important}.contract #editor{padding:0}.contract .sample{box-shadow:none;padding:0;border:none}.contract .terms h3{break-after:avoid}.contract .terms li{break-inside:avoid}.contract .columns{padding:0}.contract #paper{overflow:visible!important;max-height:none!important}.edit-panel{margin:0}.contract #preview h2{font-size:17pt}.contract #preview{font-size:10pt}.contract #preview .terms h3{font-size:12pt}.contract #preview .terms li{margin:.4em 0}.contract #preview .sign{break-inside:avoid}.contract .sample-head h2{font-size:15pt}.contract .terms h3{font-size:12pt}.setup .fold li{break-inside:avoid}}
+
+.resources .tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.05rem}
+.resources .tile{padding:clamp(1.1rem,1.8vw,1.6rem)}
+.resources .tile h3{font-size:clamp(1.28rem,1.75vw,1.55rem);hyphens:auto}
+.model-top,.model-end{max-width:860px;margin-inline:auto}
+.model-top>p:first-child,.setup-context>p:first-child{margin-top:0}
+.contract .head,.setup .head{margin-bottom:1.25rem}
+.model-top .hint,.model-info{color:#415474}
+.choice-row{margin:1rem 0;gap:.65rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.choice-row button{align-items:center;text-align:center;justify-content:center;min-height:3.75rem;padding:.8rem .35rem;overflow-wrap:anywhere;hyphens:auto}
+.choice-row button[aria-pressed=true]{background:#214dbd;color:#fff}
+.choice-row button[aria-pressed=true] strong:before{color:#fff}
+.choice-row button:hover{border-color:#214dbd}
+.model-end{margin-top:1.4rem}
+.model-end .model-info{margin:.5rem 0 1rem}
+.age-list .box{margin:1rem 0}
+nav{gap:1.15rem;font-size:.95rem}
+@media(max-width:1300px){nav{display:none}#menu{display:block}#langs{margin-left:auto}}
+@media(max-width:1050px){.resources .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.resources .tiles{grid-template-columns:1fr}.choice-row{gap:.35rem}.choice-row button strong{font-size:clamp(.84rem,3.55vw,1rem)}.choice-row button{border-radius:.7rem;padding:.55rem .18rem}.model-download{width:100%;text-align:center;justify-content:center}}
+@media print{.model-top,.model-end{display:none!important}.contract .scope-note{break-after:avoid}}
+

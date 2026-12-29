@@ -1,6 +1,13 @@
 # Das erste Smartphone, Schritt für Schritt.
 
+[FR](FR.de.md) · [TR](TR.de.md) · [Plan](Plan.de.md) · [Guia](Guia.de.md) · [Contracte](Contracte.de.md)
+
 Wir vertrauen unseren Kindern. Wie lernen sie, mit dem Smartphone gut umzugehen, dazuzugehören und auch mal abzuschalten? Wir begleiten sie von Anfang an und geben ihnen nach und nach mehr Freiraum.
+
+1. [So gelingt der Einstieg ins erste Smartphone](https://albertdelariva.github.io/primer-mobil/#first) · Entscheidet, ob es so weit ist und wie ihr euer Kind von Anfang an begleitet.
+2. [Vertrag für das erste Smartphone](https://albertdelariva.github.io/primer-mobil/#contract) · Ein schriftlicher Familienvertrag klärt, was erlaubt ist, was Eltern prüfen und welche Folgen ein Regelverstoß hat.
+3. [Kindersicherung](https://albertdelariva.github.io/primer-mobil/#setup) · Richtet Android oder iPhone so ein, dass die Regeln auch dann greifen, wenn euer Kind allein ist.
+4. [Wie weiter?](https://albertdelariva.github.io/primer-mobil/#first/follow) · Legt fest, wie euer Kind um Freigaben bittet, wann ihr sie prüft und wie es selbstständiger wird.
 
 ## So gelingt der Einstieg ins erste Smartphone
 
@@ -30,80 +37,69 @@ Richtet mit dem Vertrag daneben das Kinderkonto ein und schützt die Einstellung
 
 Lasst euer Kind vor der Übergabe eine erlaubte Website öffnen, eine App-Installation versuchen und euch während der Auszeit anrufen. Behebt Abweichungen vom Vertrag. So kennt ihr beide den Ablauf einer Freigabe.
 
-### Alles eingerichtet. Wie geht es weiter?
+### Wie geht es nach der Übergabe weiter?
 
-Fragt am nächsten Tag, was allein geklappt hat und wo es hakte. Nehmt euch nach einer Woche zehn Minuten für Schlaf, Hausaufgaben und Freundschaften. Sprecht danach monatlich oder bei wichtigen Änderungen darüber.
-
-### Was fragen wir?
-
-„Wann war es hilfreich? Wann fiel das Weglegen schwer? Hast du ein Treffen verpasst? War dir etwas unangenehm?“ Hört erst zu, bevor ihr Berichte öffnet. Besprecht ein Beispiel. Die Freigaben können auch unverändert bleiben.
-
-### Wie testen wir eine Freigabe?
-
-Wenn euer Kind die Zeiten einhält und Hilfe holen kann, testet zwei Wochen lang einen Chat mit einer vertrauten Person, sofern Alter und Dienst es erlauben. Übt Stummschalten, Blockieren und Verlassen. Gruppen und soziale Medien bleiben gesperrt. Ändert Vertrag und Einstellungen und testet sie. Entscheidet dann, ob die Freigabe bleibt, enger wird oder entfällt.
-
-### Was tun bei einem Regelverstoß?
-
-Wurde ein Spiel heimlich neu installiert, sperrt es und prüft, wie das möglich war. Ihr entscheidet, ob ihr das Smartphone einzieht und unter welchen Bedingungen es zurückkommt. Vereinbart einen Gesprächstermin. Bei einer Drohung geht Schutz vor. Auch nach einem Fehler muss euer Kind sicher um Hilfe bitten können.
-
-### Bis zu welchem Alter begleiten wir?
-
-Mein Vorschlag als Vater. Unter 13 würde ich bei einem vorhandenen Smartphone nur das Nötigste direkt begleiten. Mit 13 bis 15 würde ich einzelne Funktionen testen und häufig nachfragen. Mit 16 und 17 würde ich bei gutem Umgang mit Grenzen und Problemen Zeiten und Benachrichtigungen selbst verwalten lassen und seltener nachsehen. Mit 18 würde ich geteilte Zugänge gemeinsam prüfen und die Elternaufsicht beenden. Dann bleiben freiwillige Absprachen zwischen Erwachsenen. Kein Geburtstag schaltet automatisch soziale Netzwerke frei.
-
-### Das Smartphone ist schon da. Wo anfangen?
-
-Listet gemeinsam auf, was euer Kind wirklich nutzt. Trennt Hilfsmittel für Schule, Wege und Kontakte von Funktionen, die Zeit rauben oder belasten. Fragt, was am meisten fehlen würde. Handelt bei akuter Gefahr sofort.
-
-Versucht es mit „Bei der Übergabe ist einiges offengeblieben. Sonntag schauen wir die Apps durch und abends laden wir das Smartphone in der Küche.“ Wählt den Vertrag, der zur aktuellen Nutzung passt. Haltet Ausnahmen fest. Wählt in der Anleitung das bestehende Konto und testet die Änderungen gemeinsam. Sprecht nach einer Woche darüber.
+Die erste Bitte um eine Änderung kann noch am selben Abend kommen. Ein vereinbarter Ablauf zeigt eurem Kind, dass ihr zuhört, und hilft euch, verlässlich zu entscheiden. Legt Prüftermine, Bedingungen für einen Versuch und den Weg zurück nach einer Sperre fest.
 
 ## Vertrag für das erste Smartphone
 
-Ich empfehle die strenge Vorlage für den Einstieg. Lest sie gemeinsam und ladet sie ohne Eingaben herunter. Ihr könnt auch einen anderen Ausgangspunkt wählen und jede Regel anpassen.
+Warum ein Vertrag? „Du darfst den Mannschaftschat nutzen“ kann heißen, Trainingszeiten nachzulesen oder auch anderen Gruppen beizutreten. Wenn ihr die Regeln vor der Übergabe aufschreibt, könnt ihr solche Fragen in Ruhe klären.
 
-[Strengen Vertrag als PDF laden](../pdf/primer-smartphone-de.pdf)
+Der Vertrag hilft beim gemeinsamen Lernen. Als Eltern setzt ihr Grenzen, erklärt sie, hört Wünsche an und helft bei Problemen. Euer Kind weiß, was ihr erwartet und wann es Änderungen ansprechen kann. Lest den Text zusammen, benennt Ausnahmen und legt einen Prüftermin fest. Ich empfehle die strenge Vorlage für den Einstieg.
 
-Streng · empfohlen
+- **Streng · empfohlen** (28) · Nur notwendige Werkzeuge und freigegebene Webseiten. Keine Chats, Kamera, Spiele oder sozialen Netzwerke.
+- **Flexibler** (26) · Einzelchats und private Kameranutzung können auf die Liste. Keine Gruppen, Spiele oder sozialen Netzwerke.
+- **Locker** (24) · Auch bestimmte Gruppen, Spiele und Unterhaltung können auf die Liste. Soziale Netzwerke bleiben verboten.
 
-### Eigentum und Entscheidungsrecht
+### Streng · empfohlen
 
-- Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
-- Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
-- Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
-- Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
+[Dieses Muster als PDF herunterladen](../pdf/primer-smartphone-de.pdf)
 
-### Anfängliche Freigaben
+#### Eigentum und Entscheidungsrecht
 
-- Ich darf zugelassene Kontakte anrufen und ihnen SMS senden. Außer in Notfällen nutze ich nur aufgelistete Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich nach.
-- Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
+1. Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
+2. Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
+3. Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
+4. Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
 
-### Was darf ich mit dem Smartphone machen?
+#### Freigegebene Nutzung
 
-- Ich beginne mit nötigen Werkzeugen und einzelnen erlaubten Websites. Chats, Gruppen, Kamera, Spiele, Unterhaltung, freies Surfen, Käufe, KI und Standortfreigabe bleiben gesperrt.
+5. Außer im Notfall rufe ich nur genehmigte Kontakte an und schreibe nur ihnen SMS. Ich nutze ausschließlich die aufgeführten Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich vorher.
+6. Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
 
-### Soziale Medien und Beiträge
+#### Verbotene Nutzung
 
-- Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
+7. Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
+8. Ich nutze keine Einzelchats in Messenger-Apps.
+9. Ich nehme mit der Kamera weder Fotos noch Videos auf.
+10. Ich trete keinen Gruppenchats bei und erstelle keine.
+11. Ich nutze das Smartphone weder für Spiele noch zur Unterhaltung.
+12. Ich tätige keine Käufe und schließe keine Abos ab, auch nicht zur Probe.
+13. Ich nutze keine KI-Tools oder KI-Assistenten.
+14. Ich teile meinen Standort mit niemandem.
+15. Ich surfe nicht frei im Internet, auch nicht innerhalb einer anderen App.
+16. Ich verschicke keine Fotos oder Videos.
 
-### Aufsicht und Transparenz
+#### Aufsicht und Transparenz
 
-- Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
-- Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
-- Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
-- Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
+17. Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
+18. Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
+19. Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
+20. Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
 
-### Zeiten und Verantwortung
+#### Zeiten und Verantwortung
 
-- Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
-- Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
-- Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
-- Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
+21. Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
+22. Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
+23. Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
+24. Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
 
-### Verstöße und Entzug
+#### Verstöße und Entzug
 
-- Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
-- Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
-- Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
-- Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
+25. Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
+26. Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
+27. Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
+28. Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
 
 Von den Eltern erlaubte Apps, Websites und Zwecke __________
 
@@ -113,136 +109,246 @@ Nächste Besprechung __________
 
 Datum und Unterschriften __________
 
+Eltern oder Bezugspersonen __________
+
+Kind __________
+
+### Flexibler
+
+[Dieses Muster als PDF herunterladen](../pdf/primer-smartphone-de-plus.pdf)
+
+#### Eigentum und Entscheidungsrecht
+
+1. Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
+2. Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
+3. Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
+4. Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
+
+#### Freigegebene Nutzung
+
+5. Außer im Notfall rufe ich nur genehmigte Kontakte an und schreibe nur ihnen SMS. Ich nutze ausschließlich die aufgeführten Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich vorher.
+6. Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
+
+#### Verbotene Nutzung
+
+7. Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
+8. Ich trete keinen Gruppenchats bei und erstelle keine.
+9. Ich nutze das Smartphone weder für Spiele noch zur Unterhaltung.
+10. Ich tätige keine Käufe und schließe keine Abos ab, auch nicht zur Probe.
+11. Ich nutze keine KI-Tools oder KI-Assistenten.
+12. Ich teile meinen Standort mit niemandem.
+13. Ich surfe nicht frei im Internet, auch nicht innerhalb einer anderen App.
+14. Ich verschicke keine Fotos oder Videos.
+
+#### Aufsicht und Transparenz
+
+15. Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
+16. Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
+17. Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
+18. Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
+
+#### Zeiten und Verantwortung
+
+19. Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
+20. Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
+21. Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
+22. Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
+
+#### Verstöße und Entzug
+
+23. Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
+24. Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
+25. Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
+26. Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
+
+Von den Eltern erlaubte Apps, Websites und Zwecke __________
+
+Zeiten und Ladeplatz __________
+
+Nächste Besprechung __________
+
+Datum und Unterschriften __________
+
+Eltern oder Bezugspersonen __________
+
+Kind __________
+
+### Locker
+
+[Dieses Muster als PDF herunterladen](../pdf/primer-smartphone-de-lax.pdf)
+
+#### Eigentum und Entscheidungsrecht
+
+1. Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
+2. Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
+3. Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
+4. Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
+
+#### Freigegebene Nutzung
+
+5. Außer im Notfall rufe ich nur genehmigte Kontakte an und schreibe nur ihnen SMS. Ich nutze ausschließlich die aufgeführten Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich vorher.
+6. Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
+
+#### Verbotene Nutzung
+
+7. Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
+8. Ich tätige keine Käufe und schließe keine Abos ab, auch nicht zur Probe.
+9. Ich nutze keine KI-Tools oder KI-Assistenten.
+10. Ich teile meinen Standort mit niemandem.
+11. Ich surfe nicht frei im Internet, auch nicht innerhalb einer anderen App.
+12. Ich verschicke keine Fotos oder Videos.
+
+#### Aufsicht und Transparenz
+
+13. Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
+14. Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
+15. Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
+16. Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
+
+#### Zeiten und Verantwortung
+
+17. Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
+18. Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
+19. Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
+20. Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
+
+#### Verstöße und Entzug
+
+21. Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
+22. Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
+23. Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
+24. Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
+
+Von den Eltern erlaubte Apps, Websites und Zwecke __________
+
+Zeiten und Ladeplatz __________
+
+Nächste Besprechung __________
+
+Datum und Unterschriften __________
+
+Eltern oder Bezugspersonen __________
+
+Kind __________
+
 ### Vertrag anpassen
 
 Alle Felder sind freiwillig. Eure Eingaben bleiben in diesem Tab und verschwinden beim Neuladen. Ihr könnt die Felder leer lassen und von Hand ausfüllen.
 
-Ein Wechsel ersetzt die Auswahl und behält eure Eingaben. Regeln für eine Aktivität anzukreuzen erlaubt sie noch nicht. Tragt Ausnahmen ausdrücklich ein und richtet sie am Gerät ein.
+Wählt eine Vorlage. Ein Wechsel setzt die Häkchen auf die neue Auswahl zurück. Euer Text bleibt erhalten.
 
-#### Streng · empfohlen
-
-Nur nötige Werkzeuge und einzelne erlaubte Websites. Keine Chats, Spiele oder sozialen Netzwerke.
-
-C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20
-
-#### Flexibler
-
-Erlaubt auch Einzelchats mit freigegebenen Kontakten und die Kamera für private Fotos. Keine Gruppen.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C57, C21, C23, C24, C29, C31, C32
-
-#### Locker
-
-Zusätzlich einzelne Gruppen, vereinbarte Spiele und mehr Freiheit bei den Zeiten. Soziale Netzwerke bleiben gesperrt.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C58, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C53, C54, C55, C56
+Jedes Häkchen fügt eine Einschränkung oder Verpflichtung hinzu. Entfernt ihr es, entfällt nur diese Klausel. Für eine Freigabe müsst ihr entgegenstehende Verbote streichen, die Nutzung eintragen und das Smartphone einrichten. Die Kästchen ändern keine Geräteeinstellungen.
 
 #### Eigentum und Entscheidungsrecht
 
-- [ ] C1 · Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
-- [ ] C2 · Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
-- [ ] C3 · Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
-- [ ] C4 · Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
+- [x] Dieses Smartphone gehört meinen Eltern. Sie leihen es mir und verwalten den Anschluss und die Familienkonten.
+- [x] Die Smartphonenutzung ist eine widerrufliche Erlaubnis. Meine Eltern entscheiden über Nutzungen, Apps, Zeiten und Grenzen. Ich darf Änderungen vorschlagen, die endgültige Entscheidung liegt bei ihnen.
+- [x] Wenn meine Eltern das Smartphone verlangen, übergebe ich es sofort entsperrt. Ich gebe es auch nach Ende der erlaubten Zeit zurück.
+- [x] Ein Geburtstag oder die Apps meiner Freunde geben mir keine neuen Rechte. Ich kann fragen und warte auf die Entscheidung meiner Eltern.
 
-#### Anfängliche Freigaben
+#### Freigegebene Nutzung
 
-- [ ] C5 · Ich darf zugelassene Kontakte anrufen und ihnen SMS senden. Außer in Notfällen nutze ich nur aufgelistete Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich nach.
-- [ ] C8 · Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
+- [x] Außer im Notfall rufe ich nur genehmigte Kontakte an und schreibe nur ihnen SMS. Ich nutze ausschließlich die aufgeführten Apps und Websites für die vereinbarten Zwecke. Im Zweifel frage ich vorher.
+- [x] Ich installiere, lösche, kaufe oder aktiviere keine Apps, Konten, Abos oder Berechtigungen selbstständig. Vor Änderungen frage ich um Erlaubnis.
 
-#### Was darf ich mit dem Smartphone machen?
+#### Verbotene Nutzung
 
-Wählt höchstens eine der drei Nutzungsvarianten. Für individuelle Regeln hebt alle drei auf und tragt die erlaubten Zwecke in die Liste ein.
-
-- [ ] C7 · Ich beginne mit nötigen Werkzeugen und einzelnen erlaubten Websites. Chats, Gruppen, Kamera, Spiele, Unterhaltung, freies Surfen, Käufe, KI und Standortfreigabe bleiben gesperrt.
-- [ ] C57 · Ich darf die genannten Einzelchats mit erlaubten Kontakten nutzen und private Fotos aufnehmen. Gruppen, Fotoversand, Spiele, Käufe, KI, Standortfreigabe und freies Surfen bleiben gesperrt.
-- [ ] C58 · Innerhalb der Grenzen teile ich meine Zeit selbst ein. Ich darf die Kamera sowie eingetragene Chats, Gruppen und Spiele nutzen. Käufe, KI, Standortfreigabe und freies Surfen bleiben gesperrt.
-
-#### Soziale Medien und Beiträge
-
-Die Freigabe eines Netzwerks ersetzt das allgemeine Verbot. Tragt Namen und erlaubte Nutzung in die Liste ein.
-
-- [ ] C6 · Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
-- [ ] C37 · Ich darf nur das von meinen Eltern eingetragene soziale Netzwerk nutzen, sofern ich die Altersvorgaben und geltenden Regeln erfülle.
-- [ ] C38 · Ich halte mein Profil privat, prüfe Follower und Kontakte mit meinen Eltern und akzeptiere keine Unbekannten. Ich erstelle keine Ersatzprofile und lüge nicht über mein Alter.
-- [ ] C39 · Ich veröffentliche keine persönlichen Daten oder Fotos anderer ohne Erlaubnis. Direktnachrichten, Livestreams, offene Kommentare und öffentliche Beiträge bleiben gesperrt, außer bei ausdrücklicher Genehmigung.
-- [ ] C40 · Ich halte das besondere Zeitlimit des Netzwerks ein und melde Mobbing, belastende Vergleiche oder beunruhigende Kontakte. Meine Eltern können den Zugang sofort sperren.
+- [x] Soziale Netzwerke sind tabu, auch für Videos oder über den Browser. Ich lege dort keine Profile an und veröffentliche nichts.
+- [x] Ich nutze keine Einzelchats in Messenger-Apps.
+- [x] Ich nehme mit der Kamera weder Fotos noch Videos auf.
+- [x] Ich trete keinen Gruppenchats bei und erstelle keine.
+- [x] Ich nutze das Smartphone weder für Spiele noch zur Unterhaltung.
+- [x] Ich tätige keine Käufe und schließe keine Abos ab, auch nicht zur Probe.
+- [x] Ich nutze keine KI-Tools oder KI-Assistenten.
+- [x] Ich teile meinen Standort mit niemandem.
+- [x] Ich surfe nicht frei im Internet, auch nicht innerhalb einer anderen App.
+- [x] Ich verschicke keine Fotos oder Videos.
 
 #### Aufsicht und Transparenz
 
-- [ ] C9 · Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
-- [ ] C10 · Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
-- [ ] C11 · Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
-- [ ] C12 · Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
+- [x] Meine Eltern kennen jederzeit den Smartphonecode und haben Zugang zu freigegebenen Konten. Codes oder Wiederherstellungsverfahren ändere ich nicht ohne ihre Zustimmung. Zugangsdaten teile ich nie mit anderen.
+- [x] Ich weiß, dass meine Eltern Zugang verlangen und zur Aufsicht alle Bereiche prüfen können, darunter Nachrichten, Fotos, Verlauf, Kontakte, Konten und App-Aktivität. Ich ermögliche die Prüfung, ohne etwas zu verheimlichen. Die Kontrollen erfolgen mit meinem Wissen, verhältnismäßig und zu meinem Schutz.
+- [x] Ich deaktiviere oder umgehe keine Kindersicherung, Filter, Grenzen oder Sicherheitseinstellungen. Geheime Konten, privates Surfen, VPNs, andere Stores oder Geräte nutze ich nicht zur Umgehung.
+- [x] Ich lösche oder verberge keine Nachrichten, Verläufe oder Aktivitäten, um die Aufsicht zu verhindern. Bei Drohungen, Datenanfragen oder intimen Bildern leite ich nichts weiter und informiere sofort eine erwachsene Vertrauensperson.
 
 #### Zeiten und Verantwortung
 
-- [ ] C13 · Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
-- [ ] C14 · Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
-- [ ] C15 · Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
-- [ ] C16 · Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
+- [x] Ich nutze das Smartphone zu den von meinen Eltern bestimmten Zeiten und Orten. Nachts lädt es am vorgesehenen gemeinsamen Ort außerhalb des Schlafzimmers.
+- [x] Ich nutze es nicht beim Essen, im Bad, bei Hausaufgaben, im Gespräch oder wenn die Schule es verbietet. Jede schulische Ausnahme braucht eine Erlaubnis.
+- [x] Wenn ich allein unterwegs bin, halte ich das Smartphone geladen und für meine Eltern erreichbar. Ich antworte oder rufe zurück, sobald es sicher und möglich ist.
+- [x] Ich passe auf das Gerät auf und melde Verlust, Diebstahl oder Schaden sofort. Beim Überqueren der Straße, Radfahren oder anderen aufmerksamkeitsintensiven Tätigkeiten nutze ich es nicht.
 
 #### Verstöße und Entzug
 
-- [ ] C17 · Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
-- [ ] C18 · Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
-- [ ] C19 · Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
-- [ ] C20 · Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
+- [x] Bei einem Regelverstoß können meine Eltern sofort Apps sperren oder das Smartphone entziehen. Dauer und Bedingungen für die Rückgabe bestimmen sie nach Schwere und Wiederholung.
+- [x] Meine Eltern dürfen Freigaben auch reduzieren oder die Nutzung aussetzen, wenn Schlaf, Lernen, Zusammenleben oder Sicherheit darunter leiden. Eine frühere Freigabe verpflichtet sie nicht, diese beizubehalten.
+- [x] Wenn ich in einer riskanten Situation um Hilfe bitte, hören meine Eltern zu und helfen. Das Melden eines Risikos ist für sich genommen kein Strafgrund. Bei Entzug bleibt ein sicherer Kontakt- und Notfallweg bestehen.
+- [x] Wir überprüfen diese Überlassung regelmäßig. Meine Eltern können Regeln ändern, erklären mir die Änderungen und entscheiden, wann ich für mehr Selbstständigkeit bereit bin.
+
+Die folgenden Regeln gelten nur, wenn die Eltern die Aktivität erlauben. Keine hebt ein Verbot auf.
+
+#### Soziale Medien und Beiträge
+
+- [ ] Falls meine Eltern später ein soziales Netzwerk erlauben, beachte ich das Mindestalter, die geltenden Regeln und die schriftlichen Grenzen.
+- [ ] Ich halte mein Profil privat, prüfe Follower und Kontakte mit meinen Eltern und akzeptiere keine Unbekannten. Ich erstelle keine Ersatzprofile und lüge nicht über mein Alter.
+- [ ] Ich veröffentliche keine persönlichen Daten oder Fotos anderer ohne Erlaubnis. Direktnachrichten, Livestreams, offene Kommentare und öffentliche Beiträge bleiben gesperrt, außer bei ausdrücklicher Genehmigung.
+- [ ] Ich halte das besondere Zeitlimit des Netzwerks ein und melde Mobbing, belastende Vergleiche oder beunruhigende Kontakte. Meine Eltern können den Zugang sofort sperren.
 
 #### Messenger und Gruppen
 
-- [ ] C21 · Ich nutze nur genehmigte Messenger und kommuniziere nur mit freigegebenen Kontakten.
-- [ ] C22 · Meine Eltern müssen jede Gruppe genehmigen. Ich nehme keine Unbekannten an und treffe keine Online-Kontakte allein.
-- [ ] C23 · Ich beteilige mich nicht an Spott, Ausgrenzung, Drohungen oder dem Weiterleiten demütigender Inhalte. Wenn es dazu kommt, informiere ich meine Eltern.
-- [ ] C24 · Ich halte Messenger-Zeiten ein, schalte Gruppen bei Bedarf stumm und muss nicht sofort antworten.
+- [ ] Ich nutze nur genehmigte Messenger und kommuniziere nur mit freigegebenen Kontakten.
+- [ ] Meine Eltern müssen jede Gruppe genehmigen. Ich nehme keine Unbekannten an und treffe keine Online-Kontakte allein.
+- [ ] Ich beteilige mich nicht an Spott, Ausgrenzung, Drohungen oder dem Weiterleiten demütigender Inhalte. Wenn es dazu kommt, informiere ich meine Eltern.
+- [ ] Falls Nachrichten erlaubt sind, halte ich mich an die Zeiten und schalte Mitteilungen zur vereinbarten Zeit stumm.
 
 #### Web-Browsing
 
-- [ ] C25 · Ich besuche nur ausdrücklich freigegebene Websites oder Kategorien. Filter und freigegebener Browser bleiben aktiv.
-- [ ] C26 · Ich gebe persönliche Daten, Passwörter, Adressen oder Familieninformationen nicht ohne Erlaubnis auf Websites ein.
-- [ ] C27 · Ich öffne keine verdächtigen Links, unerwarteten Dateien oder Anzeigen mit Download-Aufforderungen. Ich frage meine Eltern, bevor ich weitermache.
-- [ ] C28 · Stoße ich auf sexuelle, gewalttätige oder verstörende Inhalte, schließe ich sie und erzähle es meinen Eltern. Vor dem Teilen prüfe ich die Zuverlässigkeit von Informationen.
+- [ ] Ich besuche nur aufgelistete Websites, lasse die Filter aktiv und verwende den freigegebenen Browser.
+- [ ] Ich gebe persönliche Daten, Passwörter, Adressen oder Familieninformationen nicht ohne Erlaubnis auf Websites ein.
+- [ ] Ich öffne keine verdächtigen Links, unerwarteten Dateien oder Anzeigen mit Download-Aufforderungen. Ich frage meine Eltern, bevor ich weitermache.
+- [ ] Stoße ich auf sexuelle, gewalttätige oder verstörende Inhalte, schließe ich sie und erzähle es meinen Eltern. Vor dem Teilen prüfe ich die Zuverlässigkeit von Informationen.
 
 #### Kamera und Bilder teilen
 
-- [ ] C29 · Ich fotografiere oder filme Personen nur mit deren Einverständnis. In privaten Bereichen wie Toiletten oder Umkleiden nutze ich die Kamera nicht.
-- [ ] C30 · Vor dem Versenden frage ich alle abgebildeten Personen und meine Eltern. Ich teile das Bild nur über den erlaubten Weg.
-- [ ] C31 · Ich erstelle, verlange oder verbreite keine intimen Bilder. Bei Druck oder Drohungen suche ich sofort Hilfe und verbreite nichts.
-- [ ] C32 · Ich teile keine Bilder, die Wohnort, Schule, Dokumente, Standort oder andere persönliche Daten ohne Erlaubnis offenlegen.
+- [ ] Ich fotografiere oder filme Personen nur mit deren Einverständnis. In privaten Bereichen wie Toiletten oder Umkleiden nutze ich die Kamera nicht.
+- [ ] Vor dem Versenden frage ich alle abgebildeten Personen und meine Eltern. Ich teile das Bild nur über den erlaubten Weg.
+- [ ] Ich erstelle, verlange oder verbreite keine intimen Bilder. Bei Druck oder Drohungen suche ich sofort Hilfe und verbreite nichts.
+- [ ] Ich teile keine Bilder, die Wohnort, Schule, Dokumente, Standort oder andere persönliche Daten ohne Erlaubnis offenlegen.
 
 #### Spiele und Unterhaltung
 
-- [ ] C33 · Ich nutze ausschließlich freigegebene Spiele und Unterhaltungsdienste zu den von meinen Eltern bestimmten Zeiten und mit passender Altersfreigabe.
-- [ ] C34 · Sprachchat, Mehrspielermodus mit Unbekannten und interne soziale Funktionen aktiviere ich nicht ohne ausdrückliche Genehmigung.
-- [ ] C35 · Ich kaufe keine Gegenstände, tausche kein Geld gegen virtuelle Währung und öffne keine kostenpflichtigen Lootboxen ohne besondere Erlaubnis.
-- [ ] C36 · Nach Ablauf der Zeit höre ich auf, auch wenn die Partie noch läuft. Autoplay oder nicht genehmigte Benachrichtigungen aktiviere ich nicht.
+- [ ] Ich nutze ausschließlich freigegebene Spiele und Unterhaltungsdienste zu den von meinen Eltern bestimmten Zeiten und mit passender Altersfreigabe.
+- [ ] Sprachchat, Mehrspielermodus mit Unbekannten und interne soziale Funktionen aktiviere ich nicht ohne ausdrückliche Genehmigung.
+- [ ] Ich kaufe keine Gegenstände, tausche kein Geld gegen virtuelle Währung und öffne keine kostenpflichtigen Lootboxen ohne besondere Erlaubnis.
+- [ ] Nach Ablauf der Zeit höre ich auf, auch wenn die Partie noch läuft. Autoplay oder nicht genehmigte Benachrichtigungen aktiviere ich nicht.
 
 #### Käufe und Abonnements
 
-- [ ] C41 · Meine Eltern bestimmen erlaubte Käufe, Budget und Zahlungsmittel. Jede Transaktion benötigt vor Bestätigung ihre Zustimmung.
-- [ ] C42 · Ich speichere keine Karten, teile keine Zahlungscodes und überweise kein Geld an Dritte. Bei Geldforderungen frage ich meine Eltern über einen bekannten Kontaktweg.
-- [ ] C43 · Ich buche nicht selbstständig kostenlose Testphasen mit Verlängerung oder Abos. Kündigungstermine und Belege prüfen wir gemeinsam.
-- [ ] C44 · Unerwartete Abbuchungen oder unbekannte Käufe melde ich. Meine Eltern entscheiden über den Widerruf dieser Freigabe.
+- [ ] Meine Eltern bestimmen erlaubte Käufe, Budget und Zahlungsmittel. Jede Transaktion benötigt vor Bestätigung ihre Zustimmung.
+- [ ] Ich speichere keine Karten, teile keine Zahlungscodes und überweise kein Geld. Bei Geldforderungen frage ich meine Eltern über einen vertrauten Weg.
+- [ ] Ich buche nicht selbstständig kostenlose Testphasen mit Verlängerung oder Abos. Kündigungstermine und Belege prüfen wir gemeinsam.
+- [ ] Unerwartete Abbuchungen oder unbekannte Käufe melde ich. Meine Eltern entscheiden über den Widerruf dieser Freigabe.
 
 #### KI und Assistenten
 
-- [ ] C45 · Ich nutze nur genehmigte KI-Werkzeuge und Funktionen zum vereinbarten Zweck. Begleit- oder Rollenspielbots nutze ich nicht ohne besondere Freigabe.
-- [ ] C46 · Ich gebe KI keine Namen, Familieninformationen, privaten Gespräche, identifizierbaren Bilder oder persönlichen Dokumente.
-- [ ] C47 · Ich gebe keine KI-generierten Arbeiten als eigene aus. Ich überprüfe Ergebnisse und halte Schulregeln ein.
-- [ ] C48 · Ich nutze KI nicht zur Identitätstäuschung, für irreführende Bilder oder Belästigung. Beunruhigende Antworten bespreche ich mit meinen Eltern.
+- [ ] Ich nutze nur genehmigte KI-Werkzeuge und Funktionen zum vereinbarten Zweck. Begleit- oder Rollenspielbots nutze ich nicht ohne besondere Freigabe.
+- [ ] Ich gebe KI keine Namen, Familieninformationen, privaten Gespräche, identifizierbaren Bilder oder persönlichen Dokumente.
+- [ ] Ich gebe keine KI-generierten Arbeiten als eigene aus. Ich überprüfe Ergebnisse und halte Schulregeln ein.
+- [ ] Ich nutze KI nicht zur Identitätstäuschung, für irreführende Bilder oder Belästigung. Beunruhigende Antworten bespreche ich mit meinen Eltern.
 
 #### Standort und Wege
 
-- [ ] C49 · Meine Eltern entscheiden, ob, wann und mit welchen Angehörigen der Standort geteilt wird. Ich ändere diese Einstellungen nicht ohne Erlaubnis und teile den Standort nicht mit anderen.
-- [ ] C50 · Ich informiere meine Eltern bei Änderungen des Weges, der Zeit oder des vereinbarten Ortes. Kann ich sie nicht erreichen, befolge ich unseren Sicherheitsplan.
-- [ ] C51 · Freigegebene Karten und digitale Tickets nutze ich nur, wenn ich sicher anhalten und auf den Bildschirm schauen kann.
-- [ ] C52 · Meine Eltern erklären mir, wie und warum sie den Standort prüfen, und beschränken den Zugang auf Berechtigte; wir veröffentlichen ihn nicht.
+- [ ] Meine Eltern entscheiden, ob, wann und mit welchen Angehörigen der Standort geteilt wird. Ich ändere diese Einstellungen nicht ohne Erlaubnis und teile den Standort nicht mit anderen.
+- [ ] Ich informiere meine Eltern bei Änderungen des Weges, der Zeit oder des vereinbarten Ortes. Kann ich sie nicht erreichen, befolge ich unseren Sicherheitsplan.
+- [ ] Freigegebene Karten und digitale Tickets nutze ich nur, wenn ich sicher anhalten und auf den Bildschirm schauen kann.
+- [ ] Meine Eltern erklären mir, wie und warum sie den Standort prüfen, und beschränken den Zugang auf Berechtigte. Wir veröffentlichen ihn nicht.
 
 #### Mehr Selbstständigkeit
 
-- [ ] C53 · Meine Eltern beschreiben die konkrete Änderung von Grenzen, Zeiten oder Aufsicht. Alle anderen Jugendschutzmaßnahmen bleiben aktiv.
-- [ ] C54 · Die neue Freigabe wird bis zum eingetragenen Prüftermin erprobt. Meine Eltern entscheiden über Beibehaltung, Anpassung oder Widerruf.
-- [ ] C55 · Ich erkläre, wie ich Grenzen einhalte, und bitte bei Schwierigkeiten um Hilfe. Ich erweitere Freigaben nicht selbst.
-- [ ] C56 · Bei Risiken oder Regelverstößen können meine Eltern frühere Grenzen wiederherstellen. Das Smartphone gehört weiterhin ihnen.
+- [ ] Wenn meine Eltern eine Änderung genehmigen, halten wir sie schriftlich fest. Alle anderen Grenzen bleiben bestehen.
+- [ ] Jede neue Erlaubnis gilt auf Probe bis zum vereinbarten Termin. Meine Eltern entscheiden dann, ob sie bleibt, geändert oder zurückgenommen wird.
+- [ ] Ich erkläre, wie ich Grenzen einhalte, und bitte bei Schwierigkeiten um Hilfe. Ich erweitere Freigaben nicht selbst.
+- [ ] Bei Risiken oder Regelverstößen können meine Eltern frühere Grenzen wiederherstellen. Das Smartphone gehört weiterhin ihnen.
 
 ### Grenzen der Aufsicht
 
@@ -257,6 +363,10 @@ Ich habe Anregungen aus diesen Familienvereinbarungen übernommen. Die drei Stuf
 [INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Kindersicherung
+
+Die Kindersicherung hilft eurem Kind, sich auch in eurer Abwesenheit an die Absprachen zu halten. Fordert eine App zum Installieren eines Spiels auf, schafft eine Freigabeanfrage Zeit für ein Gespräch und entlastet euer Kind.
+
+Erklärt mit dem Vertrag in der Hand, was gesperrt wird, was ihr seht und wo die Technik an Grenzen stößt. Gebt zunächst nur Vereinbartes frei. Testet gemeinsam eine erlaubte und eine gesperrte Aktion. Lässt sich eine Funktion nicht begrenzen, lasst die App weg oder nutzt sie zusammen.
 
 Wählt das System des Kinder-Smartphones und gebt an, ob ein eigenes Konto besteht. Haltet beide Geräte aktualisiert und online bereit. Jeder Schritt nennt das Gerät. Hakt ihn nach der Prüfung ab.
 
@@ -873,93 +983,69 @@ Lässt sich eine Funktion nicht begrenzen, sperrt die App oder nutzt sie gemeins
 10. **Smartphone der Eltern** · Stellt die ursprüngliche Ruhezeit wieder her.
 11. **Smartphone der Eltern** · Prüft bei Fehlern Profil, Ausnahmen und Synchronisierung. Wiederholt den Test vor der Übergabe.
 
+## Alles eingerichtet. Wie geht es weiter?
+
+Die erste Bitte um eine Änderung kann noch am selben Abend kommen. Ein vereinbarter Ablauf zeigt eurem Kind, dass ihr zuhört, und hilft euch, verlässlich zu entscheiden. Legt Prüftermine, Bedingungen für einen Versuch und den Weg zurück nach einer Sperre fest.
+
+### Wie bittet mein Kind um eine Freigabe?
+
+Ich schlage vor, persönlich zu fragen und den Wunsch für das nächste Gespräch zu notieren. Was möchte es tun, mit wem, wann und mit welcher Grenze? Eine Store-Anfrage kann warten. Bei Sicherheitsproblemen handelt sofort.
+
+„Ich möchte Änderungen beim Training erfahren. Darf ich nur in diese Gruppe, ohne Hinweise nach dem Abendessen?“ Prüft Mindestalter, Mitglieder und mögliche Einschränkungen. Gebt eine Antwort und einen neuen Gesprächstermin, auch wenn ihr vorerst ablehnt.
+
+### Wann schauen wir gemeinsam drauf?
+
+Prüft am Folgetag, ob Wichtiges versehentlich gesperrt ist. Sprecht nach einer Woche zehn Minuten über Schlaf, Schule und Freunde. Danach schlage ich den ersten Sonntag im Monat vor. Bei Risiken oder neuen Abläufen sprecht früher darüber. Haltet die Entscheidung und den nächsten Termin fest.
+
+### Was fragen wir?
+
+„Wann war es hilfreich? Wann fiel das Weglegen schwer? Hast du ein Treffen verpasst? War dir etwas unangenehm?“ Hört erst zu, bevor ihr Berichte öffnet. Besprecht ein Beispiel. Die Freigaben können auch unverändert bleiben.
+
+### Was passiert bei einem Ja?
+
+Erprobt eine Änderung zwei Wochen lang. Prüft beim Mannschaftschat, ob euer Kind die Gruppe stummschalten, verlassen und Hilfe holen kann. Entfernt widersprechende Verbote, notiert Gruppe und Zeiten und passt die Einstellungen an. Besprecht, wie es auf weitere Einladungen reagiert.
+
+Prüft am vereinbarten Tag, ob die Infos ankamen, die Zeiten eingehalten wurden und Druck entstand. Je nach Ergebnis bleibt die Freigabe, wird eingeschränkt oder endet. Ändert Vertrag und Gerät gemeinsam.
+
+### Was passiert bei einem Regelverstoß?
+
+Hört zu und unterscheidet einen Fehler vom bewussten Umgehen einer Grenze. Lief ein Chat zu lange, prüft Hinweise und Schlusszeit. Bei heimlichen Gruppenbeitritten pausiert den Messenger. Bei schweren oder wiederholten Verstößen könnt ihr das Smartphone sofort einziehen.
+
+Sagt, was wie lange gesperrt bleibt und wie die Rückkehr gelingt. Prüft zum Beispiel am Sonntag die Gruppen und lasst euch vor einem neuen Versuch zeigen, wie man Einladungen ablehnt. Sichert die Erreichbarkeit. Schützt euer Kind bei Drohungen sofort. Wer Hilfe sucht, wird dafür nicht bestraft.
+
+### Bis zu welchem Alter begleiten wir?
+
+Mein Vorschlag als Vater. Unter 13 würde ich bei einem vorhandenen Smartphone nur das Nötigste direkt begleiten. Mit 13 bis 15 würde ich einzelne Funktionen testen und häufig nachfragen. Mit 16 und 17 würde ich bei gutem Umgang mit Grenzen und Problemen Zeiten und Benachrichtigungen selbst verwalten lassen und seltener nachsehen. Mit 18 würde ich geteilte Zugänge gemeinsam prüfen und die Elternaufsicht beenden. Dann bleiben freiwillige Absprachen zwischen Erwachsenen. Kein Geburtstag schaltet automatisch soziale Netzwerke frei.
+
+### Beispiel für eine schriftliche Entscheidung
+
+Zwei Wochen nur der Mannschaftschat, bis 20 Uhr. Andere Einladungen ablehnen. Gespräch am zweiten Sonntag um 18 Uhr. Wenn es klappt, bleibt die Freigabe. Stört der Chat den Schlaf, pausieren wir ihn und vereinbaren einen neuen Versuch.
+
+### Das Smartphone ist schon da. Wo anfangen?
+
+Listet gemeinsam auf, was euer Kind wirklich nutzt. Trennt Hilfsmittel für Schule, Wege und Kontakte von Funktionen, die Zeit rauben oder belasten. Fragt, was am meisten fehlen würde. Handelt bei akuter Gefahr sofort.
+
+Versucht es mit „Bei der Übergabe ist einiges offengeblieben. Sonntag schauen wir die Apps durch und abends laden wir das Smartphone in der Küche.“ Wählt den Vertrag, der zur aktuellen Nutzung passt. Haltet Ausnahmen fest. Wählt in der Anleitung das bestehende Konto und testet die Änderungen gemeinsam. Sprecht nach einer Woche darüber.
+
 ## Altersratgeber
 
-### 0–6 · Spiel und Familienkontakt
+### 0–6 Jahre
 
-Die AEP empfiehlt bis einschließlich 6 Jahren Bildschirmverzicht. Eine Ausnahme sind kurze, gezielte soziale Kontakte in Begleitung Erwachsener. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
+Die AEP empfiehlt bis einschließlich 6 Jahren Bildschirmverzicht. Eine Ausnahme sind kurze, gezielte soziale Kontakte in Begleitung Erwachsener.
 
-**Noch kein Smartphone** Das Smartphone bleibt bei den Erwachsenen. Erzähle beim Essen, was du zubereitest. Dein Kind kann die Gesten nachahmen. Nimm für Wartezeiten ein Bilderbuch mit. Ich würde mit dem eigenen Smartphone warten. Wählt Musik aus und schaltet das Display aus. Übt bei einem Brettspiel, abwechselnd dranzukommen.
+### 7–12 Jahre
 
-**Schon ein Smartphone vorhanden** Beende den freien Zugang. Ersetze zuerst das Video bei einer Mahlzeit durch ein gemeinsames Lied. Ändere nach einigen Tagen auch das Baderitual. Macht es zum Familiengerät in Erwachsenenhand. Sperrt Kurzvideos und Stores. Kündigt das Ende an und bietet zwei Aktivitäten für danach an.
+Die AEP empfiehlt weniger als eine Stunde Bildschirmzeit täglich einschließlich Schule und Hausaufgaben sowie begrenzten Internetzugang. Hat das Kind schon ein Smartphone, empfehle ich nur notwendige Anwendungen unter direkter Aufsicht. Das Gerät bleibt außerhalb des Schlafzimmers.
 
-**Andere Bildschirme** Schalte den Fernseher im Hintergrund aus. Bleibt beim kurzen Videoanruf zusammen und bittet Opa, mitzusingen. Wählt einen kurzen Trickfilm ohne Autoplay. Malt das Ende auf Papier.
+### 13–16 Jahre
 
-**Gesprächseinstieg** Ich lege mein Smartphone weg. Welches Buch schauen wir uns zusammen an?
+Die AEP empfiehlt weniger als zwei Stunden Bildschirmzeit täglich einschließlich Schule und Hausaufgaben und rät, mit dem ersten Smartphone zu warten. Wenn ihr euch dafür entscheidet, empfehle ich wenige freigegebene Funktionen und eine aktive Kindersicherung.
 
-**Wann geht es weiter?** Klappt eine Routine ohne Bildschirm, probiert sie zu einer anderen Tageszeit aus. Fällt das Aufhören schwer, verkürzt die Zeit und begleitet den Wechsel. Vermeidet zur Beruhigung einen weiteren Bildschirm.
+### 17–18 Jahre
 
-### 7–12 · Gemeinsam mit Erwachsenen üben
+Als Vater empfehle ich, die Verantwortung für Zeiten und Mitteilungen entsprechend der Selbstständigkeit zu übertragen. Mit 18 würde ich die Aufsicht beenden und nur freiwillige Absprachen beibehalten. Die vorangehende AEP-Grenze gilt bis einschließlich 16.
 
-Von 7–12 rät die AEP zu unter einer Stunde täglich inklusive Schule und Hausaufgaben. Bei höherem Pflichtanteil mit Lehrkräften sprechen und Spiel, Bewegung und Ruhe schützen. Schulaufgaben nicht bestrafen. Internetzugang begrenzen. Für Hausaufgaben empfiehlt die AEP ein festes Gerät unter Aufsicht außerhalb von Bad und Schlafzimmer. Dauer und Inhalte vorher vereinbaren. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Noch kein Smartphone** Nutzt einen gemeinsamen Computer im Wohnzimmer. Sucht auf zwei verlässlichen Seiten nach einem Tier und vergleicht die Antworten. Für Anrufe unterwegs genügt oft ein Telefon ohne Internet. Übt die App-Nutzung gemeinsam an eurem Smartphone.
-
-**Schon ein Smartphone vorhanden** Nötige Anrufe bleiben möglich. Sperrt freie Installationen, offene Chats und Käufe. Wählt eine Kreativ-App und sprecht am Sonntag darüber. Prüft die Apps. Behaltet Anrufe, Fahrplan und nötige Schulanwendungen. Schaltet Spiele stumm und beschränkt den Browser auf vereinbarte Seiten.
-
-**Andere Bildschirme** Spielt eine Runde zusammen. Deaktiviert Sprachchats mit Fremden und entfernt gespeicherte Zahlungskarten. Trennt Hausaufgaben und Freizeit am Schullaptop. Klappt ihn nach einer Aufgabe zu und macht vor dem Spielen eine Pause.
-
-**Gesprächseinstieg** Was kannst du tun, wenn jemand Spielmünzen für ein Foto bietet?
-
-**Wann geht es weiter?** Übt, ein Spiel ohne Antwort an Fremde zu verlassen und einem Erwachsenen davon zu erzählen. Begleitet die Nutzung eines vorhandenen Smartphones direkt.
-
-### 13–16 · Dazugehören ohne Dauererreichbarkeit
-
-Mit 13–16 rät die AEP zu unter zwei Stunden täglich einschließlich Schule und Hausaufgaben. Sie empfiehlt, Smartphones aufzuschieben und Telefone ohne Internet vorzuziehen. Beginnt sonst mit wenigen Funktionen und erklärt die Aufsicht. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Noch kein Smartphone** Fragt nach gemeinsamen Plänen mit Freunden. Sorgt dafür, dass Einladungen auf anderem Weg ankommen. Übt auf eurem Smartphone, Datenanfragen abzulehnen und eine App rechtzeitig zu schließen.
-
-**Schon ein Smartphone vorhanden** Prüft bei erlaubten Chats, wer schreiben oder euer Kind zu Gruppen hinzufügen kann. Stellt nachts Hinweise stumm. Erklärt eure Kontrollen. Sind Chats gesperrt, übt das Ablehnen einer Einladung.
-
-**Andere Bildschirme** Probiert eine Woche Hausaufgaben ohne Kurzvideos, auch am PC. Vergleicht neben der Dauer auch Endzeit, Stimmung und Erholung.
-
-**Gesprächseinstieg** Wie könntest du helfen, wenn ein peinliches Klassenfoto kursiert, ohne es weiterzuleiten?
-
-**Wann geht es weiter?** Prüft vor sozialen Netzwerken örtliche Altersregeln und Nutzungsbedingungen. Übt Blockieren und Melden, stellt das Profil privat und vereinbart gegebenenfalls zwei Testwochen.
-
-### 17–18 · Selbstständigkeit mit Rückhalt
-
-Ab 17 übertrage ich das AEP-Limit nicht weiter. Die fünf Fragen der AAP helfen in jedem Alter. Wie ist das Kind? Welche Inhalte? Was beruhigt es? Was wird verdrängt? Wie sprechen wir darüber? Probiert es für eine App aus. [AAP · 5 Cs](https://www.healthychildren.org/English/family-life/Media/Pages/kids-and-screen-time-how-to-use-the-5-cs-of-media-guidance.aspx)
-
-**Noch kein Smartphone** Lass dein Kind Budget, Tarif und Apps für Schule, Treffen und Wege vorschlagen. Vergleicht, was eine Anmeldung verlangt und wie sich das Konto löschen lässt.
-
-**Schon ein Smartphone vorhanden** Prüft Abos, Kontowiederherstellung, Zwei-Faktor-Anmeldung und Standort. Gebt bei gutem Umgang mit einer Grenze die Verantwortung ab und vereinbart einen Prüftermin.
-
-**Andere Bildschirme** In Prüfungszeiten entscheidet der Jugendliche, was überall stumm bleibt und wie der Schlaf geschützt wird. Prüft, ob sich das Spielen in die Nacht verschoben hat.
-
-**Gesprächseinstieg** Wenn dich jemand zu einem intimen Foto drängt, wer könnte dir außer mir sofort helfen?
-
-**Wann geht es weiter?** Wer Probleme erkennt und löst, kann mehr selbst verwalten. Besprecht mit 18 die Vereinbarung unter Erwachsenen und beendet unnötige gemeinsame Zugriffe.
-
-## Diese App erlauben?
-
-Wählt eine App und hakt ab, was ihr gemeinsam geprüft habt. Die Fragen helfen bei der Entscheidung, ohne Bewertung oder Diagnose.
-
-### Zweck und Altersvorgaben sind geklärt und erfüllt.
-
-Für Fahrpläne erst die Verkehrswebsite ausprobieren. Prüft vor der Anmeldung das Mindestalter des Dienstes in eurem Land.
-
-### Wir wissen, wer Kontakt aufnehmen kann.
-
-Unter Datenschutz Nachrichten, Gruppen und Profilsichtbarkeit begrenzen. Bei unvermeidbarem offenem Chat Alternativen prüfen.
-
-### Wir haben minimale Berechtigungen getestet.
-
-Kontakte, Mikrofon und Standort verweigern. Für Sprachnachrichten das Mikro nur während der Nutzung erlauben und erneut testen.
-
-### Wir können aufhören und Kosten vermeiden.
-
-Werbung und Autoplay ausschalten. Sucht nach Spielwährung, Abos und automatischen Verlängerungen. Übt das Verlassen ohne Kauf.
-
-### Das Kind weiß, wie es eine unangenehme Situation beendet.
-
-Lasst euch Blockieren, Melden und Verlassen zeigen. Benennt eine weitere erwachsene Vertrauensperson.
-
-### Ein Termin zur Überprüfung steht.
-
-Nehmt euch in zwei Wochen zehn Minuten. Fragt nach Nutzen, Schwierigkeiten beim Aufhören und Schlaf. Behaltet, ändert oder entzieht die Freigabe.
-
-Alles geprüft. Wenn es passt, tragt Test und Termin in die Vereinbarung ein. Ihr könnt auch warten.
+[AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
 ## Forschung
 
@@ -1171,6 +1257,6 @@ Ich freue mich über andere Sichtweisen, Erfahrungen aus eurer Familie und lesen
 
 ## Datenschutz
 
-Hosting bei GitHub Pages. GeoJS erhält die IP zur regionalen Sprachwahl ohne GPS. Manuelle Auswahl und Einrichtungsschritte bleiben im Browser. Keine eigene Analyse. Das Postfach bei ChatGPT Sites speichert Thema, Sprache, Datum und Text für die Auswertung. Neue Eingänge löschen Einträge über 90 Tage. Albert erhält eine private Outlook-Zusammenfassung mit freiwilliger Antwortadresse. Kopien unterliegen der Aufbewahrung des Postfachs. Zum Schutz vor Missbrauch wird bei verfügbarer IP eine Kennung mit geheimem Schlüssel gebildet und bei neuen Einsendungen nach 24 Stunden entfernt. Zugang oder Löschung über dieses Formular anfragen. Statische PDF pro Sprache. Der Vertrag bleibt im Arbeitsspeicher. Fortschritt pro System und Kontoart. Externe Bilder laden erst beim Öffnen. Anbieter können die IP-Adresse erhalten.
+Hosting bei GitHub Pages. GeoJS erhält die IP zur regionalen Sprachwahl ohne GPS. Manuelle Auswahl und Einrichtungsschritte bleiben im Browser. Keine eigene Analyse. Das Postfach bei ChatGPT Sites speichert Thema, Sprache, Datum und Text für die Auswertung. Neue Eingänge löschen Einträge über 90 Tage. Albert erhält eine private Outlook-Zusammenfassung mit freiwilliger Antwortadresse. Kopien unterliegen der Aufbewahrung des Postfachs. Zum Schutz vor Missbrauch wird bei verfügbarer IP eine Kennung mit geheimem Schlüssel gebildet und bei neuen Einsendungen nach 24 Stunden entfernt. Zugang oder Löschung über dieses Formular anfragen. Drei PDFs pro Sprache, eines pro Vorlage. Der Vertrag bleibt im Arbeitsspeicher. Fortschritt pro System und Kontoart. Externe Bilder laden erst beim Öffnen. Anbieter können die IP-Adresse erhalten.
 
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [GeoJS](https://www.geojs.io/docs/v1/endpoints/geo/)

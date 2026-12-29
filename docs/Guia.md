@@ -1,6 +1,13 @@
 # El primer smartphone, pas a pas.
 
+[FR](FR.md) · [TR](TR.md) · [Plan](Plan.md) · [Guia](Guia.md) · [Contracte](Contracte.md)
+
 Confiem en els nostres fills. Com els podem ensenyar a fer servir un smartphone de manera saludable, a sentir-se part del grup i a saber quan desconnectar? Comencem junts i donem-los autonomia a poc a poc.
+
+1. [Com enfocar el lliurament del primer smartphone](https://albertdelariva.github.io/primer-mobil/#first) · Decidiu si és el moment i com l’acompanyareu des del primer dia.
+2. [Contracte del primer smartphone](https://albertdelariva.github.io/primer-mobil/#contract) · Un acord familiar per escrit aclareix què es pot fer, què revisaran els pares i què passa si s’incompleix una norma.
+3. [Control parental](https://albertdelariva.github.io/primer-mobil/#setup) · Traslladeu les normes a l’Android o l’iPhone perquè els límits funcionin també quan el fill estigui sol.
+4. [Com seguim?](https://albertdelariva.github.io/primer-mobil/#first/follow) · Deixeu clar com es demanen nous permisos, quan els revisareu i com anirà guanyant autonomia.
 
 ## Com enfocar el lliurament del primer smartphone
 
@@ -30,80 +37,69 @@ Amb el contracte a la vista, configureu el compte del fill i protegiu els contro
 
 Abans de lliurar-l’hi, demaneu al fill que obri un web autoritzat, provi d’instal·lar una app i us truqui durant el descans. Corregiu qualsevol diferència amb el que heu escrit. Així tots dos sabreu què passa quan apareix una petició de permís.
 
-### Tot preparat. I ara, com seguim?
+### Com seguim després del lliurament?
 
-L’endemà, pregunteu-li què ha pogut fer sol i on s’ha encallat. Fixeu deu minuts al cap d’una setmana per mirar com han anat el descans, els deures i la relació amb els amics. Després, reviseu-ho cada mes o quan hi hagi un canvi important.
-
-### Què preguntem?
-
-«Quan t’ha anat bé tenir-lo? Quan t’ha costat guardar-lo? T’has perdut algun pla? Hi ha res que t’hagi fet sentir incòmode?» Escolteu abans d’obrir els informes. Mireu junts un cas concret i decidiu si cal canviar alguna cosa. Una revisió pot acabar amb els mateixos permisos.
-
-### Com proveu un permís nou?
-
-Si ja respecta els horaris i sap demanar ajuda, podeu provar durant dues setmanes un únic xat amb un contacte conegut, si l’edat i el servei ho permeten. Practiqueu com silenciar, bloquejar i sortir. Deixeu els grups i les xarxes tancats. Anoteu el canvi al contracte, ajusteu els controls i proveu-los. Al final, decidiu si ho manteniu, ho acoteu o ho retireu.
-
-### I si incompleix una norma?
-
-Si reinstal·la un joc d’amagat, tanqueu-hi l’accés i esbrineu com hi ha entrat. Els pares decidiu si retireu el smartphone i què caldrà demostrar per recuperar-lo. Concreteu quan en tornareu a parlar. Si us explica una amenaça, protegiu-lo primer. Demanar ajuda ha de ser segur, fins i tot si abans s’ha equivocat.
-
-### Fins quan l’acompanyem?
-
-Aquesta és la pauta que proposo com a pare. Abans dels 13, si ja en té, mantindria els usos imprescindibles sota supervisió directa. Dels 13 als 15, provaria funcions concretes amb revisions freqüents. Als 16 i 17, si ja sap posar límits i resoldre incidents, li deixaria gestionar horaris i avisos i espaiaria les revisions. Als 18, revisaria amb ell els accessos compartits i tancaria la supervisió parental, deixant només els acords voluntaris entre adults. Cap aniversari obre automàticament una xarxa social.
-
-### Si ja té smartphone, per on comencem?
-
-Feu junts una llista del que utilitza de debò. Separeu allò que necessita per estudiar, moure’s o mantenir el contacte de les funcions que li prenen temps o el fan sentir malament. Pregunteu-li què li sabria més greu perdre. Si hi ha un risc immediat, actueu de seguida.
-
-Proveu de dir-li «Quan te’l vam donar ens van quedar coses per parlar. Diumenge revisarem les apps i a la nit el carregarem a la cuina». Trieu el model de contracte més proper a la situació actual. Marqueu les excepcions que voleu mantenir. A la guia tècnica trieu el compte existent i comproveu els canvis amb ell. Al cap d’una setmana, reviseu com ha anat.
+La primera petició de canvi pot arribar el mateix vespre. Si abans heu decidit com la valorareu, el fill sabrà que l’escoltareu i vosaltres podreu respondre amb el mateix criteri cada vegada. Deixeu fixats el moment de revisió, les condicions per provar un ús i el procediment per recuperar-lo si el retireu.
 
 ## Contracte del primer smartphone
 
-Recomano començar pel model estricte. Llegiu-lo junts i descarregueu-lo sense omplir res. Si preferiu ajustar-lo, podeu triar un altre punt de partida i canviar cada clàusula.
+Per què un contracte? «Pots fer servir el xat de l’equip» pot voler dir llegir els avisos dels entrenaments o tenir via lliure per entrar en altres grups. Escriure l’acord abans de lliurar el smartphone permet aclarir aquests dubtes amb calma.
 
-[Descarrega el contracte estricte en PDF](../pdf/primer-smartphone-ca.pdf)
+És un acord educatiu de família. Els pares fixeu els límits i us comprometeu a explicar-los, escoltar les peticions i ajudar si hi ha problemes. El fill sap què s’espera d’ell i quan podrà demanar un canvi. Llegiu-lo junts, concreteu les excepcions i poseu-hi data de revisió. Recomano començar pel model estricte.
 
-Estricte · recomanat
+- **Estricte · recomanat** (28) · Només eines imprescindibles i webs concrets aprovats. Sense xats, càmera, jocs ni xarxes socials.
+- **Més permissiu** (26) · Podeu incloure a la llista xats individuals i càmera per a ús personal. Sense grups, jocs ni xarxes socials.
+- **Lax** (24) · També podeu incloure grups, jocs i entreteniment concrets a la llista. Les xarxes socials continuen prohibides.
 
-### Propietat i autoritat
+### Estricte · recomanat
 
-- Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
-- L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
-- Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
-- Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
+[Descarrega aquest model en PDF](../pdf/primer-smartphone-ca.pdf)
 
-### Permisos inicials
+#### Propietat i autoritat
 
-- Puc trucar i enviar SMS als contactes aprovats. A part de les emergències, només faré servir les apps i els webs de la llista per als usos que hi consten. Si hi ha dubtes, primer preguntaré.
-- No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+1. Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+2. L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+3. Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+4. Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
 
-### Què puc fer amb el smartphone?
+#### Llista d’usos autoritzats
 
-- Començo només amb les eines imprescindibles i els webs concrets aprovats. Queden tancats xats, grups, càmera, jocs, entreteniment, navegació lliure, compres, IA i ubicació compartida.
+5. Excepte en cas d’emergència, només trucaré i enviaré SMS als contactes aprovats. Només faré servir les apps i els webs de la llista per als usos que hi consten. En cas de dubte, preguntaré abans.
+6. No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
 
-### Xarxes socials i publicació
+#### Usos prohibits
 
-- Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+7. Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+8. No faré servir xats individuals en aplicacions de missatgeria.
+9. No faré servir la càmera per fer fotos ni gravar vídeos.
+10. No entraré en grups de missatgeria ni en crearé.
+11. No faré servir el smartphone per jugar ni per consumir continguts d’entreteniment.
+12. No faré compres ni contractaré subscripcions, encara que comencin amb una prova gratuïta.
+13. No faré servir eines d’intel·ligència artificial ni assistents d’IA.
+14. No compartiré la meva ubicació amb altres persones.
+15. No navegaré lliurement per internet, tampoc des d’una altra app.
+16. No enviaré fotos ni vídeos.
 
-### Supervisió i transparència
+#### Supervisió i transparència
 
-- Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
-- Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
-- No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
-- No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+17. Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+18. Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+19. No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+20. No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
 
-### Horaris i responsabilitat
+#### Horaris i responsabilitat
 
-- El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
-- No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
-- Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
-- Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
+21. El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+22. No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+23. Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+24. Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
 
-### Incompliments i retirada
+#### Incompliments i retirada
 
-- Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
-- Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
-- Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
-- Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+25. Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+26. Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+27. Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+28. Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
 
 Apps, webs i usos autoritzats pels pares __________
 
@@ -113,136 +109,246 @@ Data de revisió __________
 
 Data i signatures __________
 
+Pares o tutors __________
+
+Fill o filla __________
+
+### Més permissiu
+
+[Descarrega aquest model en PDF](../pdf/primer-smartphone-ca-plus.pdf)
+
+#### Propietat i autoritat
+
+1. Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+2. L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+3. Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+4. Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
+
+#### Llista d’usos autoritzats
+
+5. Excepte en cas d’emergència, només trucaré i enviaré SMS als contactes aprovats. Només faré servir les apps i els webs de la llista per als usos que hi consten. En cas de dubte, preguntaré abans.
+6. No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+
+#### Usos prohibits
+
+7. Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+8. No entraré en grups de missatgeria ni en crearé.
+9. No faré servir el smartphone per jugar ni per consumir continguts d’entreteniment.
+10. No faré compres ni contractaré subscripcions, encara que comencin amb una prova gratuïta.
+11. No faré servir eines d’intel·ligència artificial ni assistents d’IA.
+12. No compartiré la meva ubicació amb altres persones.
+13. No navegaré lliurement per internet, tampoc des d’una altra app.
+14. No enviaré fotos ni vídeos.
+
+#### Supervisió i transparència
+
+15. Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+16. Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+17. No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+18. No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+
+#### Horaris i responsabilitat
+
+19. El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+20. No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+21. Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+22. Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
+
+#### Incompliments i retirada
+
+23. Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+24. Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+25. Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+26. Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+
+Apps, webs i usos autoritzats pels pares __________
+
+Horaris i lloc de càrrega __________
+
+Data de revisió __________
+
+Data i signatures __________
+
+Pares o tutors __________
+
+Fill o filla __________
+
+### Lax
+
+[Descarrega aquest model en PDF](../pdf/primer-smartphone-ca-lax.pdf)
+
+#### Propietat i autoritat
+
+1. Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+2. L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+3. Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+4. Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
+
+#### Llista d’usos autoritzats
+
+5. Excepte en cas d’emergència, només trucaré i enviaré SMS als contactes aprovats. Només faré servir les apps i els webs de la llista per als usos que hi consten. En cas de dubte, preguntaré abans.
+6. No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+
+#### Usos prohibits
+
+7. Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+8. No faré compres ni contractaré subscripcions, encara que comencin amb una prova gratuïta.
+9. No faré servir eines d’intel·ligència artificial ni assistents d’IA.
+10. No compartiré la meva ubicació amb altres persones.
+11. No navegaré lliurement per internet, tampoc des d’una altra app.
+12. No enviaré fotos ni vídeos.
+
+#### Supervisió i transparència
+
+13. Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+14. Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+15. No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+16. No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+
+#### Horaris i responsabilitat
+
+17. El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+18. No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+19. Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+20. Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
+
+#### Incompliments i retirada
+
+21. Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+22. Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+23. Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+24. Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+
+Apps, webs i usos autoritzats pels pares __________
+
+Horaris i lloc de càrrega __________
+
+Data de revisió __________
+
+Data i signatures __________
+
+Pares o tutors __________
+
+Fill o filla __________
+
 ### Personalitza el contracte
 
 Tots els camps són opcionals. El text es queda en aquesta pestanya i es perd en recarregar-la. Podeu deixar-los en blanc i escriure a mà.
 
-Canviar de model substitueix les caselles marcades i conserva el que heu escrit. Marcar normes sobre una activitat no l’autoritza per si sol. Escriviu les excepcions a la llista i configureu-les al dispositiu.
+Trieu un model. Si el canvieu, les caselles tornaran a les del nou model i es conservarà el text que hàgiu escrit.
 
-#### Estricte · recomanat
-
-Només eines imprescindibles i webs concrets aprovats. Sense xats, jocs ni xarxes.
-
-C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20
-
-#### Més permissiu
-
-Afegeix missatges individuals a contactes aprovats i càmera per a ús personal. Sense grups.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C57, C21, C23, C24, C29, C31, C32
-
-#### Lax
-
-Admet també grups concrets, jocs acordats i més autonomia amb els horaris. Les xarxes continuen tancades.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C58, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C53, C54, C55, C56
+Cada casella afegeix una restricció o un compromís. Desmarcar-la treu només aquella clàusula. Per autoritzar un ús, traieu les prohibicions incompatibles, escriviu-lo a la llista i configureu el smartphone. Les caselles no canvien els ajustos del dispositiu.
 
 #### Propietat i autoritat
 
-- [ ] C1 · Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
-- [ ] C2 · L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
-- [ ] C3 · Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
-- [ ] C4 · Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
+- [x] Aquest smartphone és dels meus pares. Me’l deixen en préstec i ells gestionen la línia i els comptes familiars.
+- [x] L'ús del smartphone és un permís revocable. Els pares decideixen quins usos, apps, horaris i límits tinc. Puc proposar canvis i la decisió final és seva.
+- [x] Si els pares em demanen el smartphone, l'entregaré desbloquejat de seguida. També el tornaré quan s'acabi el temps autoritzat.
+- [x] Que els amics tinguin una app o que jo faci anys no em dona cap permís nou. Puc demanar-lo i esperaré la decisió dels pares.
 
-#### Permisos inicials
+#### Llista d’usos autoritzats
 
-- [ ] C5 · Puc trucar i enviar SMS als contactes aprovats. A part de les emergències, només faré servir les apps i els webs de la llista per als usos que hi consten. Si hi ha dubtes, primer preguntaré.
-- [ ] C8 · No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
+- [x] Excepte en cas d’emergència, només trucaré i enviaré SMS als contactes aprovats. Només faré servir les apps i els webs de la llista per als usos que hi consten. En cas de dubte, preguntaré abans.
+- [x] No instal·laré, eliminaré, compraré ni activaré cap app, compte, subscripció o permís pel meu compte. Demanaré autorització abans de fer qualsevol canvi.
 
-#### Què puc fer amb el smartphone?
+#### Usos prohibits
 
-Trieu com a màxim una de les tres opcions d’ús. Per fer un acord a mida, desmarqueu-les totes tres i detalleu els usos permesos a la llista.
-
-- [ ] C7 · Començo només amb les eines imprescindibles i els webs concrets aprovats. Queden tancats xats, grups, càmera, jocs, entreteniment, navegació lliure, compres, IA i ubicació compartida.
-- [ ] C57 · Puc utilitzar els xats individuals indicats amb contactes aprovats i la càmera per fer fotos personals. Grups, enviament de fotos, jocs, compres, IA, ubicació compartida i navegació lliure queden tancats.
-- [ ] C58 · Puc gestionar el meu temps dins dels límits acordats, utilitzar la càmera i entrar als xats, grups i jocs que els pares hagin escrit a la llista. Les compres, la IA, la ubicació compartida i la navegació lliure continuen tancades.
-
-#### Xarxes socials i publicació
-
-Autoritzar una xarxa substitueix la prohibició general. Especifiqueu-ne el nom i els usos permesos a la llista.
-
-- [ ] C6 · Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
-- [ ] C37 · Només podré fer servir la xarxa social identificada pels pares a la llista, si compleixo els requisits d’edat del servei i la normativa aplicable.
-- [ ] C38 · Mantindré el perfil privat, verificaré seguidors i contactes amb els pares i no acceptaré desconeguts. No crearé perfils alternatius ni mentiré sobre la meva edat.
-- [ ] C39 · No publicaré dades personals ni fotos d'altres sense permís. Missatges directes, emissió en directe, comentaris oberts i publicació pública queden bloquejats llevat d'una autorització específica.
-- [ ] C40 · Respectaré el límit específic de la xarxa i explicaré qualsevol assetjament, comparació que em faci sentir malament o contacte inquietant. Els pares podran suspendre-la de seguida.
+- [x] Tinc prohibides les xarxes socials, fins i tot per mirar vídeos o entrar-hi des del navegador. Tampoc hi crearé perfils ni hi publicaré res.
+- [x] No faré servir xats individuals en aplicacions de missatgeria.
+- [x] No faré servir la càmera per fer fotos ni gravar vídeos.
+- [x] No entraré en grups de missatgeria ni en crearé.
+- [x] No faré servir el smartphone per jugar ni per consumir continguts d’entreteniment.
+- [x] No faré compres ni contractaré subscripcions, encara que comencin amb una prova gratuïta.
+- [x] No faré servir eines d’intel·ligència artificial ni assistents d’IA.
+- [x] No compartiré la meva ubicació amb altres persones.
+- [x] No navegaré lliurement per internet, tampoc des d’una altra app.
+- [x] No enviaré fotos ni vídeos.
 
 #### Supervisió i transparència
 
-- [ ] C9 · Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
-- [ ] C10 · Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
-- [ ] C11 · No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
-- [ ] C12 · No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
+- [x] Els pares coneixeran en tot moment el codi del smartphone i tindran accés als comptes autoritzats. No canviaré codis ni mecanismes de recuperació sense la seva aprovació. Mai compartiré les claus amb altres persones.
+- [x] Sé que els pares poden demanar accés al smartphone i revisar qualsevol de les seves parts per supervisar-me, inclosos missatges, fotos, historial, contactes, comptes i activitat de les apps. Els facilitaré la revisió sense amagar res. Les revisions es faran amb coneixement meu, de manera proporcionada i amb finalitat de protecció.
+- [x] No desactivaré ni intentaré esquivar el control parental, els filtres, els límits o la configuració de seguretat. No faré servir comptes secrets, navegació privada, VPN, altres botigues ni dispositius aliens per saltar les normes.
+- [x] No esborraré ni ocultaré missatges, historials ni activitat amb la intenció d'impedir la supervisió. Si rebo una amenaça, una petició de dades o una imatge íntima, no la reenviaré i avisaré un adult de confiança immediatament.
 
 #### Horaris i responsabilitat
 
-- [ ] C13 · El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
-- [ ] C14 · No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
-- [ ] C15 · Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
-- [ ] C16 · Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
+- [x] El smartphone es fa servir dins l'horari i el lloc que determinin els pares. A la nit es carrega al lloc comú indicat i queda fora del dormitori.
+- [x] No el faré servir a taula, al bany, durant els deures, mentre parlo amb algú o quan l'escola no ho permeti. Qualsevol excepció educativa necessita permís.
+- [x] Quan surti pel meu compte mantindré el smartphone amb bateria i disponible per contactar amb els pares. Els respondré o els tornaré la trucada tan aviat com sigui segur i possible.
+- [x] Cuidaré el dispositiu i avisaré immediatament si el perdo, me'l roben o es trenca. No faré servir el smartphone travessant el carrer, en bicicleta o mentre faig activitats que requereixen atenció.
 
 #### Incompliments i retirada
 
-- [ ] C17 · Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
-- [ ] C18 · Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
-- [ ] C19 · Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
-- [ ] C20 · Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+- [x] Si incompleixo una norma, els pares podran bloquejar apps o retirar-me el smartphone immediatament. La durada i les condicions per recuperar-lo les fixaran ells, d'acord amb la gravetat i la reincidència.
+- [x] Els pares també poden reduir permisos o suspendre l'ús si el smartphone perjudica el son, l'estudi, la convivència o la seguretat. Haver tingut un permís abans no obliga els pares a mantenir-lo.
+- [x] Quan demani ajuda per una situació que em posa en risc, els pares m'escoltaran i m'ajudaran. Explicar una situació de risc no serà per si mateix un motiu de càstig. Si retiren el smartphone, mantindrem un mitjà segur de contacte i d'emergència.
+- [x] Ens comprometem a revisar aquesta cessió periòdicament. Els pares podran modificar-ne les normes, m'explicaran els canvis i seran ells qui decideixin quan estic preparat per tenir més autonomia.
+
+Les normes següents només s’apliquen si els pares autoritzen l’activitat. Cap d’aquestes normes anul·la una prohibició.
+
+#### Xarxes socials i publicació
+
+- [ ] Si en el futur els pares autoritzen una xarxa social, respectaré l’edat mínima, la normativa aplicable i els límits escrits.
+- [ ] Mantindré el perfil privat, verificaré seguidors i contactes amb els pares i no acceptaré desconeguts. No crearé perfils alternatius ni mentiré sobre la meva edat.
+- [ ] No publicaré dades personals ni fotos d'altres sense permís. Missatges directes, emissió en directe, comentaris oberts i publicació pública queden bloquejats llevat d'una autorització específica.
+- [ ] Respectaré el límit específic de la xarxa i explicaré qualsevol assetjament, comparació que em faci sentir malament o contacte inquietant. Els pares podran suspendre-la de seguida.
 
 #### Missatgeria i grups
 
-- [ ] C21 · Només faré servir les apps de missatgeria que els pares autoritzin i parlaré amb contactes que hagin aprovat.
-- [ ] C22 · Els pares han d'autoritzar cada grup. No acceptaré desconeguts ni quedaré amb contactes en línia pel meu compte.
-- [ ] C23 · No participaré en burles, exclusions, amenaces ni reenviaments de contingut humiliant. Si passa, ho comunicaré als pares.
-- [ ] C24 · Respectaré l'horari de missatgeria, silenciaré els grups quan toqui i no em sentiré obligat a respondre immediatament.
+- [ ] Només faré servir les apps de missatgeria que els pares autoritzin i parlaré amb contactes que hagin aprovat.
+- [ ] Els pares han d'autoritzar cada grup. No acceptaré desconeguts ni quedaré amb contactes en línia pel meu compte.
+- [ ] No participaré en burles, exclusions, amenaces ni reenviaments de contingut humiliant. Si passa, ho comunicaré als pares.
+- [ ] Si tinc missatgeria autoritzada, respectaré l’horari i silenciaré els avisos a l’hora acordada.
 
 #### Navegació web
 
-- [ ] C25 · Només visitaré els llocs web o categories expressament aprovats. Els filtres i el navegador autoritzat es mantenen actius.
-- [ ] C26 · No introduiré dades personals, contrasenyes, adreces ni dades familiars en webs sense permís.
-- [ ] C27 · No obriré enllaços sospitosos, fitxers inesperats ni anuncis que em demanin descarregar coses. Consultaré els pares abans de continuar.
-- [ ] C28 · Si arribo a un contingut sexual, violent o que m'incomoda, el tancaré i ho explicaré als pares. Comprovaré la fiabilitat de la informació abans de compartir-la.
+- [ ] Només visitaré els webs que constin a la llista. Mantindré actius els filtres i faré servir el navegador autoritzat.
+- [ ] No introduiré dades personals, contrasenyes, adreces ni dades familiars en webs sense permís.
+- [ ] No obriré enllaços sospitosos, fitxers inesperats ni anuncis que em demanin descarregar coses. Consultaré els pares abans de continuar.
+- [ ] Si arribo a un contingut sexual, violent o que m'incomoda, el tancaré i ho explicaré als pares. Comprovaré la fiabilitat de la informació abans de compartir-la.
 
 #### Càmera i compartició d'imatges
 
-- [ ] C29 · Només faré fotos o vídeos de persones amb el seu consentiment. No faré servir la càmera en espais d'intimitat, com lavabos o vestidors.
-- [ ] C30 · Abans d’enviar una imatge, demanaré permís a qui hi surt i als pares. Només la compartiré pel canal que autoritzin.
-- [ ] C31 · No crearé, demanaré ni reenviaré imatges íntimes. Davant una pressió o amenaça, demanaré ajuda immediatament i no difondré el contingut.
-- [ ] C32 · No compartiré imatges que revelin el domicili, l'escola, documents, ubicació o altres dades personals sense autorització.
+- [ ] Només faré fotos o vídeos de persones amb el seu consentiment. No faré servir la càmera en espais d'intimitat, com lavabos o vestidors.
+- [ ] Abans d’enviar una imatge, demanaré permís a qui hi surt i als pares. Només la compartiré pel canal que autoritzin.
+- [ ] No crearé, demanaré ni reenviaré imatges íntimes. Davant una pressió o amenaça, demanaré ajuda immediatament i no difondré el contingut.
+- [ ] No compartiré imatges que revelin el domicili, l'escola, documents, ubicació o altres dades personals sense autorització.
 
 #### Jocs i entreteniment
 
-- [ ] C33 · Només utilitzaré els jocs i serveis d'entreteniment aprovats, en les franges definides pels pares i respectant-ne l'edat recomanada.
-- [ ] C34 · No activaré el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
-- [ ] C35 · No faré compres de monedes virtuals ni obriré capses de botí de pagament sense permís específic.
-- [ ] C36 · Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activaré la reproducció automàtica ni notificacions que els pares no hagin autoritzat.
+- [ ] Només utilitzaré els jocs i serveis d'entreteniment aprovats, en les franges definides pels pares i respectant-ne l'edat recomanada.
+- [ ] No activaré el xat de veu, el multijugador amb desconeguts ni les funcions socials internes sense una autorització expressa.
+- [ ] No faré compres de monedes virtuals ni obriré capses de botí de pagament sense permís específic.
+- [ ] Quan s'acabi el temps, deixaré de jugar encara que la partida no hagi acabat. No activaré la reproducció automàtica ni notificacions que els pares no hagin autoritzat.
 
 #### Compres i subscripcions
 
-- [ ] C41 · Els pares fixaran què es pot comprar, el pressupost i el mitjà de pagament. Cada transacció requereix la seva aprovació abans de confirmar-la.
-- [ ] C42 · No guardaré targetes, compartiré codis de pagament ni faré transferències a tercers. Davant una petició de diners, consultaré els pares per una via coneguda.
-- [ ] C43 · No contractaré proves gratuïtes amb renovació ni subscripcions pel meu compte. Revisarem la data de cancel·lació i els rebuts amb els pares.
-- [ ] C44 · Avisaré si apareix un càrrec inesperat o una compra que no reconec. Els pares decidiran si es retira aquest permís.
+- [ ] Els pares fixaran què es pot comprar, el pressupost i el mitjà de pagament. Cada transacció requereix la seva aprovació abans de confirmar-la.
+- [ ] No guardaré targetes, ni compartiré codis de pagament, ni faré transferències. Si em demanen diners, ho consultaré amb els pares per una via coneguda.
+- [ ] No contractaré proves gratuïtes amb renovació ni subscripcions pel meu compte. Revisarem la data de cancel·lació i els rebuts amb els pares.
+- [ ] Avisaré si apareix un càrrec inesperat o una compra que no reconec. Els pares decidiran si es retira aquest permís.
 
 #### IA i assistents
 
-- [ ] C45 · Només utilitzaré eines d'IA i funcions autoritzades, amb una finalitat acordada. No utilitzaré bots de companyia o de rol sense un permís específic.
-- [ ] C46 · No facilitaré a l'IA noms, dades familiars, converses privades, fotos identificables ni documents personals.
-- [ ] C47 · No entregaré treballs generats per IA com si fossin meus. Verificaré els resultats i respectaré les normes de l'escola.
-- [ ] C48 · No faré servir la IA per suplantar algú, crear imatges enganyoses o assetjar. Si una resposta em preocupa, la comentaré amb els pares.
+- [ ] Només utilitzaré eines d'IA i funcions autoritzades, amb una finalitat acordada. No utilitzaré bots de companyia o de rol sense un permís específic.
+- [ ] No facilitaré a l'IA noms, dades familiars, converses privades, fotos identificables ni documents personals.
+- [ ] No entregaré treballs generats per IA com si fossin meus. Verificaré els resultats i respectaré les normes de l'escola.
+- [ ] No faré servir la IA per suplantar algú, crear imatges enganyoses o assetjar. Si una resposta em preocupa, la comentaré amb els pares.
 
 #### Ubicació i desplaçaments
 
-- [ ] C49 · Els pares decidiran si cal compartir la ubicació, quan i amb quins familiars. No modificaré aquests ajustos sense autorització ni compartiré la ubicació amb altres persones.
-- [ ] C50 · Avisaré si canvia el trajecte, l'hora o el lloc acordat. Si no puc contactar, seguiré el pla de seguretat pactat.
-- [ ] C51 · Faré servir els mapes i els bitllets digitals aprovats només quan sigui segur aturar-me i mirar la pantalla.
-- [ ] C52 · Els pares m'explicaran com i per què consulten la ubicació i en limitaran l'accés a les persones autoritzades; no la publicarem.
+- [ ] Els pares decidiran si cal compartir la ubicació, quan i amb quins familiars. No modificaré aquests ajustos sense autorització ni compartiré la ubicació amb altres persones.
+- [ ] Avisaré si canvia el trajecte, l'hora o el lloc acordat. Si no puc contactar, seguiré el pla de seguretat pactat.
+- [ ] Faré servir els mapes i els bitllets digitals aprovats només quan sigui segur aturar-me i mirar la pantalla.
+- [ ] Els pares m'explicaran com i per què consulten la ubicació i en limitaran l'accés a les persones autoritzades. No la publicarem.
 
 #### Més autonomia
 
-- [ ] C53 · Els pares descriuran el canvi concret de límit, horari o supervisió que autoritzen. La resta del control parental segueix actiu.
-- [ ] C54 · El nou permís es provarà fins a la data de revisió escrita. Els pares decidiran si el mantenen, l'ajusten o el retiren.
-- [ ] C55 · Explicaré com gestiono els límits i demanaré ajuda si em costa respectar-los. No ampliaré permisos per mi mateix.
-- [ ] C56 · Els pares poden recuperar el nivell de control anterior si hi ha un risc o incompleixo una norma. El smartphone continua sent seu.
+- [ ] Si els pares aproven un canvi, el deixarem per escrit. La resta de límits es mantindrà.
+- [ ] Qualsevol permís nou serà de prova fins a la data de revisió. Els pares decidiran si el mantenen, l’ajusten o el retiren.
+- [ ] Explicaré com gestiono els límits i demanaré ajuda si em costa respectar-los. No ampliaré permisos per mi mateix.
+- [ ] Els pares poden recuperar el nivell de control anterior si hi ha un risc o incompleixo una norma. El smartphone continua sent seu.
 
 ### Límit de la supervisió
 
@@ -257,6 +363,10 @@ He adaptat idees dels models familiars següents. Els tres nivells són una prop
 [INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Control parental
+
+El control parental ajuda a mantenir els límits quan no hi sou. Imagineu que, mentre el vostre fill consulta l’horari de l’equip, veu un anunci d’un joc. Si heu configurat la botiga perquè us demani permís abans d’instal·lar-lo, tindreu temps de parlar-ne junts.
+
+Amb el contracte a mà, expliqueu al fill què bloquejareu, què podreu veure i què quedarà fora dels controls. Comenceu amb l’accés tancat, obriu només els usos aprovats i proveu plegats un cas permès i un de bloquejat. Si una funció no es pot limitar, decidiu si l’app es queda fora o la feu servir junts.
 
 Trieu el sistema del smartphone del fill i indiqueu si ja té compte personal. Tingueu els dos dispositius actualitzats, amb internet i a mà. Cada pas indica on es fa. Marqueu-lo quan l’hàgiu comprovat.
 
@@ -873,93 +983,69 @@ Si no podeu limitar una funció, manteniu l’app bloquejada o utilitzeu-la junt
 10. **Smartphone de l’adult** · Restaureu l’horari habitual.
 11. **Smartphone de l’adult** · Si alguna prova falla, reviseu el perfil, les excepcions i la sincronització. Repetiu la prova abans del lliurament.
 
+## Tot preparat. I ara, com seguim?
+
+La primera petició de canvi pot arribar el mateix vespre. Si abans heu decidit com la valorareu, el fill sabrà que l’escoltareu i vosaltres podreu respondre amb el mateix criteri cada vegada. Deixeu fixats el moment de revisió, les condicions per provar un ús i el procediment per recuperar-lo si el retireu.
+
+### Com es demana un permís?
+
+A casa proposo que el fill ho demani en persona i que apuntem la petició per a la pròxima revisió. Ha d’explicar què vol fer, amb qui, quan i quin límit proposa. Una notificació de la botiga pot esperar. Un problema de seguretat s’atén de seguida.
+
+«Voldria llegir els canvis d’horari de l’equip. Em deixeu entrar només en aquest grup, sense avisos després de sopar?» Els pares comprovem l’edat mínima, qui hi participa i si podem limitar la resta de funcions. Donem una resposta i una data per tornar-ne a parlar, encara que sigui per dir que ara no.
+
+### Quan ho revisem?
+
+L’endemà, comproveu si alguna eina necessària ha quedat bloquejada. Al cap d’una setmana, reserveu deu minuts per parlar del son, l’escola i els amics. Després proposo el primer diumenge de cada mes. Avanceu la conversa si apareix un risc o canvia la rutina. Abans d’acabar, anoteu la decisió i la pròxima data.
+
+### Què preguntem?
+
+«Quan t’ha anat bé tenir-lo? Quan t’ha costat guardar-lo? T’has perdut algun pla? Hi ha res que t’hagi fet sentir incòmode?» Escolteu abans d’obrir els informes. Mireu junts un cas concret i decidiu si cal canviar alguna cosa. Una revisió pot acabar amb els mateixos permisos.
+
+### Què fem si diem que sí?
+
+Proveu un sol canvi durant dues setmanes. En l’exemple de l’equip, comproveu primer que el fill sap silenciar el grup, sortir-ne i demanar ajuda. Traieu del contracte les prohibicions incompatibles, escriviu el grup i l’horari autoritzats i ajusteu els controls. Si l’app permet entrar a altres grups, expliqueu què ha de fer quan rebi una altra invitació.
+
+El dia acordat, comproveu si ha rebut els avisos que necessitava, si ha respectat els horaris i si s’ha sentit pressionat. Manteniu el permís, acoteu-lo o retireu-lo segons el resultat. Actualitzeu l’acord i el dispositiu alhora.
+
+### Què passa si s’incompleix?
+
+Escolteu què ha passat i distingiu un error d’un intent deliberat d’esquivar un límit. Si s’ha allargat una conversa, reviseu els avisos i l’hora de tancament. Si entra d’amagat en altres grups, suspeneu la missatgeria. Els pares podeu retirar el smartphone immediatament si la gravetat o la repetició ho justifica.
+
+Digueu què queda suspès, fins quan i com es recuperarà. Per exemple, diumenge revisareu els grups i el fill us mostrarà com rebutja una invitació abans de tornar a provar el xat de l’equip. Manteniu una via de contacte segura. Si us explica una amenaça, protegiu-lo de seguida. Demanar ajuda no és motiu de càstig.
+
+### Fins quan l’acompanyem?
+
+Aquesta és la pauta que proposo com a pare. Abans dels 13, si ja en té, mantindria els usos imprescindibles sota supervisió directa. Dels 13 als 15, provaria funcions concretes amb revisions freqüents. Als 16 i 17, si ja sap posar límits i resoldre incidents, li deixaria gestionar horaris i avisos i espaiaria les revisions. Als 18, revisaria amb ell els accessos compartits i tancaria la supervisió parental, deixant només els acords voluntaris entre adults. Cap aniversari obre automàticament una xarxa social.
+
+### Exemple de decisió per deixar per escrit
+
+Durant dues setmanes, només el grup de l’equip, fins a les 20 h. Rebutgem altres invitacions. Revisió el segon diumenge a les 18 h. Si funciona, mantenim el permís. Si interfereix amb el descans, el suspenem i acordem una nova prova.
+
+### Si ja té smartphone, per on comencem?
+
+Feu junts una llista del que utilitza de debò. Separeu allò que necessita per estudiar, moure’s o mantenir el contacte de les funcions que li prenen temps o el fan sentir malament. Pregunteu-li què li sabria més greu perdre. Si hi ha un risc immediat, actueu de seguida.
+
+Proveu de dir-li «Quan te’l vam donar ens van quedar coses per parlar. Diumenge revisarem les apps i a la nit el carregarem a la cuina». Trieu el model de contracte més proper a la situació actual. Escriviu a la llista els usos que voleu mantenir i traieu les prohibicions incompatibles. A la guia tècnica trieu el compte existent i comproveu els canvis amb ell. Al cap d’una setmana, reviseu com ha anat.
+
 ## Guies per edat
 
-### 0–6 · Joc i contacte amb la família
+### 0–6 anys
 
-L’AEP recomana evitar les pantalles fins als 6 anys inclosos. Admet com a excepció un contacte social breu amb una finalitat concreta i amb un adult al costat. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
+L’AEP recomana evitar les pantalles fins als 6 anys inclosos. Admet com a excepció un contacte social breu amb una finalitat concreta i amb un adult al costat.
 
-**Encara no en té** Reserva el telèfon per als adults. Durant els àpats, explica què cuines i deixa que l’infant imiti els gestos. Per a les esperes, porta un conte petit. Ajornaria el smartphone propi. Deixa que triï la música amb tu i després apaga la pantalla. Practiqueu esperar torn amb un joc de taula.
+### 7–12 anys
 
-**Ja té smartphone** Retira l’accés lliure. Substitueix primer el vídeo d’un àpat per una cançó compartida. Mantén el mateix ritual uns dies i després adapta l’hora del bany. Converteix-lo en dispositiu familiar sota custòdia adulta. Treu els vídeos curts i les botigues de l’abast. Avisa abans del final i ofereix-li dues activitats per després.
+L’AEP recomana menys d’una hora diària de pantalles, incloent-hi l’escola i els deures, i limitar l’accés a internet. Si ja té smartphone, recomano restringir-lo als usos imprescindibles amb supervisió directa i deixar-lo fora del dormitori.
 
-**Les altres pantalles** Apaga la tele de fons. Si feu una videotrucada breu, seu al seu costat i anima l’avi a cantar amb vosaltres. Si mireu dibuixos, trieu abans una peça curta, sense reproducció automàtica. Dibuixeu-ne el final en paper.
+### 13–16 anys
 
-**Una conversa per començar** Ara guardo el smartphone. Quin conte mirem junts?
+L’AEP recomana menys de dues hores diàries de pantalles, incloent-hi l’escola i els deures, i endarrerir el primer smartphone. Si decidiu donar-l’hi, recomano començar amb pocs usos autoritzats i control parental.
 
-**Quan fem el següent pas?** Quan una rutina ja funciona sense pantalla, repetiu-la en un altre moment del dia. Si costa molt parar, escurça la sessió i acompanya el canvi. Evita oferir una altra pantalla per calmar-lo.
+### 17–18 anys
 
-### 7–12 · Practicar amb un adult
+Com a pare, recomano cedir progressivament la gestió dels horaris i els avisos segons l’autonomia demostrada. Als 18 anys, proposo acabar la supervisió parental i mantenir només els acords voluntaris. El límit anterior de l’AEP arriba fins als 16.
 
-Dels 7 als 12, l’AEP proposa menys d’una hora diària incloent escola i deures. Si l’escola ja ho supera, parleu amb el tutor de les tasques obligatòries i protegiu joc, moviment i descans. Eviteu penalitzar el treball escolar. Limiteu l’accés a internet. Per als deures, l’AEP prioritza equips fixos amb supervisió adulta, fora del dormitori i del bany. Acordeu abans el temps i els continguts. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Encara no en té** Feu servir un ordinador compartit a la sala. Per buscar informació sobre un animal, obriu junts dos webs de confiança i compareu les respostes. Per parlar quan va sol, valoreu un telèfon sense internet. L’aprenentatge amb apps pot començar al vostre smartphone.
-
-**Ja té smartphone** Conserveu les trucades necessàries. Bloqueja la instal·lació lliure, els xats oberts i les compres. Trieu junts una sola app creativa i reviseu-la diumenge. Feu inventari de les apps. Manteniu trucades, transports i eines escolars necessàries. Atureu notificacions dels jocs i limiteu el navegador als webs acordats.
-
-**Les altres pantalles** A la consola, juga una partida amb ell. Desactiva el xat de veu amb desconeguts i elimina les targetes desades abans de deixar-li el comandament. Al portàtil escolar, separeu deures i lleure. Acabeu una tasca, tanqueu la tapa i feu una pausa abans de decidir si toca jugar.
-
-**Una conversa per començar** Si un jugador et promet monedes a canvi d’una foto, què pots fer?
-
-**Quan fem el següent pas?** Practiqueu com sortir d’un joc sense respondre a un desconegut, buscar un adult i explicar què ha passat. Manteniu la supervisió directa si ja té smartphone.
-
-### 13–16 · Tenir grup sense estar sempre disponible
-
-Entre els 13 i els 16 anys l’AEP recomana menys de dues hores diàries inclosos l’escola i els deures. Aconsella endarrerir el smartphone i prioritzar trucades sense internet. Si decidiu donar-l’hi, comenceu amb poques funcions i supervisió explicada. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Encara no en té** Pregunteu quines activitats vol compartir amb els amics. Preserveu la invitació als plans per una altra via. Practiqueu amb el vostre smartphone com rebutjar una petició de dades i com deixar una app a l’hora prevista.
-
-**Ja té smartphone** Si ja hi ha xats autoritzats, reviseu junts qui pot contactar-hi o afegir-lo a un grup. Silencieu els avisos nocturns. Expliqueu què revisareu i per què. Si encara no té xats, assageu com rebutjar una invitació.
-
-**Les altres pantalles** Proveu una setmana sense vídeos curts durant els deures, també a l’ordinador. Compareu l’hora d’acabar, l’humor i el descans, sense comptar només minuts.
-
-**Una conversa per començar** Si al grup passen una foto humiliant d’un company, com el podries ajudar sense reenviar-la?
-
-**Quan fem el següent pas?** Abans d’una xarxa, comproveu l’edat mínima local i les normes del servei. Assageu bloquejar i denunciar, feu el perfil privat i acordeu una prova de dues setmanes si escau.
-
-### 17–18 · Autonomia amb una xarxa de suport
-
-A partir dels 17 no extrapolo el límit de l’AEP. Les cinc preguntes de l’AAP ajuden a totes les edats. Com és el fill? Què consumeix? Com es calma? Què desplaça la pantalla? Com en parlem? Apliqueu-les a una app concreta. [AAP · 5 Cs](https://www.healthychildren.org/English/family-life/Media/Pages/kids-and-screen-time-how-to-use-the-5-cs-of-media-guidance.aspx)
-
-**Encara no en té** Deixa que proposi un pressupost, una tarifa i les apps per estudiar, quedar i moure’s. Compareu què implica cada registre i com podria esborrar el compte.
-
-**Ja té smartphone** Reviseu subscripcions, recuperació del compte, doble factor i ubicació. Si ja gestiona bé un límit, deixeu que l’administri i fixeu una revisió.
-
-**Les altres pantalles** En setmanes d’exàmens, que triï què silenciar a tots els dispositius i com protegir el son. Comproveu si el temps de joc s’ha desplaçat a la matinada.
-
-**Una conversa per començar** Si algú et pressiona per enviar una imatge íntima, qui et podria ajudar ara mateix, a part de mi?
-
-**Quan fem el següent pas?** Si detecta una dificultat i sap corregir-la, deixeu que gestioni més permisos. Als 18, replantegeu-ho com un acord entre adults i reviseu quins accessos compartits cal tancar.
-
-## Li deixo aquesta app?
-
-Trieu una app i marqueu el que ja heu comprovat junts. Són preguntes per decidir en família, sense puntuació ni diagnòstic.
-
-### Sabem què resol i compleix els requisits d’edat.
-
-Si necessita consultar un horari, proveu primer el web de transports. Reviseu l’edat exigida pel servei al vostre país abans de crear cap compte.
-
-### Coneixem qui hi pot contactar.
-
-Obriu Privacitat. Restringiu missatges, grups i visibilitat del perfil. Si el xat obert és inevitable, valoreu una alternativa.
-
-### Hem provat l’app amb els permisos mínims.
-
-Denegueu contactes, micro i ubicació. Si per gravar una nota cal el micro, activeu-lo només mentre s’utilitza i torneu a provar.
-
-### Podem aturar-la i evitar despeses.
-
-Apagueu avisos promocionals i reproducció automàtica. Cerqueu monedes virtuals, subscripcions i proves que es renoven. Simuleu sortir sense comprar.
-
-### Sap com sortir d’una situació incòmoda.
-
-Demaneu-li que us ensenyi on bloquejar, denunciar o sortir. Trieu un altre adult a qui podria recórrer si vosaltres no hi sou.
-
-### Hi ha una data per revisar-ho.
-
-Reserveu deu minuts d’aquí a dues setmanes. Pregunteu què hi guanya, què li costa deixar de fer i com ha dormit. Decidiu si mantenir, ajustar o retirar el permís.
-
-Ja heu fet les comprovacions. Si us convenç, anoteu la prova i la data al contracte. També podeu decidir esperar.
+[AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
 ## Recerca
 
@@ -1171,6 +1257,6 @@ M’encantarà llegir altres punts de vista, idees que hàgiu provat a casa i ar
 
 ## Privacitat
 
-GitHub Pages allotja la web. Per triar l’idioma, GeoJS rep la IP i n’estima la regió, sense GPS. La tria manual i els passos de configuració es desen al navegador. Sense analítica pròpia. La bústia de ChatGPT Sites desa tema, idioma, data i text per revisar propostes. En rebre nous enviaments s’eliminen els de més de 90 dies. L’Albert rep un resum privat a Outlook amb el correu opcional per poder respondre. Les còpies del correu segueixen la conservació de la bústia de destinació. Per limitar abusos, quan tenim la IP generem un identificador amb clau secreta que es desvincula en nous enviaments passades 24 hores. Pots demanar accés o supressió des d’aquest formulari. PDF estàtic per idioma. Les dades del contracte es queden en memòria. El progrés es desa per sistema i tipus de compte. Les imatges externes només es demanen en obrir l’exemple. El proveïdor pot rebre l’adreça IP.
+GitHub Pages allotja la web. Per triar l’idioma, GeoJS rep la IP i n’estima la regió, sense GPS. La tria manual i els passos de configuració es desen al navegador. Sense analítica pròpia. La bústia de ChatGPT Sites desa tema, idioma, data i text per revisar propostes. En rebre nous enviaments s’eliminen els de més de 90 dies. L’Albert rep un resum privat a Outlook amb el correu opcional per poder respondre. Les còpies del correu segueixen la conservació de la bústia de destinació. Per limitar abusos, quan tenim la IP generem un identificador amb clau secreta que es desvincula en nous enviaments passades 24 hores. Pots demanar accés o supressió des d’aquest formulari. Tres PDF per idioma, un per model. Les dades del contracte es queden en memòria. El progrés es desa per sistema i tipus de compte. Les imatges externes només es demanen en obrir l’exemple. El proveïdor pot rebre l’adreça IP.
 
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [GeoJS](https://www.geojs.io/docs/v1/endpoints/geo/)

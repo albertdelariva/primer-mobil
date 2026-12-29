@@ -1,6 +1,13 @@
 # El primer smartphone, paso a paso.
 
+[FR](FR.es.md) · [TR](TR.es.md) · [Plan](Plan.es.md) · [Guia](Guia.es.md) · [Contracte](Contracte.es.md)
+
 Confiamos en nuestros hijos. ¿Cómo enseñarles a usar un smartphone de forma saludable, sentirse parte del grupo y saber cuándo desconectar? Empecemos juntos y démosles autonomía poco a poco.
+
+1. [Cómo plantear la entrega del primer smartphone](https://albertdelariva.github.io/primer-mobil/#first) · Decidid si es el momento y cómo acompañarle desde el primer día.
+2. [Contrato del primer smartphone](https://albertdelariva.github.io/primer-mobil/#contract) · Un acuerdo familiar por escrito aclara qué se permite, qué revisarán los padres y qué pasa si se incumple una norma.
+3. [Control parental](https://albertdelariva.github.io/primer-mobil/#setup) · Aplicad las normas al Android o iPhone para que los límites funcionen también cuando esté a solas.
+4. [¿Cómo seguimos?](https://albertdelariva.github.io/primer-mobil/#first/follow) · Definid cómo pedir nuevos permisos, cuándo revisarlos y cómo ganará autonomía.
 
 ## Cómo plantear la entrega del primer smartphone
 
@@ -30,80 +37,69 @@ Con el contrato delante, configurad la cuenta del menor y proteged los controles
 
 Antes de entregárselo, pedidle que abra una web autorizada, intente instalar una app y os llame durante el descanso. Corregid cualquier diferencia con lo escrito. Así sabréis qué pasa cuando aparece una petición de permiso.
 
-### Todo listo. ¿Y ahora cómo seguimos?
+### ¿Cómo seguimos después de la entrega?
 
-Al día siguiente, preguntadle qué ha podido hacer solo y dónde se ha atascado. Reservad diez minutos al cabo de una semana para hablar del descanso, los deberes y los amigos. Después, revisadlo cada mes o cuando haya un cambio importante.
-
-### ¿Qué preguntamos?
-
-«¿Cuándo te ha ayudado? ¿Cuándo te ha costado guardarlo? ¿Te has perdido algún plan? ¿Algo te ha incomodado?» Escuchad antes de abrir los informes. Mirad juntos un caso y decidid si algo debe cambiar. Podéis mantener los mismos permisos.
-
-### ¿Cómo probar un permiso nuevo?
-
-Si respeta los horarios y sabe pedir ayuda, probad dos semanas un chat con un contacto conocido, si la edad y el servicio lo permiten. Practicad silenciar, bloquear y salir. Mantened cerrados grupos y redes. Anotad el cambio en el contrato, ajustad los controles y probadlos. Al final, decidid si mantenerlo, limitarlo o retirarlo.
-
-### ¿Y si incumple una norma?
-
-Si reinstala un juego a escondidas, bloqueadlo y averiguad cómo ha entrado. Los padres decidís si retiráis el smartphone y qué debe demostrar para recuperarlo. Acordad cuándo hablarlo de nuevo. Ante una amenaza, protegedle primero. Pedir ayuda debe ser seguro incluso tras un error.
-
-### ¿Hasta cuándo acompañarle?
-
-Es mi propuesta como padre. Antes de los 13, si ya tiene smartphone, mantendría lo imprescindible bajo supervisión directa. De 13 a 15, probaría funciones concretas con revisiones frecuentes. A los 16 y 17, si sabe ponerse límites y resolver incidentes, le dejaría gestionar horarios y avisos y espaciaría las revisiones. A los 18, revisaría los accesos compartidos y cerraría la supervisión parental, conservando solo acuerdos voluntarios entre adultos. Ningún cumpleaños abre automáticamente una red social.
-
-### Si ya tiene smartphone, ¿por dónde empezamos?
-
-Haced juntos una lista de lo que usa de verdad. Separad lo que necesita para estudiar, desplazarse o mantener el contacto de las funciones que le quitan tiempo o le hacen sentir mal. Preguntadle qué le dolería perder. Si hay peligro inmediato, actuad ya.
-
-Podéis decirle «Cuando te lo dimos quedaron cosas por hablar. El domingo revisaremos las apps y por la noche lo cargaremos en la cocina». Elegid el contrato más cercano al uso actual. Marcad las excepciones que queréis mantener. En la guía técnica elegid la cuenta existente y probad los cambios juntos. Revisadlo en una semana.
+La primera petición puede llegar esa misma tarde. Si ya habéis decidido cómo valorarla, vuestro hijo sabrá que le escucharéis y podréis responder con el mismo criterio cada vez. Fijad la revisión, las condiciones para probar un uso y cómo recuperarlo si lo retiráis.
 
 ## Contrato del primer smartphone
 
-Recomiendo empezar por el modelo estricto. Leedlo juntos y descargadlo sin rellenar nada. Para adaptarlo podéis elegir otro punto de partida y cambiar cada cláusula.
+¿Por qué un contrato? «Puedes usar el chat del equipo» puede significar leer los avisos de entrenamiento o tener vía libre para entrar en otros grupos. Escribir el acuerdo antes de entregar el smartphone permite aclararlo con calma.
 
-[Descarga el contrato estricto en PDF](../pdf/primer-smartphone-es.pdf)
+Es un acuerdo educativo familiar. Los padres fijáis los límites y os comprometéis a explicarlos, escuchar peticiones y ayudar si hay problemas. Vuestro hijo sabe qué se espera de él y cuándo puede pedir cambios. Leedlo juntos, concretad excepciones y fijad una revisión. Recomiendo empezar por el modelo estricto.
 
-Estricto · recomendado
+- **Estricto · recomendado** (28) · Solo herramientas esenciales y webs concretas aprobadas. Sin chats, cámara, juegos ni redes sociales.
+- **Más permisivo** (26) · Podéis incluir en la lista chats individuales y cámara para uso personal. Sin grupos, juegos ni redes sociales.
+- **Laxo** (24) · Podéis incluir también grupos, juegos y entretenimiento concretos en la lista. Las redes sociales siguen prohibidas.
 
-### Propiedad y autoridad
+### Estricto · recomendado
 
-- Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
-- El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
-- Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
-- Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
+[Descarga este modelo en PDF](../pdf/primer-smartphone-es.pdf)
 
-### Permisos iniciales
+#### Propiedad y autoridad
 
-- Puedo llamar y enviar SMS a contactos aprobados. Salvo emergencias, solo usaré las apps y webs de la lista para los usos indicados. Ante la duda preguntaré primero.
-- No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+1. Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+2. El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+3. Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+4. Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
 
-### ¿Qué puedo hacer con el smartphone?
+#### Lista de usos autorizados
 
-- Empiezo solo con herramientas imprescindibles y webs concretas aprobadas. Quedan cerrados chats, grupos, cámara, juegos, entretenimiento, navegación libre, compras, IA y ubicación compartida.
+5. Salvo en emergencias, solo llamaré y enviaré SMS a contactos aprobados. Solo usaré las apps y webs de la lista para los usos indicados. Si tengo dudas, preguntaré antes.
+6. No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
 
-### Redes sociales y publicaciones
+#### Usos prohibidos
 
-- Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+7. Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+8. No usaré chats individuales en aplicaciones de mensajería.
+9. No usaré la cámara para hacer fotos ni grabar vídeos.
+10. No entraré en grupos de mensajería ni los crearé.
+11. No usaré el smartphone para jugar ni para consumir contenidos de entretenimiento.
+12. No haré compras ni contrataré suscripciones, aunque empiecen con una prueba gratuita.
+13. No usaré herramientas de inteligencia artificial ni asistentes de IA.
+14. No compartiré mi ubicación con otras personas.
+15. No navegaré libremente por internet, tampoco desde otra app.
+16. No enviaré fotos ni vídeos.
 
-### Supervisión y transparencia
+#### Supervisión y transparencia
 
-- Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
-- Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
-- No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
-- No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+17. Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+18. Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+19. No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+20. No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
 
-### Horarios y responsabilidad
+#### Horarios y responsabilidad
 
-- El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
-- No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
-- Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
-- Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
+21. El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+22. No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+23. Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+24. Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
 
-### Incumplimientos y retirada
+#### Incumplimientos y retirada
 
-- Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
-- Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
-- Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
-- Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+25. Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+26. Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+27. Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+28. Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
 
 Apps, webs y usos autorizados por los padres __________
 
@@ -113,136 +109,246 @@ Fecha de revisión __________
 
 Fecha y firmas __________
 
+Padres o tutores __________
+
+Hijo o hija __________
+
+### Más permisivo
+
+[Descarga este modelo en PDF](../pdf/primer-smartphone-es-plus.pdf)
+
+#### Propiedad y autoridad
+
+1. Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+2. El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+3. Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+4. Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
+
+#### Lista de usos autorizados
+
+5. Salvo en emergencias, solo llamaré y enviaré SMS a contactos aprobados. Solo usaré las apps y webs de la lista para los usos indicados. Si tengo dudas, preguntaré antes.
+6. No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+
+#### Usos prohibidos
+
+7. Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+8. No entraré en grupos de mensajería ni los crearé.
+9. No usaré el smartphone para jugar ni para consumir contenidos de entretenimiento.
+10. No haré compras ni contrataré suscripciones, aunque empiecen con una prueba gratuita.
+11. No usaré herramientas de inteligencia artificial ni asistentes de IA.
+12. No compartiré mi ubicación con otras personas.
+13. No navegaré libremente por internet, tampoco desde otra app.
+14. No enviaré fotos ni vídeos.
+
+#### Supervisión y transparencia
+
+15. Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+16. Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+17. No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+18. No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+
+#### Horarios y responsabilidad
+
+19. El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+20. No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+21. Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+22. Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
+
+#### Incumplimientos y retirada
+
+23. Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+24. Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+25. Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+26. Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+
+Apps, webs y usos autorizados por los padres __________
+
+Horarios y lugar de carga __________
+
+Fecha de revisión __________
+
+Fecha y firmas __________
+
+Padres o tutores __________
+
+Hijo o hija __________
+
+### Laxo
+
+[Descarga este modelo en PDF](../pdf/primer-smartphone-es-lax.pdf)
+
+#### Propiedad y autoridad
+
+1. Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+2. El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+3. Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+4. Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
+
+#### Lista de usos autorizados
+
+5. Salvo en emergencias, solo llamaré y enviaré SMS a contactos aprobados. Solo usaré las apps y webs de la lista para los usos indicados. Si tengo dudas, preguntaré antes.
+6. No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+
+#### Usos prohibidos
+
+7. Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+8. No haré compras ni contrataré suscripciones, aunque empiecen con una prueba gratuita.
+9. No usaré herramientas de inteligencia artificial ni asistentes de IA.
+10. No compartiré mi ubicación con otras personas.
+11. No navegaré libremente por internet, tampoco desde otra app.
+12. No enviaré fotos ni vídeos.
+
+#### Supervisión y transparencia
+
+13. Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+14. Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+15. No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+16. No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+
+#### Horarios y responsabilidad
+
+17. El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+18. No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+19. Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+20. Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
+
+#### Incumplimientos y retirada
+
+21. Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+22. Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+23. Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+24. Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+
+Apps, webs y usos autorizados por los padres __________
+
+Horarios y lugar de carga __________
+
+Fecha de revisión __________
+
+Fecha y firmas __________
+
+Padres o tutores __________
+
+Hijo o hija __________
+
 ### Personaliza el contrato
 
 Todos los campos son opcionales. El texto se queda en esta pestaña y se pierde al recargarla. Podéis dejarlos en blanco y escribir a mano.
 
-Cambiar de modelo sustituye las casillas marcadas y conserva el texto. Marcar normas sobre una actividad no la autoriza por sí solo. Escribid las excepciones en la lista y configuradlas en el dispositivo.
+Elegid un modelo. Al cambiarlo se restablecen las casillas del nuevo modelo y se conserva el texto escrito.
 
-#### Estricto · recomendado
-
-Solo herramientas esenciales y webs concretas aprobadas. Sin chats, juegos ni redes.
-
-C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20
-
-#### Más permisivo
-
-Añade mensajes individuales a contactos aprobados y cámara para uso personal. Sin grupos.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C57, C21, C23, C24, C29, C31, C32
-
-#### Laxo
-
-Admite también grupos concretos, juegos acordados y más autonomía con los horarios. Las redes siguen cerradas.
-
-C1, C2, C3, C4, C5, C6, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C58, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C53, C54, C55, C56
+Cada casilla añade una restricción o un compromiso. Desmarcarla quita solo esa cláusula. Para autorizar un uso, quitad las prohibiciones incompatibles, anotadlo en la lista y configurad el smartphone. Las casillas no cambian los ajustes del dispositivo.
 
 #### Propiedad y autoridad
 
-- [ ] C1 · Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
-- [ ] C2 · El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
-- [ ] C3 · Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
-- [ ] C4 · Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
+- [x] Este smartphone es de mis padres. Me lo prestan y gestionan la línea y las cuentas familiares.
+- [x] El uso del smartphone es un permiso revocable. Mis padres deciden qué usos, apps, horarios y límites tengo. Puedo proponer cambios y la decisión final es suya.
+- [x] Si mis padres me piden el smartphone, se lo entregaré desbloqueado enseguida. También lo devolveré al terminar el tiempo autorizado.
+- [x] Que mis amigos tengan una app o que yo cumpla años no me da permisos nuevos. Puedo pedirlos y esperaré la decisión de mis padres.
 
-#### Permisos iniciales
+#### Lista de usos autorizados
 
-- [ ] C5 · Puedo llamar y enviar SMS a contactos aprobados. Salvo emergencias, solo usaré las apps y webs de la lista para los usos indicados. Ante la duda preguntaré primero.
-- [ ] C8 · No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
+- [x] Salvo en emergencias, solo llamaré y enviaré SMS a contactos aprobados. Solo usaré las apps y webs de la lista para los usos indicados. Si tengo dudas, preguntaré antes.
+- [x] No instalaré, eliminaré, compraré ni activaré ninguna app, cuenta, suscripción o permiso por mi cuenta. Pediré autorización antes de cualquier cambio.
 
-#### ¿Qué puedo hacer con el smartphone?
+#### Usos prohibidos
 
-Elegid como máximo una de las tres opciones de uso. Para un acuerdo a medida, desmarcad las tres y detallad los usos permitidos en la lista.
-
-- [ ] C7 · Empiezo solo con herramientas imprescindibles y webs concretas aprobadas. Quedan cerrados chats, grupos, cámara, juegos, entretenimiento, navegación libre, compras, IA y ubicación compartida.
-- [ ] C57 · Puedo usar los chats individuales indicados con contactos aprobados y la cámara para fotos personales. Grupos, envío de fotos, juegos, compras, IA, ubicación compartida y navegación libre siguen cerrados.
-- [ ] C58 · Puedo organizar mi tiempo dentro de los límites acordados, usar la cámara y entrar en los chats, grupos y juegos que mis padres anoten en la lista. Las compras, la IA, la ubicación compartida y la navegación libre siguen cerradas.
-
-#### Redes sociales y publicaciones
-
-Autorizar una red sustituye la prohibición general. Especificad el nombre y los usos permitidos en la lista.
-
-- [ ] C6 · Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
-- [ ] C37 · Solo podré usar la red social que mis padres indiquen en la lista, si cumplo la edad del servicio y la normativa aplicable.
-- [ ] C38 · Mantendré el perfil privado, verificaré seguidores y contactos con mis padres y no aceptaré desconocidos. No crearé perfiles alternativos ni mentiré sobre mi edad.
-- [ ] C39 · No publicaré datos personales ni fotos de otros sin permiso. Mensajes directos, emisiones en directo, comentarios abiertos y publicaciones públicas quedan bloqueados salvo autorización específica.
-- [ ] C40 · Respetaré el límite específico de la red y contaré cualquier acoso, comparación que me haga sentir mal o contacto inquietante. Mis padres podrán suspenderla enseguida.
+- [x] Tengo prohibidas las redes sociales, incluso para ver vídeos o entrar desde el navegador. Tampoco crearé perfiles ni publicaré nada.
+- [x] No usaré chats individuales en aplicaciones de mensajería.
+- [x] No usaré la cámara para hacer fotos ni grabar vídeos.
+- [x] No entraré en grupos de mensajería ni los crearé.
+- [x] No usaré el smartphone para jugar ni para consumir contenidos de entretenimiento.
+- [x] No haré compras ni contrataré suscripciones, aunque empiecen con una prueba gratuita.
+- [x] No usaré herramientas de inteligencia artificial ni asistentes de IA.
+- [x] No compartiré mi ubicación con otras personas.
+- [x] No navegaré libremente por internet, tampoco desde otra app.
+- [x] No enviaré fotos ni vídeos.
 
 #### Supervisión y transparencia
 
-- [ ] C9 · Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
-- [ ] C10 · Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
-- [ ] C11 · No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
-- [ ] C12 · No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
+- [x] Mis padres conocerán en todo momento el código del smartphone y tendrán acceso a las cuentas autorizadas. No cambiaré códigos ni mecanismos de recuperación sin su aprobación. Nunca compartiré claves con otras personas.
+- [x] Sé que mis padres pueden pedir acceso y revisar cualquier parte del smartphone para supervisarme, incluidos mensajes, fotos, historial, contactos, cuentas y actividad de apps. Facilitaré la revisión sin ocultar nada. Las revisiones se harán con mi conocimiento, de manera proporcionada y con finalidad de protección.
+- [x] No desactivaré ni intentaré eludir el control parental, filtros, límites o ajustes de seguridad. No usaré cuentas secretas, navegación privada, VPN, otras tiendas ni dispositivos ajenos para saltarme las normas.
+- [x] No borraré ni ocultaré mensajes, historiales ni actividad para impedir la supervisión. Si recibo una amenaza, petición de datos o imagen íntima, no la reenviaré y avisaré de inmediato a un adulto de confianza.
 
 #### Horarios y responsabilidad
 
-- [ ] C13 · El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
-- [ ] C14 · No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
-- [ ] C15 · Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
-- [ ] C16 · Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
+- [x] El smartphone se usa dentro del horario y lugar que determinen los padres. De noche se carga en el lugar común indicado, fuera del dormitorio.
+- [x] No lo usaré en la mesa, el baño, durante los deberes, mientras hablo con alguien o cuando el colegio no lo permita. Cualquier excepción educativa requiere permiso.
+- [x] Cuando salga por mi cuenta mantendré el smartphone cargado y disponible para contactar con mis padres. Responderé o devolveré la llamada tan pronto como sea seguro y posible.
+- [x] Cuidaré el dispositivo y avisaré inmediatamente si lo pierdo, me lo roban o se rompe. No usaré el smartphone al cruzar la calle, en bicicleta o en actividades que requieren atención.
 
 #### Incumplimientos y retirada
 
-- [ ] C17 · Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
-- [ ] C18 · Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
-- [ ] C19 · Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
-- [ ] C20 · Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+- [x] Si incumplo una norma, mis padres podrán bloquear apps o retirarme el smartphone inmediatamente. Ellos fijarán la duración y las condiciones para recuperarlo según la gravedad y la reincidencia.
+- [x] Mis padres también pueden reducir permisos o suspender el uso si el smartphone perjudica el sueño, estudio, convivencia o seguridad. Haber tenido un permiso antes no obliga a mis padres a mantenerlo.
+- [x] Cuando pida ayuda por una situación de riesgo, mis padres me escucharán y ayudarán. Contar una situación de riesgo no será por sí solo motivo de castigo. Si retiran el smartphone, mantendremos una vía segura de contacto y emergencia.
+- [x] Nos comprometemos a revisar periódicamente esta cesión. Mis padres podrán modificar las normas, me explicarán los cambios y serán ellos quienes decidan cuándo estoy preparado para tener más autonomía.
+
+Las normas siguientes solo se aplican si los padres autorizan la actividad. Ninguna anula una prohibición.
+
+#### Redes sociales y publicaciones
+
+- [ ] Si en el futuro mis padres autorizan una red social, respetaré la edad mínima, la normativa aplicable y los límites escritos.
+- [ ] Mantendré el perfil privado, verificaré seguidores y contactos con mis padres y no aceptaré desconocidos. No crearé perfiles alternativos ni mentiré sobre mi edad.
+- [ ] No publicaré datos personales ni fotos de otros sin permiso. Mensajes directos, emisiones en directo, comentarios abiertos y publicaciones públicas quedan bloqueados salvo autorización específica.
+- [ ] Respetaré el límite específico de la red y contaré cualquier acoso, comparación que me haga sentir mal o contacto inquietante. Mis padres podrán suspenderla enseguida.
 
 #### Mensajería y grupos
 
-- [ ] C21 · Solo usaré las apps de mensajería autorizadas y hablaré con contactos aprobados por mis padres.
-- [ ] C22 · Mis padres deben autorizar cada grupo. No aceptaré desconocidos ni quedaré con contactos en línea por mi cuenta.
-- [ ] C23 · No participaré en burlas, exclusiones, amenazas ni reenvíos de contenido humillante. Si ocurre, lo comunicaré a mis padres.
-- [ ] C24 · Respetaré el horario de mensajería, silenciaré los grupos cuando corresponda y no me sentiré obligado a responder de inmediato.
+- [ ] Solo usaré las apps de mensajería autorizadas y hablaré con contactos aprobados por mis padres.
+- [ ] Mis padres deben autorizar cada grupo. No aceptaré desconocidos ni quedaré con contactos en línea por mi cuenta.
+- [ ] No participaré en burlas, exclusiones, amenazas ni reenvíos de contenido humillante. Si ocurre, lo comunicaré a mis padres.
+- [ ] Si tengo mensajería autorizada, respetaré el horario y silenciaré los avisos a la hora acordada.
 
 #### Navegación web
 
-- [ ] C25 · Solo visitaré los sitios web o categorías expresamente aprobados. Se mantendrán activos los filtros y el navegador autorizado.
-- [ ] C26 · No introduciré datos personales, contraseñas, direcciones ni datos familiares en webs sin permiso.
-- [ ] C27 · No abriré enlaces sospechosos, archivos inesperados ni anuncios que pidan descargar cosas. Consultaré a mis padres antes de continuar.
-- [ ] C28 · Si llego a contenido sexual, violento o incómodo, lo cerraré y lo contaré a mis padres. Comprobaré la fiabilidad de la información antes de compartirla.
+- [ ] Solo visitaré las webs de la lista. Mantendré activos los filtros y usaré el navegador autorizado.
+- [ ] No introduciré datos personales, contraseñas, direcciones ni datos familiares en webs sin permiso.
+- [ ] No abriré enlaces sospechosos, archivos inesperados ni anuncios que pidan descargar cosas. Consultaré a mis padres antes de continuar.
+- [ ] Si llego a contenido sexual, violento o incómodo, lo cerraré y lo contaré a mis padres. Comprobaré la fiabilidad de la información antes de compartirla.
 
 #### Cámara y fotos compartidas
 
-- [ ] C29 · Solo haré fotos o vídeos de personas con su consentimiento. No usaré la cámara en espacios privados como baños o vestuarios.
-- [ ] C30 · Antes de enviar una imagen pediré permiso a quienes aparecen y a mis padres. Solo la compartiré por el canal autorizado.
-- [ ] C31 · No crearé, pediré ni reenviaré imágenes íntimas. Ante presión o amenaza, pediré ayuda enseguida y no difundiré el contenido.
-- [ ] C32 · No compartiré imágenes que revelen domicilio, colegio, documentos, ubicación u otros datos personales sin autorización.
+- [ ] Solo haré fotos o vídeos de personas con su consentimiento. No usaré la cámara en espacios privados como baños o vestuarios.
+- [ ] Antes de enviar una imagen pediré permiso a quienes aparecen y a mis padres. Solo la compartiré por el canal autorizado.
+- [ ] No crearé, pediré ni reenviaré imágenes íntimas. Ante presión o amenaza, pediré ayuda enseguida y no difundiré el contenido.
+- [ ] No compartiré imágenes que revelen domicilio, colegio, documentos, ubicación u otros datos personales sin autorización.
 
 #### Juegos y entretenimiento
 
-- [ ] C33 · Solo usaré juegos y servicios de entretenimiento aprobados, en las franjas que fijen mis padres y respetando su edad recomendada.
-- [ ] C34 · No activaré el chat de voz, el multijugador con desconocidos ni las funciones sociales internas sin autorización expresa.
-- [ ] C35 · No realizaré compras, aceptaré monedas virtuales a cambio de dinero ni abriré cajas de botín de pago sin permiso específico.
-- [ ] C36 · Cuando acabe el tiempo dejaré de jugar aunque la partida no haya terminado. No activaré reproducción automática ni notificaciones no autorizadas.
+- [ ] Solo usaré juegos y servicios de entretenimiento aprobados, en las franjas que fijen mis padres y respetando su edad recomendada.
+- [ ] No activaré el chat de voz, el multijugador con desconocidos ni las funciones sociales internas sin autorización expresa.
+- [ ] No realizaré compras, aceptaré monedas virtuales a cambio de dinero ni abriré cajas de botín de pago sin permiso específico.
+- [ ] Cuando acabe el tiempo dejaré de jugar aunque la partida no haya terminado. No activaré reproducción automática ni notificaciones no autorizadas.
 
 #### Compras y suscripciones
 
-- [ ] C41 · Mis padres fijarán qué se puede comprar, el presupuesto y el medio de pago. Cada transacción requiere su aprobación antes de confirmarla.
-- [ ] C42 · No guardaré tarjetas, compartiré códigos de pago ni haré transferencias a terceros. Ante una petición de dinero, consultaré a mis padres por una vía conocida.
-- [ ] C43 · No contrataré pruebas gratuitas con renovación ni suscripciones por mi cuenta. Revisaremos la fecha de cancelación y los recibos con mis padres.
-- [ ] C44 · Avisaré si aparece un cargo inesperado o una compra que no reconozco. Mis padres decidirán si retiran este permiso.
+- [ ] Mis padres fijarán qué se puede comprar, el presupuesto y el medio de pago. Cada transacción requiere su aprobación antes de confirmarla.
+- [ ] No guardaré tarjetas, ni compartiré códigos de pago, ni haré transferencias. Si me piden dinero, consultaré a mis padres por una vía conocida.
+- [ ] No contrataré pruebas gratuitas con renovación ni suscripciones por mi cuenta. Revisaremos la fecha de cancelación y los recibos con mis padres.
+- [ ] Avisaré si aparece un cargo inesperado o una compra que no reconozco. Mis padres decidirán si retiran este permiso.
 
 #### IA y asistentes
 
-- [ ] C45 · Solo usaré herramientas de IA y funciones autorizadas, con una finalidad acordada. No usaré bots de compañía o de rol sin permiso específico.
-- [ ] C46 · No facilitaré a la IA nombres, datos familiares, conversaciones privadas, fotos identificables ni documentos personales.
-- [ ] C47 · No entregaré trabajos generados por IA como propios. Verificaré los resultados y respetaré las normas del colegio.
-- [ ] C48 · No usaré la IA para suplantar a alguien, crear imágenes engañosas o acosar. Si una respuesta me preocupa, la comentaré con mis padres.
+- [ ] Solo usaré herramientas de IA y funciones autorizadas, con una finalidad acordada. No usaré bots de compañía o de rol sin permiso específico.
+- [ ] No facilitaré a la IA nombres, datos familiares, conversaciones privadas, fotos identificables ni documentos personales.
+- [ ] No entregaré trabajos generados por IA como propios. Verificaré los resultados y respetaré las normas del colegio.
+- [ ] No usaré la IA para suplantar a alguien, crear imágenes engañosas o acosar. Si una respuesta me preocupa, la comentaré con mis padres.
 
 #### Ubicación y desplazamientos
 
-- [ ] C49 · Mis padres decidirán si es necesario compartir la ubicación, cuándo y con qué familiares. No modificaré estos ajustes sin autorización ni compartiré la ubicación con otras personas.
-- [ ] C50 · Avisaré si cambia el trayecto, la hora o el lugar acordado. Si no puedo contactar, seguiré el plan de seguridad pactado.
-- [ ] C51 · Usaré los mapas y billetes digitales aprobados solo cuando sea seguro detenerme y mirar la pantalla.
-- [ ] C52 · Mis padres me explicarán cómo y por qué consultan la ubicación y limitarán el acceso a las personas autorizadas; no la publicaremos.
+- [ ] Mis padres decidirán si es necesario compartir la ubicación, cuándo y con qué familiares. No modificaré estos ajustes sin autorización ni compartiré la ubicación con otras personas.
+- [ ] Avisaré si cambia el trayecto, la hora o el lugar acordado. Si no puedo contactar, seguiré el plan de seguridad pactado.
+- [ ] Usaré los mapas y billetes digitales aprobados solo cuando sea seguro detenerme y mirar la pantalla.
+- [ ] Mis padres me explicarán cómo y por qué consultan la ubicación y limitarán el acceso a las personas autorizadas. No la publicaremos.
 
 #### Más autonomía
 
-- [ ] C53 · Mis padres describirán el cambio concreto de límite, horario o supervisión que autorizan. El resto del control parental sigue activo.
-- [ ] C54 · El nuevo permiso se probará hasta la fecha de revisión indicada. Mis padres decidirán si lo mantienen, ajustan o retiran.
-- [ ] C55 · Explicaré cómo gestiono los límites y pediré ayuda si me cuesta respetarlos. No ampliaré permisos por mi cuenta.
-- [ ] C56 · Mis padres pueden volver al control anterior si hay riesgo o incumplo una norma. El smartphone sigue siendo suyo.
+- [ ] Si mis padres aprueban un cambio, lo dejaremos por escrito. Los demás límites se mantendrán.
+- [ ] Cualquier permiso nuevo será de prueba hasta la revisión. Mis padres decidirán si lo mantienen, ajustan o retiran.
+- [ ] Explicaré cómo gestiono los límites y pediré ayuda si me cuesta respetarlos. No ampliaré permisos por mi cuenta.
+- [ ] Mis padres pueden volver al control anterior si hay riesgo o incumplo una norma. El smartphone sigue siendo suyo.
 
 ### Límite de la supervisión
 
@@ -257,6 +363,10 @@ He adaptado ideas de estos modelos familiares. Los tres niveles son una propuest
 [INCIBE](https://www.incibe.es/sites/default/files/contenidos/herramientas/pacto_familiar_movil.pdf) · [iMOM · Cell Phone Contract](https://live-oak.org/wp-content/uploads/2025/02/cell-phone-contract-2.pdf) · [Empowering Parents · Technology Contract](https://cdn.empoweringparents.com/free-downloadable-technology-contract.pdf) · [AAP · Appropriate Age to Introduce a Mobile Device](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/appropriate-age-to-introduce-a-mobile-device) · [Verizon · Your digital parenting plan for your kid’s first phone](https://www.verizon.com/about/parenting/your-digital-parenting-plan-for-your-kids-first-phone) · [Childnet](https://www.childnet.com/wp-content/uploads/2021/11/Family-agreement-template.pdf) · [Optus](https://www.optus.com.au/content/dam/optus/documents/km/mobile/our-first-phone-agreement.pdf) · [Internet Matters](https://es.internetmatters.org/recursos/Modelo-de-acuerdo-familiar-digital/)
 
 ## Control parental
+
+El control parental ayuda a mantener lo acordado cuando no estáis delante. Si una app invita a instalar un juego, es más fácil que el dispositivo se detenga y pida permiso que dejar toda la decisión en manos del menor en ese momento.
+
+Con el contrato delante, explicad qué bloquearéis, qué podréis ver y qué quedará fuera de los controles. Empezad con el acceso cerrado, habilitad solo lo aprobado y probad juntos un uso permitido y otro bloqueado. Si una función no se puede limitar, decidid si dejáis fuera la app o la usáis juntos.
 
 Elegid el sistema del smartphone del menor e indicad si ya tiene cuenta personal. Tened ambos dispositivos actualizados, conectados y a mano. Cada paso indica dónde hacerlo. Marcadlo tras comprobarlo.
 
@@ -873,93 +983,69 @@ Si no podéis limitar una función, mantened bloqueada la app o usadla juntos. L
 10. **Smartphone del adulto** · Restaurad el horario habitual.
 11. **Smartphone del adulto** · Si falla una prueba, revisad perfil, excepciones y sincronización. Repetidla antes de la entrega.
 
+## Todo listo. ¿Y ahora cómo seguimos?
+
+La primera petición puede llegar esa misma tarde. Si ya habéis decidido cómo valorarla, vuestro hijo sabrá que le escucharéis y podréis responder con el mismo criterio cada vez. Fijad la revisión, las condiciones para probar un uso y cómo recuperarlo si lo retiráis.
+
+### ¿Cómo se pide un permiso?
+
+Propongo que lo pida en persona y lo anotemos para la próxima revisión. Que explique qué quiere hacer, con quién, cuándo y qué límite propone. Una notificación de la tienda puede esperar. Un problema de seguridad se atiende de inmediato.
+
+«Quiero ver los cambios de horario del equipo. ¿Puedo entrar solo en ese grupo, sin avisos después de cenar?» Los padres revisamos la edad mínima, los participantes y si podemos limitar otras funciones. Respondemos y fijamos cuándo retomarlo, incluso si por ahora decimos que no.
+
+### ¿Cuándo lo revisamos?
+
+Al día siguiente comprobad si se bloqueó alguna herramienta necesaria. A la semana reservad diez minutos para hablar del sueño, el colegio y los amigos. Después propongo el primer domingo de cada mes. Adelantad la conversación si surge un riesgo o cambia la rutina. Anotad la decisión y la próxima fecha.
+
+### ¿Qué preguntamos?
+
+«¿Cuándo te ha ayudado? ¿Cuándo te ha costado guardarlo? ¿Te has perdido algún plan? ¿Algo te ha incomodado?» Escuchad antes de abrir los informes. Mirad juntos un caso y decidid si algo debe cambiar. Podéis mantener los mismos permisos.
+
+### ¿Qué hacemos si decimos que sí?
+
+Probad un cambio durante dos semanas. En el ejemplo del equipo, comprobad que sabe silenciar el grupo, salir y pedir ayuda. Quitad las prohibiciones incompatibles, anotad grupo y horario autorizados y ajustad los controles. Si la app permite otros grupos, explicad qué hacer ante otra invitación.
+
+En la fecha prevista revisad si recibió los avisos necesarios, respetó los horarios y se sintió presionado. Mantened, limitad o retirad el permiso según el resultado. Actualizad a la vez el acuerdo y el dispositivo.
+
+### ¿Qué pasa si se incumple?
+
+Escuchad qué ocurrió y distinguid un error de saltarse un límite a propósito. Si una conversación se alargó, revisad avisos y hora de cierre. Si entra a escondidas en otros grupos, suspended la mensajería. Podéis retirar el smartphone inmediatamente por gravedad o reincidencia.
+
+Explicad qué se suspende, hasta cuándo y cómo recuperarlo. Por ejemplo, el domingo revisaréis los grupos y os mostrará cómo rechazar una invitación antes de volver a probar el chat. Mantened una vía de contacto segura. Si cuenta una amenaza, protegedle enseguida. Pedir ayuda no se castiga.
+
+### ¿Hasta cuándo acompañarle?
+
+Es mi propuesta como padre. Antes de los 13, si ya tiene smartphone, mantendría lo imprescindible bajo supervisión directa. De 13 a 15, probaría funciones concretas con revisiones frecuentes. A los 16 y 17, si sabe ponerse límites y resolver incidentes, le dejaría gestionar horarios y avisos y espaciaría las revisiones. A los 18, revisaría los accesos compartidos y cerraría la supervisión parental, conservando solo acuerdos voluntarios entre adultos. Ningún cumpleaños abre automáticamente una red social.
+
+### Ejemplo de decisión por escrito
+
+Dos semanas, solo el grupo del equipo, hasta las 20 h. Rechazamos otras invitaciones. Revisión el segundo domingo a las 18 h. Si funciona, mantenemos el permiso. Si interfiere con el descanso, lo suspendemos y acordamos otra prueba.
+
+### Si ya tiene smartphone, ¿por dónde empezamos?
+
+Haced juntos una lista de lo que usa de verdad. Separad lo que necesita para estudiar, desplazarse o mantener el contacto de las funciones que le quitan tiempo o le hacen sentir mal. Preguntadle qué le dolería perder. Si hay peligro inmediato, actuad ya.
+
+Podéis decirle «Cuando te lo dimos quedaron cosas por hablar. El domingo revisaremos las apps y por la noche lo cargaremos en la cocina». Elegid el contrato más cercano al uso actual. Anotad en la lista los usos que queréis mantener y quitad las prohibiciones incompatibles. En la guía técnica elegid la cuenta existente y probad los cambios juntos. Revisadlo en una semana.
+
 ## Guías por edad
 
-### 0–6 · Juego y contacto con la familia
+### 0–6 años
 
-La AEP recomienda evitar las pantallas hasta los 6 años incluidos. Admite el contacto social breve con una finalidad concreta y supervisión adulta. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
+La AEP recomienda evitar las pantallas hasta los 6 años incluidos. Admite el contacto social breve con una finalidad concreta y supervisión adulta.
 
-**Aún no tiene** Reserva el teléfono para los adultos. En las comidas, explica qué cocinas y deja que imite tus gestos. Lleva un cuento para las esperas. Aplazaría el smartphone propio. Elegid música juntos y apaga la pantalla. Practicad esperar turno con un juego de mesa.
+### 7–12 años
 
-**Ya tiene smartphone** Retira el acceso libre. Sustituye primero el vídeo de una comida por una canción juntos. Repite unos días y adapta luego la hora del baño. Conviértelo en dispositivo familiar a cargo de un adulto. Retira el acceso a vídeos cortos y tiendas. Avisa antes del final y ofrece dos actividades para después.
+La AEP recomienda menos de una hora diaria de pantallas, incluidos el colegio y los deberes, y limitar el acceso a internet. Si ya tiene smartphone, recomiendo restringirlo a usos imprescindibles con supervisión directa y dejarlo fuera del dormitorio.
 
-**Las demás pantallas** Apaga la tele de fondo. En una videollamada breve, siéntate a su lado e invita al abuelo a cantar. Si veis dibujos, elegid un episodio corto sin reproducción automática. Dibujad el final en papel.
+### 13–16 años
 
-**Una conversación para empezar** Ahora guardo el smartphone. ¿Qué cuento miramos juntos?
+La AEP recomienda menos de dos horas diarias de pantallas, incluidos el colegio y los deberes, y retrasar el primer smartphone. Si decidís dárselo, recomiendo empezar con pocos usos autorizados y control parental.
 
-**¿Cuándo damos el siguiente paso?** Cuando una rutina funcione sin pantalla, repetidla en otro momento del día. Si cuesta parar, acorta la sesión y acompaña el cambio. Evita ofrecer otra pantalla para calmarle.
+### 17–18 años
 
-### 7–12 · Practicar con un adulto
+Como padre, recomiendo ceder gradualmente la gestión de horarios y avisos según la autonomía demostrada. A los 18 años propongo terminar la supervisión parental y mantener solo acuerdos voluntarios. El límite anterior de la AEP llega hasta los 16.
 
-De 7 a 12 la AEP propone menos de una hora diaria incluyendo clase y deberes. Si la escuela ya lo supera, comentad las tareas obligatorias con el tutor y proteged juego, movimiento y descanso. Evitad penalizar las tareas. Limitad internet. Para las tareas la AEP prioriza equipos fijos con supervisión adulta, fuera de dormitorio y baño. Pactad antes tiempo y contenidos. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Aún no tiene** Usad un ordenador compartido en el salón. Para investigar un animal, abrid dos webs de confianza y comparad respuestas. Para hablar cuando va solo, valorad un teléfono sin internet. Podéis practicar con apps en vuestro smartphone.
-
-**Ya tiene smartphone** Conservad las llamadas necesarias. Bloquea la instalación libre, los chats abiertos y las compras. Elegid una app creativa y revisadla el domingo. Revisad las apps. Conservad llamadas, transporte y herramientas escolares necesarias. Silenciad juegos y limitad el navegador a las webs acordadas.
-
-**Las demás pantallas** Jugad una partida juntos. Desactiva el chat de voz con desconocidos y quita las tarjetas guardadas antes de darle el mando. En el portátil escolar, separad deberes y ocio. Cerrad la tapa tras la tarea y haced una pausa antes de decidir si toca jugar.
-
-**Una conversación para empezar** Si un jugador te promete monedas por una foto, ¿qué puedes hacer?
-
-**¿Cuándo damos el siguiente paso?** Practicad salir de un juego sin responder a un desconocido, buscar a un adulto y contar lo ocurrido. Mantened la supervisión directa si ya tiene smartphone.
-
-### 13–16 · Estar en el grupo sin estar siempre disponible
-
-De 13 a 16 años la AEP recomienda menos de dos horas diarias incluyendo colegio y deberes. Aconseja retrasar el smartphone y priorizar teléfonos sin internet. Si lo dais, empezad con pocas funciones y supervisión explicada. [AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
-
-**Aún no tiene** Preguntad qué actividades quiere compartir con amigos. Asegurad que le lleguen las invitaciones por otra vía. Practicad en vuestro smartphone cómo rechazar una petición de datos y cerrar una app a tiempo.
-
-**Ya tiene smartphone** Si ya tiene chats autorizados, revisad quién puede contactar o añadirle a un grupo. Silenciad los avisos nocturnos. Explicad qué revisaréis y por qué. Si no tiene chats, practicad rechazar una invitación.
-
-**Las demás pantallas** Probad una semana sin vídeos cortos durante los deberes, también en el ordenador. Comparad hora de acabar, ánimo y descanso además de los minutos.
-
-**Una conversación para empezar** Si comparten una foto humillante de alguien, ¿cómo podrías ayudar sin reenviarla?
-
-**¿Cuándo damos el siguiente paso?** Antes de una red, comprobad la edad mínima local y las reglas del servicio. Practicad bloquear y denunciar, configurad un perfil privado y acordad dos semanas de prueba si procede.
-
-### 17–18 · Autonomía con una red de apoyo
-
-A partir de los 17 no extrapolo el límite de la AEP. Las cinco preguntas de la AAP sirven a cualquier edad. ¿Cómo es? ¿Qué consume? ¿Cómo se calma? ¿Qué desplaza la pantalla? ¿Cómo hablamos? Aplicadlas a una app. [AAP · 5 Cs](https://www.healthychildren.org/English/family-life/Media/Pages/kids-and-screen-time-how-to-use-the-5-cs-of-media-guidance.aspx)
-
-**Aún no tiene** Que proponga un presupuesto, una tarifa y apps para estudiar, quedar y desplazarse. Comparad qué implica registrarse y cómo borrar la cuenta.
-
-**Ya tiene smartphone** Revisad suscripciones, recuperación, doble factor y ubicación. Si ya gestiona bien un límite, dejad que lo administre y fijad una revisión.
-
-**Las demás pantallas** En exámenes, que elija qué silenciar en todos los dispositivos y cómo proteger el sueño. Mirad si el juego se ha desplazado a la madrugada.
-
-**Una conversación para empezar** Si te presionan para enviar una imagen íntima, ¿quién podría ayudarte ahora mismo además de mí?
-
-**¿Cuándo damos el siguiente paso?** Si detecta y corrige una dificultad, dejad que gestione más permisos. A los 18, convertidlo en un acuerdo entre adultos y revisad accesos compartidos.
-
-## ¿Le dejo esta app?
-
-Elegid una app y marcad lo que ya habéis comprobado juntos. Son preguntas para decidir en familia, sin puntuación ni diagnóstico.
-
-### Sabemos qué resuelve y cumple los requisitos de edad.
-
-Para un horario, probad primero la web de transporte. Revisad la edad que exige el servicio en vuestro país antes de crear una cuenta.
-
-### Sabemos quién puede contactar.
-
-Abrid Privacidad. Restringid mensajes, grupos y visibilidad del perfil. Si el chat abierto es inevitable, valorad otra opción.
-
-### Hemos probado los permisos mínimos.
-
-Denegad contactos, micro y ubicación. Para grabar una nota, activad el micro solo durante el uso y volved a probar.
-
-### Podemos parar y evitar gastos.
-
-Apagad avisos promocionales y reproducción automática. Buscad monedas, suscripciones y pruebas que se renuevan. Practicad salir sin comprar.
-
-### Sabe salir de una situación incómoda.
-
-Que os enseñe dónde bloquear, denunciar o salir. Elegid otro adulto de confianza si no estáis disponibles.
-
-### Hay fecha de revisión.
-
-Reservad diez minutos dentro de dos semanas. Preguntad qué gana, qué le cuesta dejar y cómo duerme. Decidid si mantener, ajustar o retirar el permiso.
-
-Ya habéis hecho las comprobaciones. Si os convence, anotad prueba y fecha en el contrato. También podéis esperar.
+[AEP · 0–16](https://plandigitalfamiliar.aeped.es/downloads/Infografia_Recomendaciones%20por%20edad_AEP_Plan%20Digital%20Familiar_v3.pdf)
 
 ## Investigación
 
@@ -1171,6 +1257,6 @@ Me encantará leer otros puntos de vista, ideas que hayáis probado en casa y ar
 
 ## Privacidad
 
-GitHub Pages aloja la web. Para elegir idioma, GeoJS recibe la IP y estima la región sin GPS. La selección manual y los pasos se guardan en el navegador. Sin analítica propia. El buzón de ChatGPT Sites guarda tema, idioma, fecha y texto para revisar propuestas. Al recibir envíos se eliminan los de más de 90 días. Albert recibe un resumen privado en Outlook con el correo opcional para responder. Las copias siguen la retención de esa cuenta. Para limitar abusos, si hay IP generamos un identificador con clave secreta que desvinculamos en nuevos envíos tras 24 horas. Puedes pedir acceso o supresión por este formulario. PDF estático por idioma. El contrato se queda en memoria. Progreso por sistema y tipo de cuenta. Las imágenes externas solo se cargan al abrir el ejemplo. El proveedor puede recibir la IP.
+GitHub Pages aloja la web. Para elegir idioma, GeoJS recibe la IP y estima la región sin GPS. La selección manual y los pasos se guardan en el navegador. Sin analítica propia. El buzón de ChatGPT Sites guarda tema, idioma, fecha y texto para revisar propuestas. Al recibir envíos se eliminan los de más de 90 días. Albert recibe un resumen privado en Outlook con el correo opcional para responder. Las copias siguen la retención de esa cuenta. Para limitar abusos, si hay IP generamos un identificador con clave secreta que desvinculamos en nuevos envíos tras 24 horas. Puedes pedir acceso o supresión por este formulario. Tres PDF por idioma, uno por modelo. El contrato se queda en memoria. Progreso por sistema y tipo de cuenta. Las imágenes externas solo se cargan al abrir el ejemplo. El proveedor puede recibir la IP.
 
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [GeoJS](https://www.geojs.io/docs/v1/endpoints/geo/)
